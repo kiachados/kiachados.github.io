@@ -8,27 +8,28 @@
 <meta property="og:title" content="KiAchados!">
 <meta property="og:description" content="Ofertas de lojas oficiais com preço conferido. Entre grátis.">
 <meta property="og:image" content="logo.png">
-<meta name="theme-color" content="#1c1c22">
+<meta name="theme-color" content="#ec0078">
 <link rel="icon" href="logo.png">
 <style>
-:root{--fundo:#f4f4f6;--card:#fff;--txt:#1c1c21;--sub:#6b6b75;--borda:#e7e7ec;--marca:#ec0078}
-@media (prefers-color-scheme:dark){:root{--fundo:#121215;--card:#1c1c21;--txt:#f2f2f4;--sub:#a0a0aa;--borda:#2b2b31}}
+:root{--marca:#ec0078}
 *{box-sizing:border-box;margin:0;padding:0}
-body{min-height:100vh;background:var(--fundo);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-display:flex;align-items:center;justify-content:center;padding:16px}
-.card{width:100%;max-width:340px;background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:18px;
-box-shadow:0 6px 24px rgba(0,0,0,.06)}
-.topo{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.topo img{width:48px;height:48px}
-.topo b{display:block;font-size:16px}
-.topo span{font-size:12.5px;color:var(--sub)}
-.botoes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.btn{display:flex;align-items:center;justify-content:center;gap:7px;padding:11px 8px;border-radius:11px;
-font-size:14px;font-weight:700;text-decoration:none;color:#fff}
-.btn svg{width:18px;height:18px;fill:#fff;flex:none}
+body{min-height:100vh;background:#fff0f7;color:#1c1c21;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+display:flex;align-items:center;justify-content:center;padding:20px}
+.card{position:relative;overflow:hidden;width:100%;max-width:460px;background:#fff;border:3px solid #ec0078;border-radius:24px;padding:30px 28px 24px;
+box-shadow:0 10px 36px rgba(236,0,120,.18)}
+.card::before{content:"";position:absolute;inset:0;background:url(logo.png) center/72% no-repeat;opacity:.07;pointer-events:none}
+.card>*{position:relative}
+.topo{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.topo img{width:68px;height:68px}
+.topo b{display:block;font-size:24px;letter-spacing:-.3px}
+.topo span{font-size:14px;color:#6b6b75}
+.botoes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:9px;padding:15px 10px;border-radius:14px;
+font-size:16px;font-weight:700;text-decoration:none;color:#fff}
+.btn svg{width:22px;height:22px;fill:#fff;flex:none}
 .tg{background:#229ED9} .wa{background:#1fae54}
-.cat{display:block;margin-top:10px;text-align:center;font-size:13px;color:var(--marca);text-decoration:none;font-weight:600}
-.rod{margin-top:10px;text-align:center;font-size:11px;color:var(--sub)}
+.cat{display:block;margin-top:16px;padding:12px;border:2px solid #ec0078;border-radius:14px;text-align:center;font-size:14px;color:#ec0078;text-decoration:none;font-weight:700;background:#fff}
+.rod{margin-top:16px;text-align:center;font-size:12px;color:#6b6b75}
 </style>
 </head>
 <body>
