@@ -1,66 +1,64 @@
 {
  "ultima": {
-  "quando": "2026-12-18 13:30",
+  "quando": "2026-12-18 17:30",
   "lote": 8,
   "pins_pedidos": 8,
-  "amazon_publicadas": 3,
+  "amazon_publicadas": 1,
   "cota_amazon": 3,
-  "amazon_ao_vivo_ate_o_fim": false,
-  "explicacao_amazon": "cota cumprida: 3 Amazon",
+  "amazon_ao_vivo_ate_o_fim": true,
+  "explicacao_amazon": "só 1 de 3: 14 candidatas; link ruim/sem desconto/sem foto 7, duplicada (pin em 7 dias) 6, recusas da Amazon (503) 1, conferida pelo coletor (cache) 1",
   "lojas": {
    "Amazon": {
     "candidatas": 14,
     "link ruim/sem desconto/sem foto": 7,
-    "duplicada (pin em 7 dias)": 3,
-    "páginas abertas": 2,
-    "recusas da Amazon (503)": 2,
-    "conferida pelo coletor (cache)": 3,
-    "publicadas": 3,
-    "sem conferência recente (Amazon recusando)": 1
+    "duplicada (pin em 7 dias)": 6,
+    "páginas abertas": 1,
+    "recusas da Amazon (503)": 1,
+    "conferida pelo coletor (cache)": 1,
+    "publicadas": 1
    },
    "Adidas": {
-    "candidatas": 6,
+    "candidatas": 5,
     "duplicada (pin em 7 dias)": 1,
-    "sobrou (lote cheio)": 5
+    "sobrou (lote cheio)": 4
    },
    "AliExpress": {
     "candidatas": 3,
     "duplicada (pin em 7 dias)": 2,
-    "publicadas": 1
-   },
-   "Amakha Paris": {
-    "candidatas": 1,
-    "duplicada (pin em 7 dias)": 1
+    "sobrou (lote cheio)": 1
    },
    "Arno": {
-    "candidatas": 2,
-    "sobrou (lote cheio)": 2
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
+   },
+   "C&A": {
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
    },
    "Nike": {
-    "candidatas": 4,
-    "duplicada (pin em 7 dias)": 2,
-    "publicadas": 1,
-    "sobrou (lote cheio)": 1
+    "candidatas": 5,
+    "duplicada (pin em 7 dias)": 3,
+    "sobrou (lote cheio)": 2
    },
    "Polishop": {
     "candidatas": 3,
     "sobrou (lote cheio)": 3
    },
    "Rovitex": {
-    "candidatas": 6,
+    "candidatas": 7,
     "duplicada (pin em 7 dias)": 2,
-    "publicadas": 1,
-    "sobrou (lote cheio)": 3
+    "publicadas": 3,
+    "sobrou (lote cheio)": 2
    },
    "Shark-Ninja": {
     "candidatas": 2,
     "sobrou (lote cheio)": 2
    },
    "Shopee": {
-    "candidatas": 13,
-    "duplicada (pin em 7 dias)": 3,
-    "publicadas": 2,
-    "sobrou (lote cheio)": 8
+    "candidatas": 14,
+    "duplicada (pin em 7 dias)": 4,
+    "publicadas": 4,
+    "sobrou (lote cheio)": 6
    }
   }
  },
@@ -190,6 +188,69 @@
      "duplicada (pin em 7 dias)": 3,
      "publicadas": 2,
      "sobrou (lote cheio)": 8
+    }
+   }
+  },
+  {
+   "quando": "2026-12-18 17:30",
+   "lote": 8,
+   "pins_pedidos": 8,
+   "amazon_publicadas": 1,
+   "cota_amazon": 3,
+   "amazon_ao_vivo_ate_o_fim": true,
+   "explicacao_amazon": "só 1 de 3: 14 candidatas; link ruim/sem desconto/sem foto 7, duplicada (pin em 7 dias) 6, recusas da Amazon (503) 1, conferida pelo coletor (cache) 1",
+   "lojas": {
+    "Amazon": {
+     "candidatas": 14,
+     "link ruim/sem desconto/sem foto": 7,
+     "duplicada (pin em 7 dias)": 6,
+     "páginas abertas": 1,
+     "recusas da Amazon (503)": 1,
+     "conferida pelo coletor (cache)": 1,
+     "publicadas": 1
+    },
+    "Adidas": {
+     "candidatas": 5,
+     "duplicada (pin em 7 dias)": 1,
+     "sobrou (lote cheio)": 4
+    },
+    "AliExpress": {
+     "candidatas": 3,
+     "duplicada (pin em 7 dias)": 2,
+     "sobrou (lote cheio)": 1
+    },
+    "Arno": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "C&A": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Nike": {
+     "candidatas": 5,
+     "duplicada (pin em 7 dias)": 3,
+     "sobrou (lote cheio)": 2
+    },
+    "Polishop": {
+     "candidatas": 3,
+     "sobrou (lote cheio)": 3
+    },
+    "Rovitex": {
+     "candidatas": 7,
+     "duplicada (pin em 7 dias)": 2,
+     "publicadas": 3,
+     "sobrou (lote cheio)": 2
+    },
+    "Shark-Ninja": {
+     "candidatas": 2,
+     "sobrou (lote cheio)": 2
+    },
+    "Shopee": {
+     "candidatas": 14,
+     "duplicada (pin em 7 dias)": 4,
+     "publicadas": 4,
+     "sobrou (lote cheio)": 6
     }
    }
   }
