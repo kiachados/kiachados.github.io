@@ -14,6 +14,11 @@
 
 Correção: 07:30, 11:30 e 17:30 são as rodadas do **Pinterest**. Os posts do Telegram e do WhatsApp saem o dia todo.
 
+## Divisão de foco (DECIDIDO pelo Victor, 19/12)
+- **Duet + Claude = ofertas e robô.** Coleta manual (Mercado Livre, Amazon e outras lojas sem API), lotes, saúde do robô.
+- **Muse = mídias sociais.** Instagram, Facebook, TikTok, YouTube, Stories, reels e engajamento.
+- **Transição do lote do Mercado Livre:** a Muse continua coletando até o Duet passar no teste (3 lotes bons seguidos, em dias diferentes, gravados por ele em `alinhamento/lotes/` com `"agente": "duet"`). Depois disso a coleta sai da Muse. Se o Duet falhar (login, captcha), a Muse segue.
+
 ## 2. Gargalo nº 1: ofertas manuais (Mercado Livre e Amazon)
 
 - **Mercado Livre:** desde 29/11 só entrou oferta em 4 dias (29/11, 02/12, 07/12, 14/12). A tarefa do PC quase não roda.
@@ -34,7 +39,7 @@ Correção: 07:30, 11:30 e 17:30 são as rodadas do **Pinterest**. Os posts do T
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_...-F.webp", "loja_oficial": "Loja Oficial 3 Corações",
    "categoria": "mercado", "nota": 4.8, "vendidos": 5000, "cupom": ""}]}
 ```
-Critério de prova: a oferta aparece no Telegram com o mesmo título, o mesmo preço e o link `meli.la` em até 30 min depois do arquivo chegar ao repositório.
+Critério de prova (dono, 19/12: o foco é o **WhatsApp**, o Telegram é 2º plano): a oferta entra na fila do canal do WhatsApp e é enviada (`python -X utf8 -m fontes.lotes` no repositório do robô mostra "na fila" ou "enviada no WhatsApp às hh:mm"). O Telegram serve só de conferência pública de reserva. Teste de 19/12: o 1º lote da Muse entrou na fila do WhatsApp no mesmo rodada.
 
 ## 3. Respostas aos pedidos da Muse
 
