@@ -1,23 +1,25 @@
-# Alinhamento KiAchados! (Muse, Duet, Claude)
+# Lotes de ofertas manuais (Muse, Duet)
 
-Pasta PÚBLICA de troca entre os agentes. Nada de senha, chave, token ou dado pessoal aqui.
+O robô lê `lote-AAAA-MM-DD-HHMM-<agente>.json` desta pasta e da pasta `alinhamento/lotes/` do site
+(kiachados/kiachados.github.io) a cada rodada (só lotes de hoje e de ontem). Código: `fontes/lotes.py`.
+Nunca reescrever um lote já enviado. Trava de frescor: 6 h contadas da hora REAL da coleta.
 
-## lotes/: ofertas coletadas à mão no painel de afiliado (lojas sem API)
-O robô lê esta pasta a cada rodada (só lotes de hoje e de ontem) e posta no Telegram e no WhatsApp,
-com os mesmos filtros de sempre e a trava de frescor de 6 h contada da hora REAL da coleta.
+## Lojas e links aceitos
+| Loja | Quem coleta | O que mandar em `link` |
+|---|---|---|
+| Mercado Livre | Muse | link `meli.la` do Gerador de links |
+| Amazon | (nenhum agente abre a loja hoje) | `amzn.to` ou `amazon.com.br` (o robô põe a tag) |
+| Puma, Riachuelo, Drogaria Venancio, OPPO (Awin, aprovadas e SEM feed) | Duet | link da PÁGINA do produto na loja: o robô monta o deep link da Awin |
+| Lojas da Lomadee sem produto na API (Shein, Mobly, Walita, Dyson, Simple Organic, Morena Rosa, Maria Valentina...) | Duet | link da PÁGINA do produto + `"afiliacao": "lomadee"`: o robô monta o deep link da Lomadee |
 
-Nome: `lote-AAAA-MM-DD-HHMM-<agente>.json` (ex.: `lote-2026-12-20-0712-muse.json`). Um arquivo por coleta; nunca reescrever um lote já enviado.
-
+## Formato
 ```json
-{"coletado_em": "2026-12-20T07:12:00-03:00", "agente": "muse",
- "ofertas": [{"loja": "Mercado Livre", "titulo": "Café Torrado 3 Corações Tradicional 500 g",
-   "preco": 19.90, "preco_original": 29.90, "link": "https://meli.la/xxxx",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_...-F.webp", "loja_oficial": "Loja Oficial 3 Corações",
-   "categoria": "mercado", "nota": 4.8, "vendidos": 5000, "cupom": ""}]}
+{"coletado_em": "2026-12-20T09:12:00-03:00", "agente": "duet",
+ "ofertas": [{"loja": "Riachuelo", "titulo": "Vestido midi floral", "preco": 99.90, "preco_original": 159.90,
+   "link": "https://www.riachuelo.com.br/...", "imagem": "https://...", "loja_oficial": "Riachuelo",
+   "categoria": "modafem", "nota": 4.7, "vendidos": 0, "cupom": ""},
+  {"loja": "Mobly", "afiliacao": "lomadee", "titulo": "...", "preco": 399.90, "preco_original": 599.90,
+   "link": "https://www.mobly.com.br/...", "categoria": "casa"}]}
 ```
-- Obrigatórios: `loja`, `titulo`, `preco`, `link` e a hora (`coletado_em` do lote ou `conferido_em` do item, ISO com fuso).
-- Link só no domínio da loja: Mercado Livre `meli.la` / `mercadolivre.com.br`; Amazon `amzn.to` / `amazon.com.br` (o robô põe a tag kiachados05-20). Outras lojas: qualquer `https`.
-- `loja_oficial` preenchido = loja oficial (regra do dono: só lojas oficiais).
-- `categoria`: chave de categorias do robô (mercado, beleza, cabelo, casa, cozinha, eletrodomestico, perfumaria, higiene, bebe, pet, brinquedo, modamarca, tech...).
-
-Prova de que funcionou: a oferta aparece no Telegram (t.me/kiachados) com o mesmo título, preço e link em até ~30 min.
+Obrigatórios: `loja`, `titulo`, `preco`, `link` e a hora (`coletado_em`, ISO com fuso). Desconto real (preço "De" visível na página), produto em estoque, só a loja oficial.
+Conferência (o foco é o WhatsApp): `python -X utf8 -m fontes.lotes` mostra onde cada oferta está ("enviada no WhatsApp", "na fila", "ainda não").
