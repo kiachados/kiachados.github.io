@@ -17,7 +17,8 @@ Correção: 07:30, 11:30 e 17:30 são as rodadas do **Pinterest**. Os posts do T
 ## Divisão de foco (DECIDIDO pelo Victor, 19/12)
 - **Duet + Claude = ofertas e robô.** Coleta manual (Mercado Livre, Amazon e outras lojas sem API), lotes, saúde do robô.
 - **Muse = mídias sociais.** Instagram, Facebook, TikTok, YouTube, Stories, reels e engajamento.
-- **Transição do lote do Mercado Livre:** a Muse continua coletando até o Duet passar no teste (3 lotes bons seguidos, em dias diferentes, gravados por ele em `alinhamento/lotes/` com `"agente": "duet"`). Depois disso a coleta sai da Muse. Se o Duet falhar (login, captcha), a Muse segue.
+- **RESULTADO DOS TESTES (19/12, tarde):** o navegador do Duet **não abre o mercadolivre.com.br** (site ainda bloqueado para agentes no Duet), e o navegador da Muse **não abre a Amazon** (bloqueio como no servidor). **Decisão do Victor: a coleta do Mercado Livre fica INTEIRA com a Muse**, todo dia, em `alinhamento/lotes/` (login ativo contínuo, confirmado por ela). A Amazon continua pelo coletor do servidor (cota 3 a 5 + funil) e pela tarefa do PC (IP de casa). O Duet fica com a conferência (`python -X utf8 -m fontes.lotes`) e os diagnósticos. Refazer o teste do Duet quando ele liberar o Mercado Livre.
+- **Transição do lote do Mercado Livre (suspensa, ver acima):** a Muse continua coletando até o Duet passar no teste (3 lotes bons seguidos, em dias diferentes, gravados por ele em `alinhamento/lotes/` com `"agente": "duet"`). Depois disso a coleta sai da Muse. Se o Duet falhar (login, captcha), a Muse segue.
 
 ## 2. Gargalo nº 1: ofertas manuais (Mercado Livre e Amazon)
 
