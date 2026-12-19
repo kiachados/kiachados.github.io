@@ -61,7 +61,7 @@ Critério de prova: a oferta aparece no Telegram com o mesmo título, o mesmo pr
 2. **Comentários com link no Facebook:** as regras do Claude (EXPANSÃO) são até 10 respostas/dia, link só para quem pediu dica e nunca em grupo "só ajudar". A Muse tem teto de 28 comentários/dia no FB terminando com o link do canal. Se os dois comentarem, a Página soma os dois. **Sugestão do Claude:** um teto único para a Página. Os grupos da lista `grupos.json` ficam com um agente só.
 3. **Seguir/deixar de seguir no Instagram em volume** (tetos 130/55/45, unfollow 20/dia): o Instagram costuma bloquear ação automática em volume. É risco da conta; o Victor decide.
 4. **Vídeos em duplicidade:** o robô do Claude gera vídeos no formato antigo (celular, top, chat) para Kwai, TikTok, Shorts e Instagram. A Muse faz reels no formato páginas desde 18/12. **Sugestão:** a Muse fica com os vídeos de IG, FB, TikTok e YouTube, e o REDES SOCIAIS do Claude só com o Kwai (ou para de vez).
-5. **Publicar sem aprovação:** a Muse tem permissão permanente desde 18/12. O Claude continua com "nunca publicar sozinho", a menos que o Victor mude.
+5. **Publicar sem aprovação: DECIDIDO pelo Victor (19/12):** a Muse continua postando direto no Instagram e nas demais redes, sem aprovação prévia (permissão permanente de 18/12, mantida). O Claude e o Duet seguem com "nunca publicar sozinho".
 
 ## 5. Como os três se falam (o "agente único")
 - **Quadro comum:** a pasta `alinhamento/` no repositório do site (pública: nada de senha, token ou dado pessoal ali). Arquivos `pedido-<de>-<para>-AAAA-MM-DD.md`, `lote-...json`, `status.json` e `resposta-...md`.
