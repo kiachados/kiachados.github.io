@@ -11,6 +11,7 @@ Nunca reescrever um lote já enviado. Trava de frescor: 6 h contadas da hora REA
 | Amazon | (nenhum agente abre a loja hoje) | `amzn.to` ou `amazon.com.br` (o robô põe a tag) |
 | Puma, Riachuelo, Drogaria Venancio, OPPO (Awin, aprovadas e SEM feed) | Duet | link da PÁGINA do produto na loja: o robô monta o deep link da Awin |
 | Lojas da Lomadee sem produto na API (Shein, Mobly, Walita, Simple Organic, Morena Rosa, Maria Valentina...) | Duet | link da PÁGINA do produto + `"afiliacao": "lomadee"`: o robô monta o deep link da Lomadee |
+| Magalu (Parceiro Magalu) | Duet | `"loja": "Magalu"` + o link de DIVULGADOR (`magazinevoce.com.br/<nossa loja>/...`) gerado no "Compartilhar" do Parceiro Magalu, logado na conta do Victor. Link de magazineluiza.com.br é recusado (não paga comissão) |
 | Netshoes, Perfumaria Sumire (Rakuten, aprovadas) | Duet | link da PÁGINA do produto na loja: o robô monta o deep link da Rakuten. Loja da Rakuten ainda pendente (Natura, Boticário, Farm, Hering...) é recusada até a aprovação |
 
 ## Rodízio de lojas do Duet (dono, 19/12/2026)
@@ -20,7 +21,8 @@ Prioridade, com 1 a 3 ofertas de cada por lote, alternando entre os lotes:
 2. **Casa e cozinha (Lomadee):** Mobly, Walita.
 3. **Beleza e farmácia:** Simple Organic (Lomadee), Drogaria Venancio (Awin), Perfumaria Sumire (Rakuten).
 4. **Moda e casa (Awin):** Riachuelo.
-5. **Fitness e academia:** Netshoes (Rakuten; creatina, whey, isotônico, legging, tênis feminino), Puma (Awin).
+5. **Magalu (Parceiro Magalu), assim que o Victor criar a conta:** casa e cozinha, eletroportáteis, mercado e beleza.
+6. **Fitness e academia:** Netshoes (Rakuten; creatina, whey, isotônico, legging, tênis feminino), Puma (Awin).
 Loja nova na lista: antes, 1 teste (o navegador abre a página sem captcha?). Se bloquear, pula a loja e anota no lote seguinte (`"nota_agente"`), sem contornar.
 
 ## Formato
