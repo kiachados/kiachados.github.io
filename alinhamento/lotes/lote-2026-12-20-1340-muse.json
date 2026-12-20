@@ -1,0 +1,62 @@
+{
+ "coletado_em": "2026-12-20T13:40:00-03:00",
+ "agente": "muse",
+ "nota_agente": "Foto tentada ao maximo (print nao grava arquivo, src da miniatura nao exposto, pagina publica captcha, API 403). Victor decidiu 20/12/2026: sem foto capturavel, lote sai sem foto mesmo; link_produto registrado para o robo buscar a foto se conseguir.",
+ "ofertas": [
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Kit Protetor De Sofá 3 E 2 Lugares Matelado Liquidação",
+   "preco": 74.99,
+   "preco_original": 140.72,
+   "link": "https://meli.la/1zpzahL",
+   "imagem": null,
+   "loja_oficial": "Loja Oficial F V ENXOVAIS",
+   "categoria": "casa",
+   "link_produto": "https://produto.mercadolivre.com.br/MLB-2063260343-kit-protetor-de-sofa-3-e-2-lugares-matelado-liquidaco-_JM"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Espelho De Banheiro Decorativo Redondo 60cm C/ Alça De Couro",
+   "preco": 69.9,
+   "preco_original": 116.4,
+   "link": "https://meli.la/1CXvV9k",
+   "imagem": null,
+   "loja_oficial": "Loja Oficial Rei Dos Vidros",
+   "categoria": "casa",
+   "link_produto": "https://produto.mercadolivre.com.br/MLB-1684396349-espelho-banheiro-redondo-60cm-c-alca-couro-adnet-lavabo-_JM"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Cabides Veludo 30 Peças Organizador Closet Guarda Roupa Cinza",
+   "preco": 43.45,
+   "preco_original": 78.9,
+   "link": "https://meli.la/1stURZf",
+   "imagem": null,
+   "loja_oficial": "Loja Oficial KONTUZ",
+   "categoria": "casa",
+   "link_produto": "https://www.mercadolivre.com.br/cabides-veludo-30-pecas-organizador-closet-guarda-roupa-cinza/p/MLB25848424?wid=MLB3402573377"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Andador Educativo Empurrar Infantil Bebê Musical Brinquedo Atentu Rosa",
+   "preco": 111.0,
+   "preco_original": 220.0,
+   "link": "https://meli.la/2zWwHdw",
+   "imagem": null,
+   "loja_oficial": "Loja Oficial ATENTU",
+   "categoria": "maes-bebe",
+   "link_produto": "https://www.mercadolivre.com.br/andador-educativo-empurrar-infantil-bebe-musical-brinquedo-atentu-rosa/p/MLB43292361?wid=MLB3911199139"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Creme Natura Homem Identidade -75ml",
+   "preco": 20.26,
+   "preco_original": 57.9,
+   "link": "https://meli.la/1fDjM6e",
+   "imagem": null,
+   "loja_oficial": "Loja Oficial NATURA",
+   "categoria": "beleza",
+   "link_produto": "https://produto.mercadolivre.com.br/MLB-4719922981-creme-natura-homem-identidade-75ml-_JM"
+  }
+ ]
+}
