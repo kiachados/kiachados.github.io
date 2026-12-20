@@ -1,65 +1,75 @@
 {
  "ultima": {
-  "quando": "2026-12-20 11:30",
+  "quando": "2026-12-20 17:30",
   "lote": 8,
   "pins_pedidos": 8,
-  "amazon_publicadas": 5,
+  "amazon_publicadas": 2,
   "cota_amazon": 3,
   "amazon_ao_vivo_ate_o_fim": false,
-  "explicacao_amazon": "cota cumprida: 5 Amazon",
+  "explicacao_amazon": "só 2 de 3: 15 candidatas; link ruim/sem desconto/sem foto 1, duplicada (pin em 7 dias) 6, recusas da Amazon (bloqueio) 1, conferida pelo coletor (cache) 2, recusas da Amazon (503) 1, sem conferência recente (Amazon recusando) 6",
   "lojas": {
    "Amazon": {
-    "candidatas": 13,
+    "candidatas": 15,
     "link ruim/sem desconto/sem foto": 1,
-    "duplicada (pin em 7 dias)": 2,
+    "duplicada (pin em 7 dias)": 6,
     "páginas abertas": 2,
-    "recusas da Amazon (503)": 2,
-    "conferida pelo coletor (cache)": 5,
-    "publicadas": 5,
-    "sobrou (lote cheio)": 5
+    "recusas da Amazon (bloqueio)": 1,
+    "conferida pelo coletor (cache)": 2,
+    "publicadas": 2,
+    "recusas da Amazon (503)": 1,
+    "sem conferência recente (Amazon recusando)": 6
    },
    "Adidas": {
-    "candidatas": 6,
-    "duplicada (pin em 7 dias)": 2,
-    "sobrou (lote cheio)": 4
-   },
-   "AliExpress": {
-    "candidatas": 2,
-    "duplicada (pin em 7 dias)": 2
-   },
-   "Drogaria Venancio": {
     "candidatas": 4,
     "publicadas": 1,
     "sobrou (lote cheio)": 3
    },
-   "Malwee": {
+   "AliExpress": {
     "candidatas": 2,
     "duplicada (pin em 7 dias)": 1,
+    "sobrou (lote cheio)": 1
+   },
+   "Brinox": {
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
+   },
+   "Drogaria Venancio": {
+    "candidatas": 2,
+    "duplicada (pin em 7 dias)": 1,
+    "sobrou (lote cheio)": 1
+   },
+   "Malwee": {
+    "candidatas": 4,
+    "duplicada (pin em 7 dias)": 1,
+    "publicadas": 2,
     "sobrou (lote cheio)": 1
    },
    "Maria Valentina": {
     "candidatas": 1,
     "sobrou (lote cheio)": 1
    },
-   "Morena Rosa": {
-    "candidatas": 2,
-    "sobrou (lote cheio)": 2
+   "Mercado Livre": {
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
    },
    "Nike": {
-    "candidatas": 7,
-    "duplicada (pin em 7 dias)": 3,
-    "publicadas": 1,
-    "sobrou (lote cheio)": 3
+    "candidatas": 8,
+    "duplicada (pin em 7 dias)": 4,
+    "sobrou (lote cheio)": 4
    },
    "Shopee": {
-    "candidatas": 11,
-    "duplicada (pin em 7 dias)": 3,
-    "publicadas": 1,
-    "sobrou (lote cheio)": 7
+    "candidatas": 10,
+    "duplicada (pin em 7 dias)": 1,
+    "publicadas": 3,
+    "sobrou (lote cheio)": 6
+   },
+   "Simple Organic": {
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
    },
    "Walita": {
-    "candidatas": 2,
-    "sobrou (lote cheio)": 2
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
    }
   }
  },
@@ -565,6 +575,80 @@
     "Walita": {
      "candidatas": 2,
      "sobrou (lote cheio)": 2
+    }
+   }
+  },
+  {
+   "quando": "2026-12-20 17:30",
+   "lote": 8,
+   "pins_pedidos": 8,
+   "amazon_publicadas": 2,
+   "cota_amazon": 3,
+   "amazon_ao_vivo_ate_o_fim": false,
+   "explicacao_amazon": "só 2 de 3: 15 candidatas; link ruim/sem desconto/sem foto 1, duplicada (pin em 7 dias) 6, recusas da Amazon (bloqueio) 1, conferida pelo coletor (cache) 2, recusas da Amazon (503) 1, sem conferência recente (Amazon recusando) 6",
+   "lojas": {
+    "Amazon": {
+     "candidatas": 15,
+     "link ruim/sem desconto/sem foto": 1,
+     "duplicada (pin em 7 dias)": 6,
+     "páginas abertas": 2,
+     "recusas da Amazon (bloqueio)": 1,
+     "conferida pelo coletor (cache)": 2,
+     "publicadas": 2,
+     "recusas da Amazon (503)": 1,
+     "sem conferência recente (Amazon recusando)": 6
+    },
+    "Adidas": {
+     "candidatas": 4,
+     "publicadas": 1,
+     "sobrou (lote cheio)": 3
+    },
+    "AliExpress": {
+     "candidatas": 2,
+     "duplicada (pin em 7 dias)": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Brinox": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Drogaria Venancio": {
+     "candidatas": 2,
+     "duplicada (pin em 7 dias)": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Malwee": {
+     "candidatas": 4,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 2,
+     "sobrou (lote cheio)": 1
+    },
+    "Maria Valentina": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Mercado Livre": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Nike": {
+     "candidatas": 8,
+     "duplicada (pin em 7 dias)": 4,
+     "sobrou (lote cheio)": 4
+    },
+    "Shopee": {
+     "candidatas": 10,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 3,
+     "sobrou (lote cheio)": 6
+    },
+    "Simple Organic": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Walita": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
     }
    }
   }
