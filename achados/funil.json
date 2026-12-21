@@ -1,69 +1,65 @@
 {
  "ultima": {
-  "quando": "2026-12-21 11:30",
+  "quando": "2026-12-21 17:30",
   "lote": 8,
   "pins_pedidos": 8,
-  "amazon_publicadas": 5,
+  "amazon_publicadas": 3,
   "cota_amazon": 3,
   "amazon_ao_vivo_ate_o_fim": false,
-  "explicacao_amazon": "cota cumprida: 5 Amazon",
+  "explicacao_amazon": "cota cumprida: 3 Amazon",
   "lojas": {
    "Amazon": {
     "candidatas": 22,
-    "link ruim/sem desconto/sem foto": 1,
+    "link ruim/sem desconto/sem foto": 4,
     "duplicada (pin em 7 dias)": 3,
     "páginas abertas": 2,
-    "recusas da Amazon (bloqueio)": 1,
-    "conferida pelo coletor (cache)": 5,
-    "publicadas": 5,
-    "recusas da Amazon (503)": 1,
-    "sobrou (lote cheio)": 13
+    "recusas da Amazon (503)": 2,
+    "conferida pelo coletor (cache)": 3,
+    "publicadas": 3,
+    "sem conferência recente (Amazon recusando)": 12
    },
-   "AliExpress": {
-    "candidatas": 1,
-    "sobrou (lote cheio)": 1
-   },
-   "Brinox": {
+   "Amakha Paris": {
     "candidatas": 2,
     "sobrou (lote cheio)": 2
    },
    "C&A": {
-    "candidatas": 2,
-    "sobrou (lote cheio)": 2
-   },
-   "Drogaria Venancio": {
-    "candidatas": 2,
-    "sobrou (lote cheio)": 2
-   },
-   "Malwee": {
-    "candidatas": 2,
-    "duplicada (pin em 7 dias)": 1,
-    "sobrou (lote cheio)": 1
-   },
-   "Mercado Livre": {
-    "candidatas": 7,
-    "duplicada (pin em 7 dias)": 4,
-    "publicadas": 1,
-    "sobrou (lote cheio)": 2
-   },
-   "Nike": {
     "candidatas": 4,
-    "duplicada (pin em 7 dias)": 1,
-    "sobrou (lote cheio)": 3
+    "sobrou (lote cheio)": 4
    },
-   "Shopee": {
-    "candidatas": 7,
-    "duplicada (pin em 7 dias)": 4,
-    "publicadas": 1,
-    "sobrou (lote cheio)": 2
-   },
-   "Simple Organic": {
+   "Candide": {
     "candidatas": 1,
     "sobrou (lote cheio)": 1
    },
-   "Walita": {
+   "Drogaria Venancio": {
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
+   },
+   "Giuliana Flores": {
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
+   },
+   "Mercado Livre": {
+    "candidatas": 5,
+    "duplicada (pin em 7 dias)": 5
+   },
+   "Nike": {
     "candidatas": 2,
-    "publicadas": 1,
+    "duplicada (pin em 7 dias)": 1,
+    "publicadas": 1
+   },
+   "Osklen": {
+    "candidatas": 7,
+    "publicadas": 2,
+    "sobrou (lote cheio)": 5
+   },
+   "Shopee": {
+    "candidatas": 6,
+    "duplicada (pin em 7 dias)": 1,
+    "publicadas": 2,
+    "sobrou (lote cheio)": 3
+   },
+   "Walita": {
+    "candidatas": 1,
     "sobrou (lote cheio)": 1
    }
   }
@@ -780,6 +776,71 @@
     "Walita": {
      "candidatas": 2,
      "publicadas": 1,
+     "sobrou (lote cheio)": 1
+    }
+   }
+  },
+  {
+   "quando": "2026-12-21 17:30",
+   "lote": 8,
+   "pins_pedidos": 8,
+   "amazon_publicadas": 3,
+   "cota_amazon": 3,
+   "amazon_ao_vivo_ate_o_fim": false,
+   "explicacao_amazon": "cota cumprida: 3 Amazon",
+   "lojas": {
+    "Amazon": {
+     "candidatas": 22,
+     "link ruim/sem desconto/sem foto": 4,
+     "duplicada (pin em 7 dias)": 3,
+     "páginas abertas": 2,
+     "recusas da Amazon (503)": 2,
+     "conferida pelo coletor (cache)": 3,
+     "publicadas": 3,
+     "sem conferência recente (Amazon recusando)": 12
+    },
+    "Amakha Paris": {
+     "candidatas": 2,
+     "sobrou (lote cheio)": 2
+    },
+    "C&A": {
+     "candidatas": 4,
+     "sobrou (lote cheio)": 4
+    },
+    "Candide": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Drogaria Venancio": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Giuliana Flores": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Mercado Livre": {
+     "candidatas": 5,
+     "duplicada (pin em 7 dias)": 5
+    },
+    "Nike": {
+     "candidatas": 2,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 1
+    },
+    "Osklen": {
+     "candidatas": 7,
+     "publicadas": 2,
+     "sobrou (lote cheio)": 5
+    },
+    "Shopee": {
+     "candidatas": 6,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 2,
+     "sobrou (lote cheio)": 3
+    },
+    "Walita": {
+     "candidatas": 1,
      "sobrou (lote cheio)": 1
     }
    }
