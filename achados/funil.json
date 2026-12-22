@@ -1,26 +1,30 @@
 {
  "ultima": {
-  "quando": "2026-12-22 07:30",
+  "quando": "2026-12-22 11:30",
   "lote": 8,
   "pins_pedidos": 8,
-  "amazon_publicadas": 0,
+  "amazon_publicadas": 1,
   "cota_amazon": 3,
   "amazon_ao_vivo_ate_o_fim": false,
-  "explicacao_amazon": "só 0 de 3: 16 candidatas; link ruim/sem desconto/sem foto 1, duplicada (pin em 7 dias) 4, recusas da Amazon (503) 1, 503 1, recusas da Amazon (bloqueio) 1, bloqueio 1, sem conferência recente (Amazon recusando) 9",
+  "explicacao_amazon": "só 1 de 3: 14 candidatas; duplicada (pin em 7 dias) 3, recusas da Amazon (503) 2, conferida pelo coletor (cache) 1, 503 1, sem conferência recente (Amazon recusando) 9",
   "lojas": {
    "Amazon": {
-    "candidatas": 16,
-    "link ruim/sem desconto/sem foto": 1,
-    "duplicada (pin em 7 dias)": 4,
+    "candidatas": 14,
+    "duplicada (pin em 7 dias)": 3,
     "páginas abertas": 2,
-    "recusas da Amazon (503)": 1,
+    "recusas da Amazon (503)": 2,
+    "conferida pelo coletor (cache)": 1,
+    "publicadas": 1,
     "503": 1,
-    "recusas da Amazon (bloqueio)": 1,
-    "bloqueio": 1,
     "sem conferência recente (Amazon recusando)": 9
    },
+   "AliExpress": {
+    "candidatas": 1,
+    "publicadas": 1
+   },
    "Amakha Paris": {
-    "candidatas": 4,
+    "candidatas": 7,
+    "duplicada (pin em 7 dias)": 3,
     "publicadas": 3,
     "sobrou (lote cheio)": 1
    },
@@ -45,30 +49,29 @@
     "sobrou (lote cheio)": 1
    },
    "Mercado Livre": {
-    "candidatas": 2,
-    "publicadas": 1,
-    "sobrou (lote cheio)": 1
+    "candidatas": 1,
+    "duplicada (pin em 7 dias)": 1
    },
    "Nike": {
-    "candidatas": 1,
+    "candidatas": 2,
+    "duplicada (pin em 7 dias)": 1,
     "publicadas": 1
    },
    "Osklen": {
     "candidatas": 8,
-    "duplicada (pin em 7 dias)": 2,
-    "publicadas": 1,
-    "sobrou (lote cheio)": 5
-   },
-   "Shopee": {
-    "candidatas": 7,
-    "duplicada (pin em 7 dias)": 2,
+    "duplicada (pin em 7 dias)": 3,
     "publicadas": 1,
     "sobrou (lote cheio)": 4
    },
+   "Shopee": {
+    "candidatas": 4,
+    "duplicada (pin em 7 dias)": 3,
+    "sobrou (lote cheio)": 1
+   },
    "Walita": {
     "candidatas": 2,
-    "publicadas": 1,
-    "sobrou (lote cheio)": 1
+    "duplicada (pin em 7 dias)": 1,
+    "publicadas": 1
    }
   }
  },
@@ -923,6 +926,82 @@
      "candidatas": 2,
      "publicadas": 1,
      "sobrou (lote cheio)": 1
+    }
+   }
+  },
+  {
+   "quando": "2026-12-22 11:30",
+   "lote": 8,
+   "pins_pedidos": 8,
+   "amazon_publicadas": 1,
+   "cota_amazon": 3,
+   "amazon_ao_vivo_ate_o_fim": false,
+   "explicacao_amazon": "só 1 de 3: 14 candidatas; duplicada (pin em 7 dias) 3, recusas da Amazon (503) 2, conferida pelo coletor (cache) 1, 503 1, sem conferência recente (Amazon recusando) 9",
+   "lojas": {
+    "Amazon": {
+     "candidatas": 14,
+     "duplicada (pin em 7 dias)": 3,
+     "páginas abertas": 2,
+     "recusas da Amazon (503)": 2,
+     "conferida pelo coletor (cache)": 1,
+     "publicadas": 1,
+     "503": 1,
+     "sem conferência recente (Amazon recusando)": 9
+    },
+    "AliExpress": {
+     "candidatas": 1,
+     "publicadas": 1
+    },
+    "Amakha Paris": {
+     "candidatas": 7,
+     "duplicada (pin em 7 dias)": 3,
+     "publicadas": 3,
+     "sobrou (lote cheio)": 1
+    },
+    "Arno": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "C&A": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Candide": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Giuliana Flores": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Malwee": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Mercado Livre": {
+     "candidatas": 1,
+     "duplicada (pin em 7 dias)": 1
+    },
+    "Nike": {
+     "candidatas": 2,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 1
+    },
+    "Osklen": {
+     "candidatas": 8,
+     "duplicada (pin em 7 dias)": 3,
+     "publicadas": 1,
+     "sobrou (lote cheio)": 4
+    },
+    "Shopee": {
+     "candidatas": 4,
+     "duplicada (pin em 7 dias)": 3,
+     "sobrou (lote cheio)": 1
+    },
+    "Walita": {
+     "candidatas": 2,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 1
     }
    }
   }
