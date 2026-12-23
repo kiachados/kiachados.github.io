@@ -487,15 +487,6 @@
    "bytes": 128031
   },
   {
-   "id": "shopee:58259714025",
-   "slug": "corretivo-natura-una-cobertura-extrema-24h-d55d483b",
-   "pasta": "beleza",
-   "ts": 1796591353,
-   "titulo_pin": "Corretivo Natura Una Cobertura Extrema 24h por R$ 39,90",
-   "descricao": "#publi Corretivo Natura Una Cobertura Extrema 24h de R$ 63,33 por R$ 39,90 na Shopee (37% de desconto). Preço conferido em 06/12 às 18:09: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
-   "bytes": 123278
-  },
-  {
    "id": "shopee:22392646521",
    "slug": "escova-secadora-britania-4-em-1-ecdcc805",
    "pasta": "beleza",
@@ -971,15 +962,6 @@
    "titulo_pin": "Gel creme hidratante facial antimanchas Garnier Vitamina C toque por R$ 27,96",
    "descricao": "#publi Gel creme hidratante facial antimanchas Garnier Vitamina C toque seco 85g de R$ 44,59 por R$ 27,96 na Mercado Livre (37% de desconto). Preço conferido em 15/12 às 22:14: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
    "bytes": 152087
-  },
-  {
-   "id": "shopee:58212710640",
-   "slug": "mascara-de-cilios-lavavel-longa-duracao-955cc449",
-   "pasta": "beleza",
-   "ts": 1797383660,
-   "titulo_pin": "Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume, por R$ 44,90",
-   "descricao": "#publi Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume, Cor Preto, The Colossal Volum' Express Maybelline NY, 8ml de R$ 68,03 por R$ 44,90 na Shopee (34% de desconto). Preço conferido em 15/12 às 22:14: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
-   "bytes": 119204
   },
   {
    "id": "shopee:58259673207",
@@ -2810,6 +2792,110 @@
    "titulo_pin": "Kit Nivea creme facial noturno 7 em 1 com por R$ 45,01",
    "descricao": "#publi Kit Nivea creme facial noturno 7 em 1 com 2 potes de 100g de R$ 75,98 por R$ 45,01 na Mercado Livre (41% de desconto). Preço conferido em 22/12 às 17:30: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
    "bytes": 166761
+  },
+  {
+   "id": "manual:709ba51fda19f66d",
+   "slug": "golden-cookie-cao-adulto-porte-pequeno-9919afed",
+   "pasta": "casa",
+   "ts": 1798021020,
+   "loja": "Amazon",
+   "conferido": "2026-12-23 07:17",
+   "lote": "2026-12-23 07:30",
+   "ordem": 1,
+   "titulo_pin": "GOLDEN COOKIE CAO ADULTO PORTE PEQUENO MAÇÃ E AVEIA por R$ 17,90",
+   "descricao": "#publi GOLDEN COOKIE CAO ADULTO PORTE PEQUENO MAÇÃ E AVEIA 350G de R$ 51,14 por R$ 17,90 na Amazon (65% de desconto). Preço conferido em 23/12 às 07:17: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #casa #cozinha #ofertas #organização",
+   "bytes": 151380
+  },
+  {
+   "id": "manual:0b13c4cd7d92c442",
+   "slug": "veja-limpador-para-limpeza-pesada-cloro-b7b19623",
+   "pasta": "organizacao",
+   "ts": 1798021839,
+   "loja": "Amazon",
+   "conferido": "2026-12-23 07:30",
+   "lote": "2026-12-23 07:30",
+   "ordem": 2,
+   "titulo_pin": "Veja Limpador para Limpeza Pesada Cloro Ativo 1L por R$ 18,40",
+   "descricao": "#publi Veja Limpador para Limpeza Pesada Cloro Ativo 1L de R$ 25,54 por R$ 18,40 na Amazon (28% de desconto). Preço conferido em 23/12 às 07:30: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #organização #limpeza #casaorganizada #ofertas",
+   "bytes": 120988
+  },
+  {
+   "id": "manual:d834b2c01dd89db8",
+   "slug": "saco-para-lavar-roupa-com-ziper-f4d0acb1",
+   "pasta": "casa",
+   "ts": 1798020600,
+   "loja": "Amazon",
+   "conferido": "2026-12-23 07:10",
+   "lote": "2026-12-23 07:30",
+   "ordem": 3,
+   "titulo_pin": "Saco para Lavar Roupa com zíper (50x60cm) | Premium por R$ 13,75",
+   "descricao": "#publi Saco para Lavar Roupa com zíper (50x60cm) | Premium Home (Ref.: 473) de R$ 24,99 por R$ 13,75 na Amazon (45% de desconto). Preço conferido em 23/12 às 07:10: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #casa #cozinha #ofertas #organização",
+   "bytes": 141114
+  },
+  {
+   "id": "manual:158c9ff5b955c022",
+   "slug": "acucar-demerara-organico-50-saches-de-c168c79e",
+   "pasta": "casa",
+   "ts": 1798020480,
+   "loja": "Amazon",
+   "conferido": "2026-12-23 07:08",
+   "lote": "2026-12-23 07:30",
+   "ordem": 4,
+   "titulo_pin": "Açúcar Demerara Orgânico 50 sachês de 5g Native por R$ 9,44",
+   "descricao": "#publi Açúcar Demerara Orgânico 50 sachês de 5g Native de R$ 37,76 por R$ 9,44 na Amazon (75% de desconto). Preço conferido em 23/12 às 07:08: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #casa #cozinha #ofertas #organização",
+   "bytes": 207692
+  },
+  {
+   "id": "manual:5bfde147dade4a42",
+   "slug": "sabonete-liquido-johnson-s-baby-glicerina-e-232821cd",
+   "pasta": "beleza",
+   "ts": 1798020480,
+   "loja": "Amazon",
+   "conferido": "2026-12-23 07:08",
+   "lote": "2026-12-23 07:30",
+   "ordem": 5,
+   "titulo_pin": "Sabonete Líquido Johnson's Baby, Glicerina e Camomila, 400ml por R$ 21,99",
+   "descricao": "#publi Sabonete Líquido Johnson's Baby, Glicerina e Camomila, 400ml de R$ 44,99 por R$ 21,99 na Amazon (51% de desconto). Preço conferido em 23/12 às 07:08: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
+   "bytes": 125196
+  },
+  {
+   "id": "aliexpress:1005003631543127",
+   "slug": "cilios-posticos-maria-5d-w-easy-596f3e02",
+   "pasta": "beleza",
+   "ts": 1798021867,
+   "loja": "AliExpress",
+   "conferido": "2026-12-23 07:31",
+   "lote": "2026-12-23 07:30",
+   "ordem": 6,
+   "titulo_pin": "Cílios Postiços MARIA 5D W Easy Fan para Extensão por R$ 17,69",
+   "descricao": "#publi Cílios Postiços MARIA 5D W Easy Fan para Extensão de Cílios, Atacado de R$ 47,81 por R$ 17,69 na AliExpress (63% de desconto). Preço conferido em 23/12 às 07:31: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
+   "bytes": 162698
+  },
+  {
+   "id": "shopee:58259714025",
+   "slug": "corretivo-natura-una-cobertura-extrema-24h-d55d483b",
+   "pasta": "beleza",
+   "ts": 1798021868,
+   "loja": "Shopee",
+   "conferido": "2026-12-23 07:31",
+   "lote": "2026-12-23 07:30",
+   "ordem": 7,
+   "titulo_pin": "Corretivo Natura Una Cobertura Extrema 24h por R$ 40,26",
+   "descricao": "#publi Corretivo Natura Una Cobertura Extrema 24h de R$ 62,91 por R$ 40,26 na Shopee (36% de desconto). Preço conferido em 23/12 às 07:31: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
+   "bytes": 129215
+  },
+  {
+   "id": "shopee:58212710640",
+   "slug": "mascara-de-cilios-lavavel-longa-duracao-955cc449",
+   "pasta": "beleza",
+   "ts": 1798021871,
+   "loja": "Shopee",
+   "conferido": "2026-12-23 07:31",
+   "lote": "2026-12-23 07:30",
+   "ordem": 8,
+   "titulo_pin": "Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume, por R$ 44,90",
+   "descricao": "#publi Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume, Cor Preto, The Colossal Volum' Express Maybelline NY, 8ml de R$ 68,03 por R$ 44,90 na Shopee (34% de desconto). Preço conferido em 23/12 às 07:31: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
+   "bytes": 119171
   }
  ]
 }
