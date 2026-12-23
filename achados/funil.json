@@ -1,53 +1,54 @@
 {
  "ultima": {
-  "quando": "2026-12-23 11:30",
+  "quando": "2026-12-23 17:30",
   "lote": 8,
   "pins_pedidos": 8,
-  "amazon_publicadas": 5,
+  "amazon_publicadas": 2,
   "cota_amazon": 3,
   "amazon_ao_vivo_ate_o_fim": false,
-  "explicacao_amazon": "cota cumprida: 5 Amazon",
+  "explicacao_amazon": "só 2 de 3: 29 candidatas; link ruim/sem desconto/sem foto 5, duplicada (pin em 7 dias) 8, recusas da Amazon (503) 2, conferida pelo coletor (cache) 2, sem conferência recente (Amazon recusando) 14",
   "lojas": {
    "Amazon": {
-    "candidatas": 34,
-    "link ruim/sem desconto/sem foto": 4,
-    "duplicada (pin em 7 dias)": 7,
+    "candidatas": 29,
+    "link ruim/sem desconto/sem foto": 5,
+    "duplicada (pin em 7 dias)": 8,
     "páginas abertas": 2,
-    "recusas da Amazon (503)": 1,
-    "conferida pelo coletor (cache)": 5,
-    "publicadas": 5,
-    "recusas da Amazon (bloqueio)": 1,
-    "sobrou (lote cheio)": 18
+    "recusas da Amazon (503)": 2,
+    "conferida pelo coletor (cache)": 2,
+    "publicadas": 2,
+    "sem conferência recente (Amazon recusando)": 14
    },
    "AliExpress": {
-    "candidatas": 1,
-    "duplicada (pin em 7 dias)": 1
+    "candidatas": 2,
+    "duplicada (pin em 7 dias)": 1,
+    "preço ilegível/sem conferência": 1
    },
    "Amakha Paris": {
-    "candidatas": 3,
-    "sobrou (lote cheio)": 3
+    "candidatas": 5,
+    "sobrou (lote cheio)": 5
    },
    "C&A": {
-    "candidatas": 2,
-    "publicadas": 1,
+    "candidatas": 5,
+    "duplicada (pin em 7 dias)": 1,
+    "publicadas": 3,
     "sobrou (lote cheio)": 1
    },
    "Drogaria Venancio": {
-    "candidatas": 2,
-    "sobrou (lote cheio)": 2
+    "candidatas": 1,
+    "publicadas": 1
    },
    "Mercado Livre": {
-    "candidatas": 4,
-    "duplicada (pin em 7 dias)": 2,
-    "publicadas": 2
+    "candidatas": 2,
+    "duplicada (pin em 7 dias)": 2
    },
    "Osklen": {
-    "candidatas": 2,
-    "sobrou (lote cheio)": 2
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
    },
    "Shopee": {
-    "candidatas": 6,
-    "duplicada (pin em 7 dias)": 4,
+    "candidatas": 5,
+    "duplicada (pin em 7 dias)": 1,
+    "publicadas": 2,
     "sobrou (lote cheio)": 2
    }
   }
@@ -1148,6 +1149,60 @@
     "Shopee": {
      "candidatas": 6,
      "duplicada (pin em 7 dias)": 4,
+     "sobrou (lote cheio)": 2
+    }
+   }
+  },
+  {
+   "quando": "2026-12-23 17:30",
+   "lote": 8,
+   "pins_pedidos": 8,
+   "amazon_publicadas": 2,
+   "cota_amazon": 3,
+   "amazon_ao_vivo_ate_o_fim": false,
+   "explicacao_amazon": "só 2 de 3: 29 candidatas; link ruim/sem desconto/sem foto 5, duplicada (pin em 7 dias) 8, recusas da Amazon (503) 2, conferida pelo coletor (cache) 2, sem conferência recente (Amazon recusando) 14",
+   "lojas": {
+    "Amazon": {
+     "candidatas": 29,
+     "link ruim/sem desconto/sem foto": 5,
+     "duplicada (pin em 7 dias)": 8,
+     "páginas abertas": 2,
+     "recusas da Amazon (503)": 2,
+     "conferida pelo coletor (cache)": 2,
+     "publicadas": 2,
+     "sem conferência recente (Amazon recusando)": 14
+    },
+    "AliExpress": {
+     "candidatas": 2,
+     "duplicada (pin em 7 dias)": 1,
+     "preço ilegível/sem conferência": 1
+    },
+    "Amakha Paris": {
+     "candidatas": 5,
+     "sobrou (lote cheio)": 5
+    },
+    "C&A": {
+     "candidatas": 5,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 3,
+     "sobrou (lote cheio)": 1
+    },
+    "Drogaria Venancio": {
+     "candidatas": 1,
+     "publicadas": 1
+    },
+    "Mercado Livre": {
+     "candidatas": 2,
+     "duplicada (pin em 7 dias)": 2
+    },
+    "Osklen": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Shopee": {
+     "candidatas": 5,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 2,
      "sobrou (lote cheio)": 2
     }
    }
