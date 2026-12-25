@@ -1,22 +1,23 @@
 {
  "ultima": {
-  "quando": "2026-12-25 11:30",
+  "quando": "2026-12-25 17:30",
   "lote": 8,
   "pins_pedidos": 8,
-  "amazon_publicadas": 3,
+  "amazon_publicadas": 4,
   "cota_amazon": 3,
   "amazon_ao_vivo_ate_o_fim": false,
-  "explicacao_amazon": "cota cumprida: 3 Amazon",
+  "explicacao_amazon": "cota cumprida: 4 Amazon",
   "lojas": {
    "Amazon": {
-    "candidatas": 28,
+    "candidatas": 24,
     "link ruim/sem desconto/sem foto": 1,
-    "duplicada (pin em 7 dias)": 9,
-    "páginas abertas": 2,
-    "recusas da Amazon (503)": 2,
-    "conferida pelo coletor (cache)": 3,
-    "publicadas": 3,
-    "sem conferência recente (Amazon recusando)": 15
+    "duplicada (pin em 7 dias)": 5,
+    "páginas abertas": 8,
+    "recusas da Amazon (503)": 5,
+    "503": 4,
+    "publicadas": 4,
+    "conferida pelo coletor (cache)": 1,
+    "sem conferência recente (Amazon recusando)": 10
    },
    "AliExpress": {
     "candidatas": 2,
@@ -28,86 +29,27 @@
     "sobrou (lote cheio)": 1
    },
    "C&A": {
-    "candidatas": 5,
-    "duplicada (pin em 7 dias)": 2,
-    "publicadas": 3
+    "candidatas": 6,
+    "duplicada (pin em 7 dias)": 4,
+    "sobrou (lote cheio)": 2
    },
    "Nike": {
-    "candidatas": 1,
-    "sobrou (lote cheio)": 1
+    "candidatas": 2,
+    "sobrou (lote cheio)": 2
+   },
+   "Osklen": {
+    "candidatas": 2,
+    "sobrou (lote cheio)": 2
    },
    "Shopee": {
-    "candidatas": 8,
-    "duplicada (pin em 7 dias)": 6,
-    "publicadas": 1,
+    "candidatas": 9,
+    "duplicada (pin em 7 dias)": 5,
+    "publicadas": 3,
     "sobrou (lote cheio)": 1
    }
   }
  },
  "rodadas": [
-  {
-   "quando": "2026-12-18 17:30",
-   "lote": 8,
-   "pins_pedidos": 8,
-   "amazon_publicadas": 1,
-   "cota_amazon": 3,
-   "amazon_ao_vivo_ate_o_fim": true,
-   "explicacao_amazon": "só 1 de 3: 14 candidatas; link ruim/sem desconto/sem foto 7, duplicada (pin em 7 dias) 6, recusas da Amazon (503) 1, conferida pelo coletor (cache) 1",
-   "lojas": {
-    "Amazon": {
-     "candidatas": 14,
-     "link ruim/sem desconto/sem foto": 7,
-     "duplicada (pin em 7 dias)": 6,
-     "páginas abertas": 1,
-     "recusas da Amazon (503)": 1,
-     "conferida pelo coletor (cache)": 1,
-     "publicadas": 1
-    },
-    "Adidas": {
-     "candidatas": 5,
-     "duplicada (pin em 7 dias)": 1,
-     "sobrou (lote cheio)": 4
-    },
-    "AliExpress": {
-     "candidatas": 3,
-     "duplicada (pin em 7 dias)": 2,
-     "sobrou (lote cheio)": 1
-    },
-    "Arno": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "C&A": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Nike": {
-     "candidatas": 5,
-     "duplicada (pin em 7 dias)": 3,
-     "sobrou (lote cheio)": 2
-    },
-    "Polishop": {
-     "candidatas": 3,
-     "sobrou (lote cheio)": 3
-    },
-    "Rovitex": {
-     "candidatas": 7,
-     "duplicada (pin em 7 dias)": 2,
-     "publicadas": 3,
-     "sobrou (lote cheio)": 2
-    },
-    "Shark-Ninja": {
-     "candidatas": 2,
-     "sobrou (lote cheio)": 2
-    },
-    "Shopee": {
-     "candidatas": 14,
-     "duplicada (pin em 7 dias)": 4,
-     "publicadas": 4,
-     "sobrou (lote cheio)": 6
-    }
-   }
-  },
   {
    "quando": "2026-12-19 07:30",
    "lote": 8,
@@ -1330,6 +1272,56 @@
      "candidatas": 8,
      "duplicada (pin em 7 dias)": 6,
      "publicadas": 1,
+     "sobrou (lote cheio)": 1
+    }
+   }
+  },
+  {
+   "quando": "2026-12-25 17:30",
+   "lote": 8,
+   "pins_pedidos": 8,
+   "amazon_publicadas": 4,
+   "cota_amazon": 3,
+   "amazon_ao_vivo_ate_o_fim": false,
+   "explicacao_amazon": "cota cumprida: 4 Amazon",
+   "lojas": {
+    "Amazon": {
+     "candidatas": 24,
+     "link ruim/sem desconto/sem foto": 1,
+     "duplicada (pin em 7 dias)": 5,
+     "páginas abertas": 8,
+     "recusas da Amazon (503)": 5,
+     "503": 4,
+     "publicadas": 4,
+     "conferida pelo coletor (cache)": 1,
+     "sem conferência recente (Amazon recusando)": 10
+    },
+    "AliExpress": {
+     "candidatas": 2,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 1
+    },
+    "Amakha Paris": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "C&A": {
+     "candidatas": 6,
+     "duplicada (pin em 7 dias)": 4,
+     "sobrou (lote cheio)": 2
+    },
+    "Nike": {
+     "candidatas": 2,
+     "sobrou (lote cheio)": 2
+    },
+    "Osklen": {
+     "candidatas": 2,
+     "sobrou (lote cheio)": 2
+    },
+    "Shopee": {
+     "candidatas": 9,
+     "duplicada (pin em 7 dias)": 5,
+     "publicadas": 3,
      "sobrou (lote cheio)": 1
     }
    }
