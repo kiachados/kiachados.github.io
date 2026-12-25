@@ -982,15 +982,6 @@
    "bytes": 136923
   },
   {
-   "id": "shopee:48715861014",
-   "slug": "serum-facial-nutritivo-coco-melu-ruby-85f48d63",
-   "pasta": "beleza",
-   "ts": 1797417020,
-   "titulo_pin": "SERUM FACIAL NUTRITIVO COCO MELU RUBY ROSE VEGANO por R$ 12,90",
-   "descricao": "#publi SERUM FACIAL NUTRITIVO COCO MELU RUBY ROSE VEGANO de R$ 19,85 por R$ 12,90 na Shopee (35% de desconto). Preço conferido em 16/12 às 07:30: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
-   "bytes": 123127
-  },
-  {
    "id": "lomadee:2e12febc:252",
    "slug": "521-vip-rose-100ml-insp-f85fc6e3",
    "pasta": "beleza",
@@ -3466,6 +3457,110 @@
    "titulo_pin": "Primer Blur Natura Una 30ml por R$ 71,92",
    "descricao": "#publi Primer Blur Natura Una 30ml de R$ 89,90 por R$ 71,92 na Shopee (20% de desconto). Preço conferido em 25/12 às 07:30: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
    "bytes": 122288
+  },
+  {
+   "id": "manual:2c0ff3bfecc5f3a0",
+   "slug": "3-coracoes-capsula-cafe-com-leite-621dd707",
+   "pasta": "casa",
+   "ts": 1798207620,
+   "loja": "Amazon",
+   "conferido": "2026-12-25 11:07",
+   "lote": "2026-12-25 11:30",
+   "ordem": 1,
+   "titulo_pin": "3 Corações Cápsula Café com Leite TRES - 10 por R$ 19,90",
+   "descricao": "#publi 3 Corações Cápsula Café com Leite TRES - 10 unidades de R$ 24,99 por R$ 19,90 na Amazon (20% de desconto). Preço conferido em 25/12 às 11:07: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #casa #cozinha #ofertas #organização",
+   "bytes": 127905
+  },
+  {
+   "id": "manual:4f1b7c82d0264b50",
+   "slug": "bionature-areia-higienica-para-gatos-biodegradav-edd06e82",
+   "pasta": "casa",
+   "ts": 1798207560,
+   "loja": "Amazon",
+   "conferido": "2026-12-25 11:06",
+   "lote": "2026-12-25 11:30",
+   "ordem": 2,
+   "titulo_pin": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 2kg por R$ 22,63",
+   "descricao": "#publi Bionature Areia Higiênica para Gatos Biodegradável Wisecat 2kg de R$ 32,90 por R$ 22,63 na Amazon (31% de desconto). Preço conferido em 25/12 às 11:06: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #casa #cozinha #ofertas #organização",
+   "bytes": 153809
+  },
+  {
+   "id": "manual:98985e7d3986989b",
+   "slug": "granado-colonia-vintage-baunilha-acafrao-7f781098",
+   "pasta": "beleza",
+   "ts": 1798200240,
+   "loja": "Amazon",
+   "conferido": "2026-12-25 09:04",
+   "lote": "2026-12-25 11:30",
+   "ordem": 3,
+   "titulo_pin": "Granado Colônia, Vintage, Baunilha & Açafrão, 300ml por R$ 182,92",
+   "descricao": "#publi Granado Colônia, Vintage, Baunilha & Açafrão, 300ml de R$ 278,00 por R$ 182,92 na Amazon (34% de desconto). Preço conferido em 25/12 às 09:04: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
+   "bytes": 137213
+  },
+  {
+   "id": "aliexpress:1005002087770004",
+   "slug": "maria-yy-em-forma-de-cilios-34dd6b94",
+   "pasta": "beleza",
+   "ts": 1798209040,
+   "loja": "AliExpress",
+   "conferido": "2026-12-25 11:30",
+   "lote": "2026-12-25 11:30",
+   "ordem": 4,
+   "titulo_pin": "Maria yy em forma de cílios clusters beleza 0.07 por R$ 14,69",
+   "descricao": "#publi Maria yy em forma de cílios clusters beleza 0.07 y fio tipo marrom cílios extensão de R$ 45,91 por R$ 14,69 na AliExpress (68% de desconto). Preço conferido em 25/12 às 11:30: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
+   "bytes": 156089
+  },
+  {
+   "id": "shopee:48715861014",
+   "slug": "serum-facial-nutritivo-coco-melu-ruby-85f48d63",
+   "pasta": "beleza",
+   "ts": 1798209042,
+   "loja": "Shopee",
+   "conferido": "2026-12-25 11:30",
+   "lote": "2026-12-25 11:30",
+   "ordem": 5,
+   "titulo_pin": "SERUM FACIAL NUTRITIVO COCO MELU RUBY ROSE VEGANO por R$ 12,90",
+   "descricao": "#publi SERUM FACIAL NUTRITIVO COCO MELU RUBY ROSE VEGANO de R$ 19,85 por R$ 12,90 na Shopee (35% de desconto). Preço conferido em 25/12 às 11:30: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #beleza #skincare #ofertas #autocuidado",
+   "bytes": 123040
+  },
+  {
+   "id": "awin:cea:ce0650470c2f73",
+   "slug": "calcinha-fio-dental-de-renda-com-69dda399",
+   "pasta": "moda",
+   "ts": 1798209046,
+   "loja": "C&A",
+   "conferido": "2026-12-25 11:30",
+   "lote": "2026-12-25 11:30",
+   "ordem": 6,
+   "titulo_pin": "calcinha fio dental de renda com lurex off white por R$ 9,99",
+   "descricao": "#publi calcinha fio dental de renda com lurex off white de R$ 29,99 por R$ 9,99 na C&A (67% de desconto). Preço conferido em 25/12 às 11:30: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #moda #looks #ofertas #promoção",
+   "bytes": 138785
+  },
+  {
+   "id": "awin:cea:569b79cfe6b9ca",
+   "slug": "blusa-feminina-de-laise-manga-curta-9bc25516",
+   "pasta": "moda",
+   "ts": 1798209047,
+   "loja": "C&A",
+   "conferido": "2026-12-25 11:30",
+   "lote": "2026-12-25 11:30",
+   "ordem": 7,
+   "titulo_pin": "blusa feminina de laise manga curta plus size vermelha por R$ 49,99",
+   "descricao": "#publi blusa feminina de laise manga curta plus size vermelha de R$ 119,99 por R$ 49,99 na C&A (58% de desconto). Preço conferido em 25/12 às 11:30: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #moda #looks #ofertas #promoção",
+   "bytes": 130973
+  },
+  {
+   "id": "awin:cea:7af7570e1d66c7",
+   "slug": "bolsa-clutch-feminina-acetinada-mindset-cinza-2ffcff45",
+   "pasta": "moda",
+   "ts": 1798209048,
+   "loja": "C&A",
+   "conferido": "2026-12-25 11:30",
+   "lote": "2026-12-25 11:30",
+   "ordem": 8,
+   "titulo_pin": "bolsa clutch feminina acetinada mindset cinza por R$ 99,99",
+   "descricao": "#publi bolsa clutch feminina acetinada mindset cinza de R$ 239,99 por R$ 99,99 na C&A (58% de desconto). Preço conferido em 25/12 às 11:30: preço de loja muda rápido. Todo dia tem achados assim, grátis, no canal KiAchados! do WhatsApp (ninguém vê seu número). #achadinhos #moda #looks #ofertas #promoção",
+   "bytes": 133550
   }
  ]
 }
