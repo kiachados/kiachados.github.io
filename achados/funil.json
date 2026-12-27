@@ -1,125 +1,64 @@
 {
  "ultima": {
-  "quando": "2026-12-27 11:30",
+  "quando": "2026-12-27 17:30",
   "lote": 8,
   "pins_pedidos": 8,
-  "amazon_publicadas": 1,
+  "amazon_publicadas": 4,
   "cota_amazon": 3,
   "amazon_ao_vivo_ate_o_fim": false,
-  "explicacao_amazon": "só 1 de 3: 14 candidatas; link ruim/sem desconto/sem foto 1, duplicada (pin em 7 dias) 1, recusas da Amazon (503) 3, 503 3, preço subiu 1, sem conferência recente (Amazon recusando) 7",
+  "explicacao_amazon": "cota cumprida: 4 Amazon",
   "lojas": {
    "Amazon": {
-    "candidatas": 14,
-    "link ruim/sem desconto/sem foto": 1,
+    "candidatas": 16,
+    "link ruim/sem desconto/sem foto": 3,
     "duplicada (pin em 7 dias)": 1,
-    "páginas abertas": 5,
-    "publicadas": 1,
-    "recusas da Amazon (503)": 3,
-    "503": 3,
-    "preço subiu": 1,
-    "sem conferência recente (Amazon recusando)": 7
+    "páginas abertas": 2,
+    "recusas da Amazon (503)": 2,
+    "conferida pelo coletor (cache)": 4,
+    "publicadas": 4,
+    "sem conferência recente (Amazon recusando)": 8
+   },
+   "AliExpress": {
+    "candidatas": 1,
+    "publicadas": 1
    },
    "C&A": {
     "candidatas": 7,
-    "duplicada (pin em 7 dias)": 3,
-    "publicadas": 4
+    "duplicada (pin em 7 dias)": 4,
+    "publicadas": 3
    },
    "Cotton On": {
-    "candidatas": 8,
-    "sobrou (lote cheio)": 8
+    "candidatas": 6,
+    "sobrou (lote cheio)": 6
+   },
+   "Drogaria Venancio": {
+    "candidatas": 2,
+    "sobrou (lote cheio)": 2
    },
    "Mercado Livre": {
-    "candidatas": 3,
-    "duplicada (pin em 7 dias)": 2,
-    "publicadas": 1
+    "candidatas": 2,
+    "sobrou (lote cheio)": 2
+   },
+   "Morena Rosa": {
+    "candidatas": 1,
+    "sobrou (lote cheio)": 1
    },
    "Nike": {
-    "candidatas": 6,
-    "publicadas": 2,
+    "candidatas": 4,
     "sobrou (lote cheio)": 4
    },
    "Shopee": {
     "candidatas": 7,
-    "duplicada (pin em 7 dias)": 6,
-    "sobrou (lote cheio)": 1
+    "duplicada (pin em 7 dias)": 3,
+    "sobrou (lote cheio)": 4
+   },
+   "Simple Organic": {
+    "candidatas": 2,
+    "sobrou (lote cheio)": 2
    }
   }
  },
  "rodadas": [
-  {
-   "quando": "2026-12-20 17:30",
-   "lote": 8,
-   "pins_pedidos": 8,
-   "amazon_publicadas": 2,
-   "cota_amazon": 3,
-   "amazon_ao_vivo_ate_o_fim": false,
-   "explicacao_amazon": "só 2 de 3: 15 candidatas; link ruim/sem desconto/sem foto 1, duplicada (pin em 7 dias) 6, recusas da Amazon (bloqueio) 1, conferida pelo coletor (cache) 2, recusas da Amazon (503) 1, sem conferência recente (Amazon recusando) 6",
-   "lojas": {
-    "Amazon": {
-     "candidatas": 15,
-     "link ruim/sem desconto/sem foto": 1,
-     "duplicada (pin em 7 dias)": 6,
-     "páginas abertas": 2,
-     "recusas da Amazon (bloqueio)": 1,
-     "conferida pelo coletor (cache)": 2,
-     "publicadas": 2,
-     "recusas da Amazon (503)": 1,
-     "sem conferência recente (Amazon recusando)": 6
-    },
-    "Adidas": {
-     "candidatas": 4,
-     "publicadas": 1,
-     "sobrou (lote cheio)": 3
-    },
-    "AliExpress": {
-     "candidatas": 2,
-     "duplicada (pin em 7 dias)": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Brinox": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Drogaria Venancio": {
-     "candidatas": 2,
-     "duplicada (pin em 7 dias)": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Malwee": {
-     "candidatas": 4,
-     "duplicada (pin em 7 dias)": 1,
-     "publicadas": 2,
-     "sobrou (lote cheio)": 1
-    },
-    "Maria Valentina": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Mercado Livre": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Nike": {
-     "candidatas": 8,
-     "duplicada (pin em 7 dias)": 4,
-     "sobrou (lote cheio)": 4
-    },
-    "Shopee": {
-     "candidatas": 10,
-     "duplicada (pin em 7 dias)": 1,
-     "publicadas": 3,
-     "sobrou (lote cheio)": 6
-    },
-    "Simple Organic": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Walita": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    }
-   }
-  },
   {
    "quando": "2026-12-21 07:31",
    "lote": 8,
@@ -1265,6 +1204,65 @@
      "candidatas": 7,
      "duplicada (pin em 7 dias)": 6,
      "sobrou (lote cheio)": 1
+    }
+   }
+  },
+  {
+   "quando": "2026-12-27 17:30",
+   "lote": 8,
+   "pins_pedidos": 8,
+   "amazon_publicadas": 4,
+   "cota_amazon": 3,
+   "amazon_ao_vivo_ate_o_fim": false,
+   "explicacao_amazon": "cota cumprida: 4 Amazon",
+   "lojas": {
+    "Amazon": {
+     "candidatas": 16,
+     "link ruim/sem desconto/sem foto": 3,
+     "duplicada (pin em 7 dias)": 1,
+     "páginas abertas": 2,
+     "recusas da Amazon (503)": 2,
+     "conferida pelo coletor (cache)": 4,
+     "publicadas": 4,
+     "sem conferência recente (Amazon recusando)": 8
+    },
+    "AliExpress": {
+     "candidatas": 1,
+     "publicadas": 1
+    },
+    "C&A": {
+     "candidatas": 7,
+     "duplicada (pin em 7 dias)": 4,
+     "publicadas": 3
+    },
+    "Cotton On": {
+     "candidatas": 6,
+     "sobrou (lote cheio)": 6
+    },
+    "Drogaria Venancio": {
+     "candidatas": 2,
+     "sobrou (lote cheio)": 2
+    },
+    "Mercado Livre": {
+     "candidatas": 2,
+     "sobrou (lote cheio)": 2
+    },
+    "Morena Rosa": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Nike": {
+     "candidatas": 4,
+     "sobrou (lote cheio)": 4
+    },
+    "Shopee": {
+     "candidatas": 7,
+     "duplicada (pin em 7 dias)": 3,
+     "sobrou (lote cheio)": 4
+    },
+    "Simple Organic": {
+     "candidatas": 2,
+     "sobrou (lote cheio)": 2
     }
    }
   }
