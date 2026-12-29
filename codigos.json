@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 15:32",
+"gerado_em": "29/12/2026 16:03",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -8,14 +8,6 @@
 "loja": "Adidas",
 "preco": 329.99,
 "pagina": "https://kiachados.com.br/?q=ADD-064"
-},
-{
-"codigo": "ADD-148",
-"id": "awin:adidas:JZ6941",
-"titulo": "Camisa II Alemanha 1994 Homem adidas",
-"loja": "Adidas",
-"preco": 359.99,
-"pagina": "https://kiachados.com.br/?q=ADD-148"
 },
 {
 "codigo": "ADD-329",
@@ -818,20 +810,12 @@
 "pagina": "https://kiachados.com.br/?q=FNK-310"
 },
 {
-"codigo": "INS-395",
-"id": "rak:50056:oversized-t-shirt-inlounge",
-"titulo": "Camiseta Oversized Masculina Comfy InLounge",
-"loja": "Insider",
-"preco": 149.0,
-"pagina": "https://kiachados.com.br/?q=INS-395"
-},
-{
-"codigo": "INS-396",
-"id": "rak:50056:legging-fitness-sustentia-seamless-feminino",
-"titulo": "Legging Fitness Sustentia Seamless Feminino",
-"loja": "Insider",
-"preco": 199.0,
-"pagina": "https://kiachados.com.br/?q=INS-396"
+"codigo": "FNK-311",
+"id": "catalogo:www.funko.com.br:1517",
+"titulo": "Boneco Funko Pop! Gasparzinho 30 anos - Gasparzinho Chef",
+"loja": "FUNKO",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=FNK-311"
 },
 {
 "codigo": "INS-399",
@@ -1018,6 +1002,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-038"
 },
 {
+"codigo": "MLV-039",
+"id": "",
+"titulo": "Basic Whey Growth Supplements sabor chocolate 1kg",
+"loja": "Mercado Livre",
+"preco": 69.99,
+"pagina": "https://kiachados.com.br/?q=MLV-039"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1136,14 +1128,6 @@
 "loja": "Nike",
 "preco": 805.26,
 "pagina": "https://kiachados.com.br/?q=NKE-233"
-},
-{
-"codigo": "NKE-241",
-"id": "awin:nike:DV8315010",
-"titulo": "Regata Nike Sportswear Collection Feminina - preto",
-"loja": "Nike",
-"preco": 189.47,
-"pagina": "https://kiachados.com.br/?q=NKE-241"
 },
 {
 "codigo": "NKE-283",
@@ -1346,6 +1330,14 @@
 "pagina": "https://kiachados.com.br/?q=PLS-092"
 },
 {
+"codigo": "PLS-194",
+"id": "awin:47328160151",
+"titulo": "Modelador Corporal Feminino - Regata Fitnow Polishop - T-Shirt - Outlet | Preto - G",
+"loja": "Polishop",
+"preco": 59.9,
+"pagina": "https://kiachados.com.br/?q=PLS-194"
+},
+{
 "codigo": "PUM-002",
 "id": "",
 "titulo": "Calça Legging Cintura Alta Flared Essentials Feminina",
@@ -1544,6 +1536,14 @@
 "loja": "Shopee",
 "preco": 97.0,
 "pagina": "https://kiachados.com.br/?q=SHP-2099"
+},
+{
+"codigo": "SHP-2528",
+"id": "shopee:25834703616",
+"titulo": "Missha Blush Algodão 8 Cores/Contorno 5 4g",
+"loja": "Shopee",
+"preco": 26.98,
+"pagina": "https://kiachados.com.br/?q=SHP-2528"
 },
 {
 "codigo": "SHP-2618",
