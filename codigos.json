@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 17:13",
+"gerado_em": "29/12/2026 17:52",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -112,22 +112,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-119",
-"id": "",
-"titulo": "Colônia Refrescante Johnson's Baby, Lavanda, 400ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-119"
-},
-{
-"codigo": "AMZ-120",
-"id": "",
-"titulo": "Kit Faber-Castell Clássicos, 22 Peças",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-120"
 },
 {
 "codigo": "AMZ-121",
@@ -402,6 +386,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-154"
 },
 {
+"codigo": "AMZ-155",
+"id": "",
+"titulo": "Kit 3X Pares Meia Cano Médio Atoalhada Ref 4530 Tamanho 39 a 43 - Puma (3X Preto)",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-155"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -642,6 +634,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16100"
 },
 {
+"codigo": "CEA-16101",
+"id": "",
+"titulo": "Camisola Feminina Alça Fina com Renda Preta C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16101"
+},
+{
 "codigo": "CND-486",
 "id": "catalogo:www.candide.com.br:1653",
 "titulo": "Boneco Colecionável 6cm Super Mario - Toad Felino",
@@ -824,14 +824,6 @@
 "loja": "Insider",
 "preco": 178.0,
 "pagina": "https://kiachados.com.br/?q=INS-400"
-},
-{
-"codigo": "INS-405",
-"id": "rak:50056:vestido-curto-tube-dress-feminino",
-"titulo": "Vestido Curto Tube Dress",
-"loja": "Insider",
-"preco": 249.0,
-"pagina": "https://kiachados.com.br/?q=INS-405"
 },
 {
 "codigo": "KBM-1052",
@@ -1018,6 +1010,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-042"
 },
 {
+"codigo": "MLV-043",
+"id": "",
+"titulo": "Hidratante corporal Natura Tododia Pistache 400ml",
+"loja": "Mercado Livre",
+"preco": 49.7,
+"pagina": "https://kiachados.com.br/?q=MLV-043"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1152,14 +1152,6 @@
 "loja": "Nike",
 "preco": 378.94,
 "pagina": "https://kiachados.com.br/?q=NKE-296"
-},
-{
-"codigo": "NKE-4660",
-"id": "awin:nike:DX6821010",
-"titulo": "Top Nike Swoosh Feminino - preto",
-"loja": "Nike",
-"preco": 157.88,
-"pagina": "https://kiachados.com.br/?q=NKE-4660"
 },
 {
 "codigo": "NKE-4662",
@@ -1752,14 +1744,6 @@
 "loja": "Shopee",
 "preco": 38.4,
 "pagina": "https://kiachados.com.br/?q=SHP-2763"
-},
-{
-"codigo": "SMP-110",
-"id": "",
-"titulo": "Kit Calmante Pele Sensível Simple Organic (Gel de Limpeza Suave + Ultra Sérum Niacinamida + Hidratante Multirreparador)",
-"loja": "Simple Organic",
-"preco": 128.0,
-"pagina": "https://kiachados.com.br/?q=SMP-110"
 },
 {
 "codigo": "SMP-111",
