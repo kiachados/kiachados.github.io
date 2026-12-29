@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 19:13",
+"gerado_em": "29/12/2026 19:53",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -426,6 +426,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-159"
 },
 {
+"codigo": "AMZ-160",
+"id": "",
+"titulo": "Red Bull, Pomelo, 473ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-160"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -456,6 +464,14 @@
 "loja": "Arno",
 "preco": 239.99,
 "pagina": "https://kiachados.com.br/?q=ARN-011"
+},
+{
+"codigo": "BRA-011",
+"id": "rak:54095:260",
+"titulo": "Blonde Repair - Leave In de Tratamento para Loiras 200ml",
+"loja": "Braé",
+"preco": 49.9,
+"pagina": "https://kiachados.com.br/?q=BRA-011"
 },
 {
 "codigo": "BRN-001",
@@ -568,6 +584,14 @@
 "loja": "C&A",
 "preco": 89.99,
 "pagina": "https://kiachados.com.br/?q=CEA-594"
+},
+{
+"codigo": "CEA-618",
+"id": "awin:cea:f2f94ecc627739",
+"titulo": "Vestido curto feminino acetinado alça com strass e fenda preto",
+"loja": "C&A",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=CEA-618"
 },
 {
 "codigo": "CEA-624",
@@ -1402,14 +1426,6 @@
 "pagina": "https://kiachados.com.br/?q=PLS-195"
 },
 {
-"codigo": "PUM-002",
-"id": "",
-"titulo": "Calça Legging Cintura Alta Flared Essentials Feminina",
-"loja": "Puma",
-"preco": 149.99,
-"pagina": "https://kiachados.com.br/?q=PUM-002"
-},
-{
 "codigo": "RCH-011",
 "id": "",
 "titulo": "Calça Pantalona Feminina UltraCotton em Algodão Cinza Escuro Mescla Riachuelo (PP ao GG)",
@@ -1506,6 +1522,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-287"
 },
 {
+"codigo": "SHP-300",
+"id": "shopee:50066175703",
+"titulo": "Kit Com 6 Calcinhas DelRio Biquíni Microfibra Confortável Feminina Original",
+"loja": "Shopee",
+"preco": 66.99,
+"pagina": "https://kiachados.com.br/?q=SHP-300"
+},
+{
 "codigo": "SHP-486",
 "id": "shopee:58204153704",
 "titulo": "Kit Shampoo + Condicionador + Creme para Pentear 300ml SOS Cachos Kids Hidratação Salon Line",
@@ -1576,14 +1600,6 @@
 "loja": "Shopee",
 "preco": 124.99,
 "pagina": "https://kiachados.com.br/?q=SHP-1946"
-},
-{
-"codigo": "SHP-1969",
-"id": "shopee:22693126088",
-"titulo": "Batedeira Planetária Oster 4L 850W Preto/inox 220V OBAT641-220",
-"loja": "Shopee",
-"preco": 468.0,
-"pagina": "https://kiachados.com.br/?q=SHP-1969"
 },
 {
 "codigo": "SHP-2091",
