@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 16:37",
+"gerado_em": "29/12/2026 17:13",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -882,14 +882,6 @@
 "pagina": "https://kiachados.com.br/?q=LRS-008"
 },
 {
-"codigo": "MRV-112",
-"id": "",
-"titulo": "Vestido Maria.Valentina Ajustado Decote Reto Sem Manga Midi Bege (PP ao G)",
-"loja": "Maria Valentina",
-"preco": 449.95,
-"pagina": "https://kiachados.com.br/?q=MRV-112"
-},
-{
 "codigo": "MLV-024",
 "id": "",
 "titulo": "Kit 4 Travesseiros 50x70 Toque De Pluma Médio Antialérgico",
@@ -1016,6 +1008,14 @@
 "loja": "Mercado Livre",
 "preco": 42.64,
 "pagina": "https://kiachados.com.br/?q=MLV-041"
+},
+{
+"codigo": "MLV-042",
+"id": "",
+"titulo": "Perfume feminino Elegance Blue Amakha Paris 15ml",
+"loja": "Mercado Livre",
+"preco": 27.64,
+"pagina": "https://kiachados.com.br/?q=MLV-042"
 },
 {
 "codigo": "MRN-564",
@@ -1378,6 +1378,14 @@
 "pagina": "https://kiachados.com.br/?q=RCH-011"
 },
 {
+"codigo": "RCH-012",
+"id": "",
+"titulo": "Blusa Oversized Feminina em Moletom com Felpa Bege Claro Juliana Jabour Special Edition Riachuelo (P, M, G)",
+"loja": "Riachuelo",
+"preco": 115.99,
+"pagina": "https://kiachados.com.br/?q=RCH-012"
+},
+{
 "codigo": "SHP-027",
 "id": "shopee:24688533489",
 "titulo": "[NEW] Laneige Lip Glowy Balm 10g 9 Tipos Envio Da Coreia",
@@ -1408,6 +1416,14 @@
 "loja": "Shopee",
 "preco": 16.6,
 "pagina": "https://kiachados.com.br/?q=SHP-210"
+},
+{
+"codigo": "SHP-228",
+"id": "shopee:58259714025",
+"titulo": "Corretivo Natura Una Cobertura Extrema 24h",
+"loja": "Shopee",
+"preco": 40.26,
+"pagina": "https://kiachados.com.br/?q=SHP-228"
 },
 {
 "codigo": "SHP-266",
