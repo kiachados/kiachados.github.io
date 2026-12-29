@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 17:52",
+"gerado_em": "29/12/2026 18:33",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -394,6 +394,30 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-155"
 },
 {
+"codigo": "AMZ-156",
+"id": "",
+"titulo": "Granado Sabonete Líquido Bebê, Lavanda, 500ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-156"
+},
+{
+"codigo": "AMZ-157",
+"id": "",
+"titulo": "Açúcar em Cubos União, 250g",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-157"
+},
+{
+"codigo": "AMZ-158",
+"id": "",
+"titulo": "Pads de Tônico Medicube Zero Pore Pad, 70 Unidades",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-158"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -714,14 +738,6 @@
 "pagina": "https://kiachados.com.br/?q=CNT-033"
 },
 {
-"codigo": "CTT-171",
-"id": "rak:47675:6339340-04",
-"titulo": "Calça - Ultra Soft Contour 7/8 Length Tight",
-"loja": "Cotton On",
-"preco": 105.0,
-"pagina": "https://kiachados.com.br/?q=CTT-171"
-},
-{
 "codigo": "CTT-173",
 "id": "rak:47675:6340156-18",
 "titulo": "Calça - Ultra Soft Low Rise Straight Leg Pant",
@@ -995,10 +1011,10 @@
 },
 {
 "codigo": "MLV-041",
-"id": "",
+"id": "manual:3b72c40f79052413",
 "titulo": "Hidratante facial Sallve beta-glucan e fitoesqualano 40g",
 "loja": "Mercado Livre",
-"preco": 42.64,
+"preco": 40.45,
 "pagina": "https://kiachados.com.br/?q=MLV-041"
 },
 {
@@ -1016,6 +1032,14 @@
 "loja": "Mercado Livre",
 "preco": 49.7,
 "pagina": "https://kiachados.com.br/?q=MLV-043"
+},
+{
+"codigo": "MLV-044",
+"id": "manual:e7a658506dccfdc8",
+"titulo": "Perfume Lancôme Idôle Power EDP Intense feminino 25ml",
+"loja": "Mercado Livre",
+"preco": 364.09,
+"pagina": "https://kiachados.com.br/?q=MLV-044"
 },
 {
 "codigo": "MRN-564",
@@ -1378,6 +1402,14 @@
 "pagina": "https://kiachados.com.br/?q=RCH-012"
 },
 {
+"codigo": "RCH-013",
+"id": "",
+"titulo": "Vestido Curto Evasê Preto Manga Longa Riachuelo (PP, P, M)",
+"loja": "Riachuelo",
+"preco": 125.99,
+"pagina": "https://kiachados.com.br/?q=RCH-013"
+},
+{
 "codigo": "SHP-027",
 "id": "shopee:24688533489",
 "titulo": "[NEW] Laneige Lip Glowy Balm 10g 9 Tipos Envio Da Coreia",
@@ -1586,14 +1618,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2618"
 },
 {
-"codigo": "SHP-2679",
-"id": "shopee:51314684771",
-"titulo": "Gloss Labial Natura Tododia Maçã Verde e Água de Coco 10ml",
-"loja": "Shopee",
-"preco": 19.52,
-"pagina": "https://kiachados.com.br/?q=SHP-2679"
-},
-{
 "codigo": "SHP-2681",
 "id": "shopee:41172307675",
 "titulo": "Caixa Térmica 32 Litros Cabe 45 Latas Air Flow Alta Qualidade Escolha Sua Cor - Termolar Original",
@@ -1744,14 +1768,6 @@
 "loja": "Shopee",
 "preco": 38.4,
 "pagina": "https://kiachados.com.br/?q=SHP-2763"
-},
-{
-"codigo": "SMP-111",
-"id": "",
-"titulo": "Kit Antioleosidade Simple Organic para Peles Mistas e Oleosas (Gel de Limpeza + Sérum Ácido Salicílico + Hidratante)",
-"loja": "Simple Organic",
-"preco": 128.0,
-"pagina": "https://kiachados.com.br/?q=SMP-111"
 },
 {
 "codigo": "SMP-112",
