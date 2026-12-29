@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 12:30",
+"gerado_em": "29/12/2026 13:01",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -120,14 +120,6 @@
 "loja": "Amakha Paris",
 "preco": 116.69,
 "pagina": "https://kiachados.com.br/?q=AMK-187"
-},
-{
-"codigo": "AMZ-115",
-"id": "",
-"titulo": "Toyster - Quebra-cabeça: Princesa - 100 peças metalizado - Disney - JAK",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-115"
 },
 {
 "codigo": "AMZ-117",
@@ -384,6 +376,22 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-148"
+},
+{
+"codigo": "AMZ-149",
+"id": "",
+"titulo": "Creme em Cápsulas Medicube Deep Vita C, 55g",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-149"
+},
+{
+"codigo": "AMZ-150",
+"id": "",
+"titulo": "Sabonete Líquido Baby Dove Hidratação Enriquecida, 200ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-150"
 },
 {
 "codigo": "ARN-001",
@@ -802,28 +810,12 @@
 "pagina": "https://kiachados.com.br/?q=FNK-306"
 },
 {
-"codigo": "INS-390",
-"id": "rak:50056:camiseta-tecnologica-nextech-t-shirt-feminina",
-"titulo": "Camiseta Premium NEXTECH T-Shirt Feminina",
-"loja": "Insider",
-"preco": 149.0,
-"pagina": "https://kiachados.com.br/?q=INS-390"
-},
-{
-"codigo": "INS-391",
-"id": "rak:50056:top-fitness-sustentia-com-alca-larga-seamless-feminino",
-"titulo": "Top Fitness Sustentia Com Alça Larga Seamless Feminino",
-"loja": "Insider",
-"preco": 149.0,
-"pagina": "https://kiachados.com.br/?q=INS-391"
-},
-{
-"codigo": "INS-392",
-"id": "rak:50056:regata-intech-masculina-pp-xgg",
-"titulo": "Regata Intech Masculina - PP, XXGG",
-"loja": "Insider",
-"preco": 76.0,
-"pagina": "https://kiachados.com.br/?q=INS-392"
+"codigo": "FNK-310",
+"id": "catalogo:www.funko.com.br:1555",
+"titulo": "Boneco Funko Pop! Plus Kaiju Nº8 - Mina Ashiro com Chase",
+"loja": "FUNKO",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=FNK-310"
 },
 {
 "codigo": "INS-393",
@@ -912,6 +904,14 @@
 "loja": "Kidy Calçados",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=KDY-653"
+},
+{
+"codigo": "KDY-654",
+"id": "catalogo:www.kidy.com.br:9310876762341",
+"titulo": "Kit Sandália Fly Preto e Livro Bob goods",
+"loja": "Kidy Calçados",
+"preco": 71.99,
+"pagina": "https://kiachados.com.br/?q=KDY-654"
 },
 {
 "codigo": "LRS-008",
@@ -1098,6 +1098,22 @@
 "pagina": "https://kiachados.com.br/?q=MRN-594"
 },
 {
+"codigo": "MRN-595",
+"id": "catalogo:www.morenarosa.com.br:10736",
+"titulo": "Jaqueta Morena Rosa Cropped Detalhe Botões Roxo",
+"loja": "Morena Rosa",
+"preco": 499.95,
+"pagina": "https://kiachados.com.br/?q=MRN-595"
+},
+{
+"codigo": "MRN-596",
+"id": "catalogo:www.morenarosa.com.br:11788",
+"titulo": "Blusa Morena Rosa Decote V Manga Longa Com Ombreira Rose",
+"loja": "Morena Rosa",
+"preco": 449.95,
+"pagina": "https://kiachados.com.br/?q=MRN-596"
+},
+{
 "codigo": "NKE-037",
 "id": "awin:nike:IM9423010",
 "titulo": "Saia Nike Court Slam USO Feminina - preto",
@@ -1210,20 +1226,36 @@
 "pagina": "https://kiachados.com.br/?q=OCN-142"
 },
 {
+"codigo": "OCN-228",
+"id": "catalogo:www.oceane.com.br:682",
+"titulo": "Máscara facial com ácido hialurônico | Serum face mask",
+"loja": "Océane",
+"preco": 15.9,
+"pagina": "https://kiachados.com.br/?q=OCN-228"
+},
+{
+"codigo": "OCN-229",
+"id": "catalogo:www.oceane.com.br:142319",
+"titulo": "Blush Cremoso Rosa - Fluffy Blush Tango Pink 4you 7g",
+"loja": "Océane",
+"preco": 39.9,
+"pagina": "https://kiachados.com.br/?q=OCN-229"
+},
+{
+"codigo": "OCN-230",
+"id": "catalogo:www.oceane.com.br:142317",
+"titulo": "Caneta Delineadora Laranja - Flash Color Pen Neon Orange 4you 1,2ml",
+"loja": "Océane",
+"preco": 29.9,
+"pagina": "https://kiachados.com.br/?q=OCN-230"
+},
+{
 "codigo": "OLY-487",
 "id": "catalogo:www.olympikus.com.br:9910",
 "titulo": "Mochila Olympikus Shammy",
 "loja": "Olympikus",
 "preco": 59.99,
 "pagina": "https://kiachados.com.br/?q=OLY-487"
-},
-{
-"codigo": "OLY-536",
-"id": "catalogo:www.olympikus.com.br:11964",
-"titulo": "Camiseta Olympikus Corre Masculina",
-"loja": "Olympikus",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=OLY-536"
 },
 {
 "codigo": "OSK-019",
@@ -1336,14 +1368,6 @@
 "loja": "Shopee",
 "preco": 48.9,
 "pagina": "https://kiachados.com.br/?q=SHP-152"
-},
-{
-"codigo": "SHP-185",
-"id": "shopee:58209674579",
-"titulo": "Body Splash Natura Tododia Romã e Flor de Amora 200ml",
-"loja": "Shopee",
-"preco": 70.74,
-"pagina": "https://kiachados.com.br/?q=SHP-185"
 },
 {
 "codigo": "SHP-210",
@@ -1712,6 +1736,14 @@
 "loja": "Simple Organic",
 "preco": 69.0,
 "pagina": "https://kiachados.com.br/?q=SMP-114"
+},
+{
+"codigo": "SMP-115",
+"id": "catalogo:simpleorganic.com.br:10434502590626",
+"titulo": "Duo Pele Glow Antioxidante",
+"loja": "Simple Organic",
+"preco": 69.0,
+"pagina": "https://kiachados.com.br/?q=SMP-115"
 },
 {
 "codigo": "SFN-233",
