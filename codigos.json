@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 18:33",
+"gerado_em": "29/12/2026 19:13",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -418,6 +418,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-158"
 },
 {
+"codigo": "AMZ-159",
+"id": "",
+"titulo": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Bebê 60cmx60cm 30 unid.",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-159"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -536,6 +544,14 @@
 "loja": "C&A",
 "preco": 89.99,
 "pagina": "https://kiachados.com.br/?q=CEA-412"
+},
+{
+"codigo": "CEA-472",
+"id": "awin:cea:38496438ea68d5",
+"titulo": "Blusa feminina sem alças de algodão com detalhe central off white",
+"loja": "C&A",
+"preco": 89.99,
+"pagina": "https://kiachados.com.br/?q=CEA-472"
 },
 {
 "codigo": "CEA-572",
@@ -1042,6 +1058,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-044"
 },
 {
+"codigo": "MLV-045",
+"id": "",
+"titulo": "Cesto de roupa suja de bambu Kontuz com tampa e alças 50L",
+"loja": "Mercado Livre",
+"preco": 59.9,
+"pagina": "https://kiachados.com.br/?q=MLV-045"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1366,7 +1390,7 @@
 "id": "awin:47328160151",
 "titulo": "Modelador Corporal Feminino - Regata Fitnow Polishop - T-Shirt - Outlet | Preto - G",
 "loja": "Polishop",
-"preco": 59.9,
+"preco": 71.88,
 "pagina": "https://kiachados.com.br/?q=PLS-194"
 },
 {
@@ -1514,14 +1538,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-672"
 },
 {
-"codigo": "SHP-869",
-"id": "shopee:42584967345",
-"titulo": "Chinelo Cartago Arizona Light Masculino Massageador Confortável Casual Borracha Moderno",
-"loja": "Shopee",
-"preco": 40.99,
-"pagina": "https://kiachados.com.br/?q=SHP-869"
-},
-{
 "codigo": "SHP-1805",
 "id": "shopee:18699254225",
 "titulo": "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura",
@@ -1560,14 +1576,6 @@
 "loja": "Shopee",
 "preco": 124.99,
 "pagina": "https://kiachados.com.br/?q=SHP-1946"
-},
-{
-"codigo": "SHP-1949",
-"id": "shopee:52858085838",
-"titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
-"loja": "Shopee",
-"preco": 37.99,
-"pagina": "https://kiachados.com.br/?q=SHP-1949"
 },
 {
 "codigo": "SHP-1969",
