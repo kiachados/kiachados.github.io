@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 14:12",
+"gerado_em": "29/12/2026 14:53",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -714,6 +714,14 @@
 "pagina": "https://kiachados.com.br/?q=CND-494"
 },
 {
+"codigo": "CND-495",
+"id": "catalogo:www.candide.com.br:558",
+"titulo": "Kit 3 Bonecos LOL Surprise! Boys Série 2",
+"loja": "Candide",
+"preco": 129.99,
+"pagina": "https://kiachados.com.br/?q=CND-495"
+},
+{
 "codigo": "CNT-033",
 "id": "catalogo:www.continentalbrasil.com.br:2002534",
 "titulo": "Coifa de parede Continental 90cm Inox com Vidro (CC9VX)",
@@ -818,14 +826,6 @@
 "pagina": "https://kiachados.com.br/?q=FNK-310"
 },
 {
-"codigo": "INS-393",
-"id": "rak:50056:tech-t-shirt®-camiseta-manga-longa-masculina-cores-selecionadas",
-"titulo": "Tech T-Shirt Camiseta Manga Longa Masculina - Cores Selecionadas",
-"loja": "Insider",
-"preco": 143.0,
-"pagina": "https://kiachados.com.br/?q=INS-393"
-},
-{
 "codigo": "INS-394",
 "id": "rak:50056:motion-shorts",
 "titulo": "Short Fitness Médio Motion",
@@ -886,7 +886,7 @@
 "id": "awin:27555009565",
 "titulo": "Abraçadeira MD9 de Nylon, 3X100mm, 100 Unidades, Preto - 3572",
 "loja": "Kabum",
-"preco": 7.31,
+"preco": 8.12,
 "pagina": "https://kiachados.com.br/?q=KBM-1053"
 },
 {
@@ -928,14 +928,6 @@
 "loja": "Maria Valentina",
 "preco": 449.95,
 "pagina": "https://kiachados.com.br/?q=MRV-112"
-},
-{
-"codigo": "MLV-021",
-"id": "",
-"titulo": "Protetor Solar Spray Bruma Episol Intense 50 FPS 200ml",
-"loja": "Mercado Livre",
-"preco": 89.9,
-"pagina": "https://kiachados.com.br/?q=MLV-021"
 },
 {
 "codigo": "MLV-022",
@@ -1032,6 +1024,14 @@
 "loja": "Mercado Livre",
 "preco": 25.06,
 "pagina": "https://kiachados.com.br/?q=MLV-035"
+},
+{
+"codigo": "MLV-036",
+"id": "",
+"titulo": "Creatina monohidratada Max Titanium sem sabor 100g",
+"loja": "Mercado Livre",
+"preco": 21.9,
+"pagina": "https://kiachados.com.br/?q=MLV-036"
 },
 {
 "codigo": "MRN-564",
@@ -1290,6 +1290,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-022"
 },
 {
+"codigo": "OSK-026",
+"id": "rak:53785:87574",
+"titulo": "Vestido curto gola cristais - preto",
+"loja": "Osklen",
+"preco": 747.0,
+"pagina": "https://kiachados.com.br/?q=OSK-026"
+},
+{
 "codigo": "OSK-027",
 "id": "rak:53785:84479",
 "titulo": "Camisa capuz layers tela - branco",
@@ -1360,6 +1368,14 @@
 "loja": "Riachuelo",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=RCH-011"
+},
+{
+"codigo": "SHP-027",
+"id": "shopee:24688533489",
+"titulo": "[NEW] Laneige Lip Glowy Balm 10g 9 Tipos Envio Da Coreia",
+"loja": "Shopee",
+"preco": 84.98,
+"pagina": "https://kiachados.com.br/?q=SHP-027"
 },
 {
 "codigo": "SHP-054",
