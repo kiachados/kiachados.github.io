@@ -1,59 +1,61 @@
 {
  "ultima": {
-  "quando": "2026-12-29 07:30",
+  "quando": "2026-12-29 11:31",
   "lote": 8,
   "pins_pedidos": 8,
-  "amazon_publicadas": 3,
+  "amazon_publicadas": 2,
   "cota_amazon": 3,
   "amazon_ao_vivo_ate_o_fim": false,
-  "explicacao_amazon": "cota cumprida: 3 Amazon",
+  "explicacao_amazon": "só 2 de 3: 25 candidatas; link ruim/sem desconto/sem foto 1, duplicada (pin em 7 dias) 6, recusas da Amazon (503) 2, conferida pelo coletor (cache) 2, sem conferência recente (Amazon recusando) 16",
   "lojas": {
    "Amazon": {
-    "candidatas": 24,
-    "duplicada (pin em 7 dias)": 4,
+    "candidatas": 25,
+    "link ruim/sem desconto/sem foto": 1,
+    "duplicada (pin em 7 dias)": 6,
     "páginas abertas": 2,
     "recusas da Amazon (503)": 2,
-    "conferida pelo coletor (cache)": 3,
-    "publicadas": 3,
-    "sem conferência recente (Amazon recusando)": 17
+    "conferida pelo coletor (cache)": 2,
+    "publicadas": 2,
+    "sem conferência recente (Amazon recusando)": 16
    },
    "Adidas": {
     "candidatas": 1,
-    "duplicada (pin em 7 dias)": 1
+    "sobrou (lote cheio)": 1
    },
    "AliExpress": {
-    "candidatas": 1,
-    "publicadas": 1
-   },
-   "Amakha Paris": {
     "candidatas": 1,
     "duplicada (pin em 7 dias)": 1
    },
    "Arno": {
-    "candidatas": 2,
-    "sobrou (lote cheio)": 2
+    "candidatas": 1,
+    "publicadas": 1
    },
    "C&A": {
-    "candidatas": 5,
-    "duplicada (pin em 7 dias)": 5
+    "candidatas": 3,
+    "duplicada (pin em 7 dias)": 1,
+    "publicadas": 1,
+    "sobrou (lote cheio)": 1
    },
    "Drogaria Venancio": {
     "candidatas": 2,
-    "duplicada (pin em 7 dias)": 1,
-    "publicadas": 1
+    "duplicada (pin em 7 dias)": 2
    },
    "Mercado Livre": {
     "candidatas": 1,
     "duplicada (pin em 7 dias)": 1
    },
+   "Océane": {
+    "candidatas": 3,
+    "publicadas": 3
+   },
    "Osklen": {
-    "candidatas": 2,
-    "duplicada (pin em 7 dias)": 1,
+    "candidatas": 1,
     "sobrou (lote cheio)": 1
    },
    "Shopee": {
-    "candidatas": 6,
-    "publicadas": 3,
+    "candidatas": 7,
+    "duplicada (pin em 7 dias)": 3,
+    "publicadas": 1,
     "sobrou (lote cheio)": 3
    },
    "Toymania": {
@@ -63,82 +65,6 @@
   }
  },
  "rodadas": [
-  {
-   "quando": "2026-12-22 11:30",
-   "lote": 8,
-   "pins_pedidos": 8,
-   "amazon_publicadas": 1,
-   "cota_amazon": 3,
-   "amazon_ao_vivo_ate_o_fim": false,
-   "explicacao_amazon": "só 1 de 3: 14 candidatas; duplicada (pin em 7 dias) 3, recusas da Amazon (503) 2, conferida pelo coletor (cache) 1, 503 1, sem conferência recente (Amazon recusando) 9",
-   "lojas": {
-    "Amazon": {
-     "candidatas": 14,
-     "duplicada (pin em 7 dias)": 3,
-     "páginas abertas": 2,
-     "recusas da Amazon (503)": 2,
-     "conferida pelo coletor (cache)": 1,
-     "publicadas": 1,
-     "503": 1,
-     "sem conferência recente (Amazon recusando)": 9
-    },
-    "AliExpress": {
-     "candidatas": 1,
-     "publicadas": 1
-    },
-    "Amakha Paris": {
-     "candidatas": 7,
-     "duplicada (pin em 7 dias)": 3,
-     "publicadas": 3,
-     "sobrou (lote cheio)": 1
-    },
-    "Arno": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "C&A": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Candide": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Giuliana Flores": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Malwee": {
-     "candidatas": 1,
-     "sobrou (lote cheio)": 1
-    },
-    "Mercado Livre": {
-     "candidatas": 1,
-     "duplicada (pin em 7 dias)": 1
-    },
-    "Nike": {
-     "candidatas": 2,
-     "duplicada (pin em 7 dias)": 1,
-     "publicadas": 1
-    },
-    "Osklen": {
-     "candidatas": 8,
-     "duplicada (pin em 7 dias)": 3,
-     "publicadas": 1,
-     "sobrou (lote cheio)": 4
-    },
-    "Shopee": {
-     "candidatas": 4,
-     "duplicada (pin em 7 dias)": 3,
-     "sobrou (lote cheio)": 1
-    },
-    "Walita": {
-     "candidatas": 2,
-     "duplicada (pin em 7 dias)": 1,
-     "publicadas": 1
-    }
-   }
-  },
   {
    "quando": "2026-12-22 17:30",
    "lote": 8,
@@ -1246,6 +1172,71 @@
     "Shopee": {
      "candidatas": 6,
      "publicadas": 3,
+     "sobrou (lote cheio)": 3
+    },
+    "Toymania": {
+     "candidatas": 1,
+     "duplicada (pin em 7 dias)": 1
+    }
+   }
+  },
+  {
+   "quando": "2026-12-29 11:31",
+   "lote": 8,
+   "pins_pedidos": 8,
+   "amazon_publicadas": 2,
+   "cota_amazon": 3,
+   "amazon_ao_vivo_ate_o_fim": false,
+   "explicacao_amazon": "só 2 de 3: 25 candidatas; link ruim/sem desconto/sem foto 1, duplicada (pin em 7 dias) 6, recusas da Amazon (503) 2, conferida pelo coletor (cache) 2, sem conferência recente (Amazon recusando) 16",
+   "lojas": {
+    "Amazon": {
+     "candidatas": 25,
+     "link ruim/sem desconto/sem foto": 1,
+     "duplicada (pin em 7 dias)": 6,
+     "páginas abertas": 2,
+     "recusas da Amazon (503)": 2,
+     "conferida pelo coletor (cache)": 2,
+     "publicadas": 2,
+     "sem conferência recente (Amazon recusando)": 16
+    },
+    "Adidas": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "AliExpress": {
+     "candidatas": 1,
+     "duplicada (pin em 7 dias)": 1
+    },
+    "Arno": {
+     "candidatas": 1,
+     "publicadas": 1
+    },
+    "C&A": {
+     "candidatas": 3,
+     "duplicada (pin em 7 dias)": 1,
+     "publicadas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Drogaria Venancio": {
+     "candidatas": 2,
+     "duplicada (pin em 7 dias)": 2
+    },
+    "Mercado Livre": {
+     "candidatas": 1,
+     "duplicada (pin em 7 dias)": 1
+    },
+    "Océane": {
+     "candidatas": 3,
+     "publicadas": 3
+    },
+    "Osklen": {
+     "candidatas": 1,
+     "sobrou (lote cheio)": 1
+    },
+    "Shopee": {
+     "candidatas": 7,
+     "duplicada (pin em 7 dias)": 3,
+     "publicadas": 1,
      "sobrou (lote cheio)": 3
     },
     "Toymania": {
