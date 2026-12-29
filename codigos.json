@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 13:01",
+"gerado_em": "29/12/2026 13:32",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -394,6 +394,22 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-150"
 },
 {
+"codigo": "AMZ-151",
+"id": "",
+"titulo": "Óculos de Sol Ray-Ban Erika RB4171L Feminino",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-151"
+},
+{
+"codigo": "AMZ-152",
+"id": "",
+"titulo": "Bebida Láctea UHT YoPRO, Morango, 15g de Proteínas, 250ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-152"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -498,14 +514,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-036"
 },
 {
-"codigo": "CEA-235",
-"id": "awin:cea:3478e39b484fa0",
-"titulo": "Calcinha fio dental feminina com renda prateada",
-"loja": "C&A",
-"preco": 9.99,
-"pagina": "https://kiachados.com.br/?q=CEA-235"
-},
-{
 "codigo": "CEA-281",
 "id": "awin:cea:6fd9f8b73e6fcc",
 "titulo": "Blusa feminina ombro único assimétrica com laço mindset off white",
@@ -528,6 +536,14 @@
 "loja": "C&A",
 "preco": 89.99,
 "pagina": "https://kiachados.com.br/?q=CEA-412"
+},
+{
+"codigo": "CEA-572",
+"id": "awin:cea:e852c734588691",
+"titulo": "Vestido curto feminino acetinado alça com strass e fenda off white",
+"loja": "C&A",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=CEA-572"
 },
 {
 "codigo": "CEA-594",
@@ -704,14 +720,6 @@
 "loja": "Continental",
 "preco": 849.0,
 "pagina": "https://kiachados.com.br/?q=CNT-033"
-},
-{
-"codigo": "CTT-166",
-"id": "rak:47675:2061972-06",
-"titulo": "Calça - Haven Juno Pant",
-"loja": "Cotton On",
-"preco": 110.0,
-"pagina": "https://kiachados.com.br/?q=CTT-166"
 },
 {
 "codigo": "CTT-167",
@@ -1162,14 +1170,6 @@
 "pagina": "https://kiachados.com.br/?q=NKE-296"
 },
 {
-"codigo": "NKE-4656",
-"id": "awin:nike:HQ3486699",
-"titulo": "Tênis Nike Killshot 2 Feminino - rosa",
-"loja": "Nike",
-"preco": 440.99,
-"pagina": "https://kiachados.com.br/?q=NKE-4656"
-},
-{
 "codigo": "NKE-4660",
 "id": "awin:nike:DX6821010",
 "titulo": "Top Nike Swoosh Feminino - preto",
@@ -1248,6 +1248,14 @@
 "loja": "Océane",
 "preco": 29.9,
 "pagina": "https://kiachados.com.br/?q=OCN-230"
+},
+{
+"codigo": "OCN-270",
+"id": "catalogo:www.oceane.com.br:142177",
+"titulo": "Blush Cremoso Pêssego - Fluffy Blush Brink Peach 4you 7g",
+"loja": "Océane",
+"preco": 39.9,
+"pagina": "https://kiachados.com.br/?q=OCN-270"
 },
 {
 "codigo": "OLY-487",
@@ -1536,14 +1544,6 @@
 "loja": "Shopee",
 "preco": 19.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2618"
-},
-{
-"codigo": "SHP-2677",
-"id": "shopee:18499598893",
-"titulo": "Camisa Polo Masculina Manga Curta Texturizada",
-"loja": "Shopee",
-"preco": 99.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2677"
 },
 {
 "codigo": "SHP-2679",
