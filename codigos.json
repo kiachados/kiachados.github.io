@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 14:53",
+"gerado_em": "29/12/2026 15:32",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -112,14 +112,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-117",
-"id": "",
-"titulo": "Bebida Láctea UHT de Chocolate YoPRO, 15g de Proteínas, 250ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-117"
 },
 {
 "codigo": "AMZ-118",
@@ -410,6 +402,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-153"
 },
 {
+"codigo": "AMZ-154",
+"id": "",
+"titulo": "Clips plástico para cabelo, Santa Clara, 12un, Preto",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-154"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -504,14 +504,6 @@
 "loja": "Brinox",
 "preco": 115.78,
 "pagina": "https://kiachados.com.br/?q=BRN-366"
-},
-{
-"codigo": "CEA-036",
-"id": "awin:cea:43129235693e64",
-"titulo": "Vestido curto de laise plus size off white",
-"loja": "C&A",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=CEA-036"
 },
 {
 "codigo": "CEA-281",
@@ -826,14 +818,6 @@
 "pagina": "https://kiachados.com.br/?q=FNK-310"
 },
 {
-"codigo": "INS-394",
-"id": "rak:50056:motion-shorts",
-"titulo": "Short Fitness Médio Motion",
-"loja": "Insider",
-"preco": 179.0,
-"pagina": "https://kiachados.com.br/?q=INS-394"
-},
-{
 "codigo": "INS-395",
 "id": "rak:50056:oversized-t-shirt-inlounge",
 "titulo": "Camiseta Oversized Masculina Comfy InLounge",
@@ -886,7 +870,7 @@
 "id": "awin:27555009565",
 "titulo": "Abraçadeira MD9 de Nylon, 3X100mm, 100 Unidades, Preto - 3572",
 "loja": "Kabum",
-"preco": 8.12,
+"preco": 7.31,
 "pagina": "https://kiachados.com.br/?q=KBM-1053"
 },
 {
@@ -930,14 +914,6 @@
 "pagina": "https://kiachados.com.br/?q=MRV-112"
 },
 {
-"codigo": "MLV-022",
-"id": "",
-"titulo": "Sandália Moleca Tira Tripla All Black Strass Flatform",
-"loja": "Mercado Livre",
-"preco": 66.99,
-"pagina": "https://kiachados.com.br/?q=MLV-022"
-},
-{
 "codigo": "MLV-024",
 "id": "",
 "titulo": "Kit 4 Travesseiros 50x70 Toque De Pluma Médio Antialérgico",
@@ -976,14 +952,6 @@
 "loja": "Mercado Livre",
 "preco": 290.0,
 "pagina": "https://kiachados.com.br/?q=MLV-029"
-},
-{
-"codigo": "MLV-030",
-"id": "",
-"titulo": "Kit 3 Regatas Caneladas Básicas Alça Fina Feminino Balse",
-"loja": "Mercado Livre",
-"preco": 67.83,
-"pagina": "https://kiachados.com.br/?q=MLV-030"
 },
 {
 "codigo": "MLV-031",
@@ -1032,6 +1000,22 @@
 "loja": "Mercado Livre",
 "preco": 21.9,
 "pagina": "https://kiachados.com.br/?q=MLV-036"
+},
+{
+"codigo": "MLV-037",
+"id": "manual:6c4f794e3bfc8a79",
+"titulo": "Hidratante labial Nivea Melancia Ariel Disney 4,8g",
+"loja": "Mercado Livre",
+"preco": 14.89,
+"pagina": "https://kiachados.com.br/?q=MLV-037"
+},
+{
+"codigo": "MLV-038",
+"id": "",
+"titulo": "Whey Pro Max Titanium concentrado sabor morango 1kg",
+"loja": "Mercado Livre",
+"preco": 99.9,
+"pagina": "https://kiachados.com.br/?q=MLV-038"
 },
 {
 "codigo": "MRN-564",
@@ -1282,6 +1266,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-019"
 },
 {
+"codigo": "OSK-021",
+"id": "rak:53785:88659",
+"titulo": "Vestido kimono concha tex color - off white",
+"loja": "Osklen",
+"preco": 997.0,
+"pagina": "https://kiachados.com.br/?q=OSK-021"
+},
+{
 "codigo": "OSK-022",
 "id": "rak:53785:85842",
 "titulo": "Calça atoalhada garden party - off white",
@@ -1322,6 +1314,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-029"
 },
 {
+"codigo": "OSK-033",
+"id": "rak:53785:79503",
+"titulo": "Vestido plissado curto - branco",
+"loja": "Osklen",
+"preco": 447.0,
+"pagina": "https://kiachados.com.br/?q=OSK-033"
+},
+{
 "codigo": "OSK-034",
 "id": "rak:53785:87577",
 "titulo": "Vestido curto gola cristais - off white",
@@ -1336,14 +1336,6 @@
 "loja": "Osklen",
 "preco": 697.0,
 "pagina": "https://kiachados.com.br/?q=OSK-138"
-},
-{
-"codigo": "OSK-933",
-"id": "rak:53785:83001",
-"titulo": "Vestido washed touch - vinho",
-"loja": "Osklen",
-"preco": 497.0,
-"pagina": "https://kiachados.com.br/?q=OSK-933"
 },
 {
 "codigo": "PLS-092",
@@ -1376,14 +1368,6 @@
 "loja": "Shopee",
 "preco": 84.98,
 "pagina": "https://kiachados.com.br/?q=SHP-027"
-},
-{
-"codigo": "SHP-054",
-"id": "shopee:51060126809",
-"titulo": "Kit 2 Flotador Desengordurante Zulu Perfumes / Coala - Lavanda - 1L + 1 Limpador Concentrado Coala - Chá Branco 120ml",
-"loja": "Shopee",
-"preco": 39.99,
-"pagina": "https://kiachados.com.br/?q=SHP-054"
 },
 {
 "codigo": "SHP-129",
@@ -1776,6 +1760,14 @@
 "loja": "Simple Organic",
 "preco": 69.0,
 "pagina": "https://kiachados.com.br/?q=SMP-115"
+},
+{
+"codigo": "SMP-116",
+"id": "catalogo:simpleorganic.com.br:10434502557858",
+"titulo": "Duo Essencial Limpeza Suave + Niacinamida",
+"loja": "Simple Organic",
+"preco": 69.0,
+"pagina": "https://kiachados.com.br/?q=SMP-116"
 },
 {
 "codigo": "SFN-233",
