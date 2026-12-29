@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 16:03",
+"gerado_em": "29/12/2026 16:37",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -58,6 +58,14 @@
 "pagina": "https://kiachados.com.br/?q=ADD-3628"
 },
 {
+"codigo": "ADD-3649",
+"id": "awin:adidas:KE0073",
+"titulo": "Shorts Firebird Loose Mulher adidas",
+"loja": "Adidas",
+"preco": 299.99,
+"pagina": "https://kiachados.com.br/?q=ADD-3649"
+},
+{
 "codigo": "ADD-3874",
 "id": "awin:adidas:KQ6650",
 "titulo": "Top Tubo Três Listras Mulher adidas",
@@ -104,14 +112,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-118",
-"id": "",
-"titulo": "NIVEA Hidratante Labial Sorbet de Melancia Ed. Limitada Moana Disney® Princesa 4,8g, Hidratação Intensa 24h, C",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-118"
 },
 {
 "codigo": "AMZ-119",
@@ -714,14 +714,6 @@
 "pagina": "https://kiachados.com.br/?q=CNT-033"
 },
 {
-"codigo": "CTT-169",
-"id": "rak:47675:6339856-01",
-"titulo": "Calça - Ultra Soft Tie Front Cropped Kick Flare",
-"loja": "Cotton On",
-"preco": 105.0,
-"pagina": "https://kiachados.com.br/?q=CTT-169"
-},
-{
 "codigo": "CTT-171",
 "id": "rak:47675:6339340-04",
 "titulo": "Calça - Ultra Soft Contour 7/8 Length Tight",
@@ -1010,6 +1002,22 @@
 "pagina": "https://kiachados.com.br/?q=MLV-039"
 },
 {
+"codigo": "MLV-040",
+"id": "",
+"titulo": "Cafeteira Arno New Element CFNE",
+"loja": "Mercado Livre",
+"preco": 299.0,
+"pagina": "https://kiachados.com.br/?q=MLV-040"
+},
+{
+"codigo": "MLV-041",
+"id": "",
+"titulo": "Hidratante facial Sallve beta-glucan e fitoesqualano 40g",
+"loja": "Mercado Livre",
+"preco": 42.64,
+"pagina": "https://kiachados.com.br/?q=MLV-041"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1242,6 +1250,14 @@
 "pagina": "https://kiachados.com.br/?q=OLY-487"
 },
 {
+"codigo": "OSK-014",
+"id": "rak:53785:89577",
+"titulo": "Short knot blue - azul",
+"loja": "Osklen",
+"preco": 267.0,
+"pagina": "https://kiachados.com.br/?q=OSK-014"
+},
+{
 "codigo": "OSK-019",
 "id": "rak:53785:88612",
 "titulo": "Regata mixed fabrics - azul",
@@ -1336,6 +1352,14 @@
 "loja": "Polishop",
 "preco": 59.9,
 "pagina": "https://kiachados.com.br/?q=PLS-194"
+},
+{
+"codigo": "PLS-195",
+"id": "awin:47328160152",
+"titulo": "Aplique de Cabelo - Secret Extensions - Polishop - Outlet | Castanho Médio",
+"loja": "Polishop",
+"preco": 55.98,
+"pagina": "https://kiachados.com.br/?q=PLS-195"
 },
 {
 "codigo": "PUM-002",
