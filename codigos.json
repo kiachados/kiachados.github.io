@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 20:24",
+"gerado_em": "29/12/2026 20:55",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -112,30 +112,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-121",
-"id": "",
-"titulo": "Gel Esfoliante Facial Neutrogena Deep Clean Intensive, 100g",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-121"
-},
-{
-"codigo": "AMZ-122",
-"id": "",
-"titulo": "NIVEA Tônico Facial Controle do Brilho 200ml, Tonifica e,Pele Mista e Oleosa",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-122"
-},
-{
-"codigo": "AMZ-123",
-"id": "",
-"titulo": "Quebra Cabeça Gigante Patrulha Canina, Nig Brinquedos, Multicor",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-123"
 },
 {
 "codigo": "AMZ-124",
@@ -434,6 +410,22 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-160"
 },
 {
+"codigo": "AMZ-161",
+"id": "",
+"titulo": "Limpador Facial Round Lab 1025 Dokdo, pH Baixo, 5,07 fl oz",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-161"
+},
+{
+"codigo": "AMZ-162",
+"id": "",
+"titulo": "Leite Pó Instantâneo Integral Ninho Lata 380g",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-162"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -706,6 +698,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16101"
 },
 {
+"codigo": "CEA-16118",
+"id": "",
+"titulo": "Vestido Midi Feminino de Cetim com Alças Finas Off White C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 119.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16118"
+},
+{
 "codigo": "CND-486",
 "id": "catalogo:www.candide.com.br:1653",
 "titulo": "Boneco Colecionável 6cm Super Mario - Toad Felino",
@@ -776,22 +776,6 @@
 "loja": "Continental",
 "preco": 849.0,
 "pagina": "https://kiachados.com.br/?q=CNT-033"
-},
-{
-"codigo": "CTT-173",
-"id": "rak:47675:6340156-18",
-"titulo": "Calça - Ultra Soft Low Rise Straight Leg Pant",
-"loja": "Cotton On",
-"preco": 105.0,
-"pagina": "https://kiachados.com.br/?q=CTT-173"
-},
-{
-"codigo": "CTT-174",
-"id": "rak:47675:6339719-01",
-"titulo": "Calça - Ultra Soft Wide Roll Over Flare",
-"loja": "Cotton On",
-"preco": 105.0,
-"pagina": "https://kiachados.com.br/?q=CTT-174"
 },
 {
 "codigo": "CTT-192",
@@ -1104,6 +1088,14 @@
 "loja": "Mercado Livre",
 "preco": 44.14,
 "pagina": "https://kiachados.com.br/?q=MLV-047"
+},
+{
+"codigo": "MLV-048",
+"id": "manual:08ba361546030d8e",
+"titulo": "Kit de tratamento capilar Novex Terapia Coreana Embelleze",
+"loja": "Mercado Livre",
+"preco": 37.29,
+"pagina": "https://kiachados.com.br/?q=MLV-048"
 },
 {
 "codigo": "MRN-564",
@@ -1594,14 +1586,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-1805"
 },
 {
-"codigo": "SHP-1877",
-"id": "shopee:40983623796",
-"titulo": "SMART TV PHILCO 50\" 4K UHD ROKU TV HDR10 DOLBY AUDIO P50CRB SPACE GRAY",
-"loja": "Shopee",
-"preco": 2042.39,
-"pagina": "https://kiachados.com.br/?q=SHP-1877"
-},
-{
 "codigo": "SHP-1901",
 "id": "shopee:40331456554",
 "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
@@ -1650,20 +1634,20 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2528"
 },
 {
+"codigo": "SHP-2529",
+"id": "shopee:8083342653",
+"titulo": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
+"loja": "Shopee",
+"preco": 38.61,
+"pagina": "https://kiachados.com.br/?q=SHP-2529"
+},
+{
 "codigo": "SHP-2618",
 "id": "shopee:27043867803",
 "titulo": "Pijama Infantil Bebê Menina Manga Curta com Estampas Fofas e Conforto Roupa para dormir Bebê Feminino Verão Calor L06",
 "loja": "Shopee",
 "preco": 19.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2618"
-},
-{
-"codigo": "SHP-2681",
-"id": "shopee:41172307675",
-"titulo": "Caixa Térmica 32 Litros Cabe 45 Latas Air Flow Alta Qualidade Escolha Sua Cor - Termolar Original",
-"loja": "Shopee",
-"preco": 129.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2681"
 },
 {
 "codigo": "SHP-2682",
@@ -1808,6 +1792,14 @@
 "loja": "Shopee",
 "preco": 38.4,
 "pagina": "https://kiachados.com.br/?q=SHP-2763"
+},
+{
+"codigo": "SHP-2774",
+"id": "shopee:56168786435",
+"titulo": "Óleo Capilar Nutritivo OX Nutre 120ml",
+"loja": "Shopee",
+"preco": 29.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2774"
 },
 {
 "codigo": "SMP-112",
