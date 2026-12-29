@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 19:53",
+"gerado_em": "29/12/2026 20:24",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -538,14 +538,6 @@
 "pagina": "https://kiachados.com.br/?q=BRN-366"
 },
 {
-"codigo": "CEA-281",
-"id": "awin:cea:6fd9f8b73e6fcc",
-"titulo": "Blusa feminina ombro único assimétrica com laço mindset off white",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-281"
-},
-{
 "codigo": "CEA-290",
 "id": "awin:cea:2fe64332755276",
 "titulo": "Colete feminino gola mandarim acetinado mindset off white",
@@ -616,6 +608,14 @@
 "loja": "C&A",
 "preco": 89.99,
 "pagina": "https://kiachados.com.br/?q=CEA-669"
+},
+{
+"codigo": "CEA-813",
+"id": "awin:cea:89d931f21e3104",
+"titulo": "Saia midi feminina com pregas vermelha",
+"loja": "C&A",
+"preco": 89.99,
+"pagina": "https://kiachados.com.br/?q=CEA-813"
 },
 {
 "codigo": "CEA-1251",
@@ -1090,6 +1090,22 @@
 "pagina": "https://kiachados.com.br/?q=MLV-045"
 },
 {
+"codigo": "MLV-046",
+"id": "",
+"titulo": "Blush líquido Natura Una Cushion 10ml",
+"loja": "Mercado Livre",
+"preco": 39.95,
+"pagina": "https://kiachados.com.br/?q=MLV-046"
+},
+{
+"codigo": "MLV-047",
+"id": "",
+"titulo": "Protetor solar facial L'Oréal Paris Solar Expertise antioleosidade FPS 60 cor média 40g",
+"loja": "Mercado Livre",
+"preco": 44.14,
+"pagina": "https://kiachados.com.br/?q=MLV-047"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1426,6 +1442,14 @@
 "pagina": "https://kiachados.com.br/?q=PLS-195"
 },
 {
+"codigo": "PLS-196",
+"id": "awin:47328160153",
+"titulo": "Aplique de Cabelo - Secret Extensions - Polishop - Outlet | Castanho Escuro",
+"loja": "Polishop",
+"preco": 55.98,
+"pagina": "https://kiachados.com.br/?q=PLS-196"
+},
+{
 "codigo": "RCH-011",
 "id": "",
 "titulo": "Calça Pantalona Feminina UltraCotton em Algodão Cinza Escuro Mescla Riachuelo (PP ao GG)",
@@ -1608,14 +1632,6 @@
 "loja": "Shopee",
 "preco": 49.97,
 "pagina": "https://kiachados.com.br/?q=SHP-2091"
-},
-{
-"codigo": "SHP-2095",
-"id": "shopee:22991708188",
-"titulo": "[OFFICIAL] SKIN1004 madagascar centella light cleansing oil 30ml/200ml",
-"loja": "Shopee",
-"preco": 39.58,
-"pagina": "https://kiachados.com.br/?q=SHP-2095"
 },
 {
 "codigo": "SHP-2099",
