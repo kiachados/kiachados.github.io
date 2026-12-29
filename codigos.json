@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 13:32",
+"gerado_em": "29/12/2026 14:12",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -112,14 +112,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMK-187",
-"id": "lomadee:2e12febc:331",
-"titulo": "Duo Shampoo e Condicionador Magic repair",
-"loja": "Amakha Paris",
-"preco": 116.69,
-"pagina": "https://kiachados.com.br/?q=AMK-187"
 },
 {
 "codigo": "AMZ-117",
@@ -408,6 +400,14 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-152"
+},
+{
+"codigo": "AMZ-153",
+"id": "",
+"titulo": "Açúcar Cristal Orgânico Native 50 Sachês de 5 gramas",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-153"
 },
 {
 "codigo": "ARN-001",
@@ -722,14 +722,6 @@
 "pagina": "https://kiachados.com.br/?q=CNT-033"
 },
 {
-"codigo": "CTT-167",
-"id": "rak:47675:2061782-01",
-"titulo": "Casaco - Porter Cropped Trench",
-"loja": "Cotton On",
-"preco": 240.0,
-"pagina": "https://kiachados.com.br/?q=CTT-167"
-},
-{
 "codigo": "CTT-169",
 "id": "rak:47675:6339856-01",
 "titulo": "Calça - Ultra Soft Tie Front Cropped Kick Flare",
@@ -1024,6 +1016,22 @@
 "loja": "Mercado Livre",
 "preco": 69.9,
 "pagina": "https://kiachados.com.br/?q=MLV-033"
+},
+{
+"codigo": "MLV-034",
+"id": "manual:b1f3e6bc8cdbdace",
+"titulo": "Hidratante labial Nivea Torta de Amora Bridgerton 4,8g",
+"loja": "Mercado Livre",
+"preco": 15.41,
+"pagina": "https://kiachados.com.br/?q=MLV-034"
+},
+{
+"codigo": "MLV-035",
+"id": "manual:5a8137e785b9680f",
+"titulo": "Esfoliante facial Nivea Acne Control 75ml",
+"loja": "Mercado Livre",
+"preco": 25.06,
+"pagina": "https://kiachados.com.br/?q=MLV-035"
 },
 {
 "codigo": "MRN-564",
@@ -1696,6 +1704,14 @@
 "loja": "Shopee",
 "preco": 49.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2758"
+},
+{
+"codigo": "SHP-2763",
+"id": "shopee:58066932435",
+"titulo": "Top Trifil Feminino Fitness Respirável Leve Confortável Para Treino Academia",
+"loja": "Shopee",
+"preco": 38.4,
+"pagina": "https://kiachados.com.br/?q=SHP-2763"
 },
 {
 "codigo": "SMP-110",
