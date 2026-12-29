@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 11:21",
+"gerado_em": "29/12/2026 12:00",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -82,6 +82,14 @@
 "pagina": "https://kiachados.com.br/?q=ADD-3876"
 },
 {
+"codigo": "ADD-3879",
+"id": "awin:adidas:JC5724",
+"titulo": "Camiseta Essentials de Algodão com Logotipo Grande Mulher adidas",
+"loja": "Adidas",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=ADD-3879"
+},
+{
 "codigo": "ADD-4239",
 "id": "awin:adidas:JP8120",
 "titulo": "Tênis Megaride O1 Mulher adidas",
@@ -104,14 +112,6 @@
 "loja": "Amakha Paris",
 "preco": 116.69,
 "pagina": "https://kiachados.com.br/?q=AMK-187"
-},
-{
-"codigo": "AMZ-112",
-"id": "",
-"titulo": "Granado Refil Sabonete Líquido Glicerina, Hortelã, 300ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-112"
 },
 {
 "codigo": "AMZ-113",
@@ -496,14 +496,6 @@
 "loja": "C&A",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=CEA-036"
-},
-{
-"codigo": "CEA-216",
-"id": "awin:cea:ceb4ca50f774a0",
-"titulo": "Calcinha fio dental de renda com lurex vermelha",
-"loja": "C&A",
-"preco": 9.99,
-"pagina": "https://kiachados.com.br/?q=CEA-216"
 },
 {
 "codigo": "CEA-235",
@@ -946,14 +938,6 @@
 "pagina": "https://kiachados.com.br/?q=MRV-112"
 },
 {
-"codigo": "MLV-020",
-"id": "manual:0a9554526afffd06",
-"titulo": "Cadeira De Descanso E Balanço Para Bebê Musical Vibratória Azul",
-"loja": "Mercado Livre",
-"preco": 139.9,
-"pagina": "https://kiachados.com.br/?q=MLV-020"
-},
-{
 "codigo": "MLV-021",
 "id": "",
 "titulo": "Protetor Solar Spray Bruma Episol Intense 50 FPS 200ml",
@@ -1106,6 +1090,22 @@
 "pagina": "https://kiachados.com.br/?q=MRN-572"
 },
 {
+"codigo": "MRN-593",
+"id": "catalogo:www.morenarosa.com.br:16041",
+"titulo": "Vestido Morena Rosa Ajustado Decote V Manga Longa Midi Marrom",
+"loja": "Morena Rosa",
+"preco": 549.95,
+"pagina": "https://kiachados.com.br/?q=MRN-593"
+},
+{
+"codigo": "MRN-594",
+"id": "catalogo:www.morenarosa.com.br:11944",
+"titulo": "Blusa Morena Rosa Decote V Manga Curta Detalhe Barra Amarelo",
+"loja": "Morena Rosa",
+"preco": 459.95,
+"pagina": "https://kiachados.com.br/?q=MRN-594"
+},
+{
 "codigo": "NKE-037",
 "id": "awin:nike:IM9423010",
 "titulo": "Saia Nike Court Slam USO Feminina - preto",
@@ -1200,6 +1200,22 @@
 "loja": "Océane",
 "preco": 32.9,
 "pagina": "https://kiachados.com.br/?q=OCN-051"
+},
+{
+"codigo": "OCN-097",
+"id": "catalogo:www.oceane.com.br:142100",
+"titulo": "Caneta Delineadora Amarela - Flash Color Pen Neon Yellow 4you 1,2ml",
+"loja": "Océane",
+"preco": 29.9,
+"pagina": "https://kiachados.com.br/?q=OCN-097"
+},
+{
+"codigo": "OCN-142",
+"id": "catalogo:www.oceane.com.br:142017",
+"titulo": "Paleta de Sombras - 4 Eyeshadow Palette Cosmic Océane Edition 4,5g",
+"loja": "Océane",
+"preco": 69.9,
+"pagina": "https://kiachados.com.br/?q=OCN-142"
 },
 {
 "codigo": "OLY-487",
