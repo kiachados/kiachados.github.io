@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 12:00",
+"gerado_em": "29/12/2026 12:30",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -24,6 +24,14 @@
 "loja": "Adidas",
 "preco": 89.99,
 "pagina": "https://kiachados.com.br/?q=ADD-329"
+},
+{
+"codigo": "ADD-677",
+"id": "awin:adidas:JE7848",
+"titulo": "Moletom Capuz Z.N.E. Full-zip Mulher adidas",
+"loja": "Adidas",
+"preco": 329.99,
+"pagina": "https://kiachados.com.br/?q=ADD-677"
 },
 {
 "codigo": "ADD-741",
@@ -112,22 +120,6 @@
 "loja": "Amakha Paris",
 "preco": 116.69,
 "pagina": "https://kiachados.com.br/?q=AMK-187"
-},
-{
-"codigo": "AMZ-113",
-"id": "",
-"titulo": "Odorizador de Ambiente Ultra Fresh DomLine Talco 400ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-113"
-},
-{
-"codigo": "AMZ-114",
-"id": "",
-"titulo": "NIVEA Sabonete Líquido Frangipani & Oil 250ml, Limpeza Corporal, Pele Macia, Óleos e Vitaminas, Equilíbrio com",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-114"
 },
 {
 "codigo": "AMZ-115",
