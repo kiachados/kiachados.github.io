@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 09:20",
+"gerado_em": "30/12/2026 09:58",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -128,14 +128,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-124",
-"id": "",
-"titulo": "Pentel Fita Corretiva 6m Azul + Refil ZTP205SWST2",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-124"
 },
 {
 "codigo": "AMZ-125",
@@ -490,6 +482,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-004"
 },
 {
+"codigo": "BRA-005",
+"id": "rak:54095:233",
+"titulo": "Glow Shine - Fluído Ativador de Brilho 200ml",
+"loja": "Braé",
+"preco": 59.9,
+"pagina": "https://kiachados.com.br/?q=BRA-005"
+},
+{
 "codigo": "BRA-007",
 "id": "rak:54095:254",
 "titulo": "High Protect - Spray Protetor Térmico 200ml",
@@ -666,14 +666,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-3826"
 },
 {
-"codigo": "CEA-15986",
-"id": "",
-"titulo": "Vestido Midi Feminino com Linho Decote Quadrado Vermelho C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-15986"
-},
-{
 "codigo": "CEA-15997",
 "id": "",
 "titulo": "Vestido Longo Feminino de Tricot Manga Longa Mindset Giomei Preto C&A (PP ao GG)",
@@ -840,6 +832,14 @@
 "loja": "Cotton On",
 "preco": 105.0,
 "pagina": "https://kiachados.com.br/?q=CTT-211"
+},
+{
+"codigo": "CTT-212",
+"id": "rak:47675:2061515-01",
+"titulo": "Calça - Luca Ponte Tailored Pant",
+"loja": "Cotton On",
+"preco": 100.0,
+"pagina": "https://kiachados.com.br/?q=CTT-212"
 },
 {
 "codigo": "FOM-125",
@@ -1482,6 +1482,38 @@
 "pagina": "https://kiachados.com.br/?q=PLS-196"
 },
 {
+"codigo": "PUM-013",
+"id": "",
+"titulo": "Camiseta ESS Small Puma Logo Poly Feminina",
+"loja": "Puma",
+"preco": 89.99,
+"pagina": "https://kiachados.com.br/?q=PUM-013"
+},
+{
+"codigo": "PUM-014",
+"id": "",
+"titulo": "Moletom Polo PUMA Class Feminino",
+"loja": "Puma",
+"preco": 169.99,
+"pagina": "https://kiachados.com.br/?q=PUM-014"
+},
+{
+"codigo": "RCH-014",
+"id": "",
+"titulo": "Kit Calcinha Biquíni Feminina Corte a Laser 10 Peças Riachuelo (P ao GG)",
+"loja": "Riachuelo",
+"preco": 109.99,
+"pagina": "https://kiachados.com.br/?q=RCH-014"
+},
+{
+"codigo": "RCH-015",
+"id": "",
+"titulo": "Camisa Feminina Oversized Xadrez Multicor Riachuelo (P, M, G)",
+"loja": "Riachuelo",
+"preco": 109.99,
+"pagina": "https://kiachados.com.br/?q=RCH-015"
+},
+{
 "codigo": "SHP-027",
 "id": "shopee:24688533489",
 "titulo": "[NEW] Laneige Lip Glowy Balm 10g 9 Tipos Envio Da Coreia",
@@ -1602,6 +1634,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-672"
 },
 {
+"codigo": "SHP-1800",
+"id": "shopee:19697676039",
+"titulo": "Creatina Monohidratada 100% Pura 120 Cápsulas Dark Lab - Creatina Pura em Cápsula",
+"loja": "Shopee",
+"preco": 32.9,
+"pagina": "https://kiachados.com.br/?q=SHP-1800"
+},
+{
 "codigo": "SHP-1805",
 "id": "shopee:18699254225",
 "titulo": "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura",
@@ -1688,14 +1728,6 @@
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
-},
-{
-"codigo": "SHP-2694",
-"id": "shopee:47715387720",
-"titulo": "Miniatura Deo Colônia Masculino Kaiak Sonar 25 ml",
-"loja": "Shopee",
-"preco": 38.58,
-"pagina": "https://kiachados.com.br/?q=SHP-2694"
 },
 {
 "codigo": "SHP-2695",
