@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 14:10",
+"gerado_em": "30/12/2026 14:50",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -138,6 +138,14 @@
 "pagina": "https://kiachados.com.br/?q=ADD-4239"
 },
 {
+"codigo": "AMK-014",
+"id": "lomadee:2e12febc:492",
+"titulo": "Duo Fragrâncias Affection - Insp. Love Speel",
+"loja": "Amakha Paris",
+"preco": 57.85,
+"pagina": "https://kiachados.com.br/?q=AMK-014"
+},
+{
 "codigo": "AMK-022",
 "id": "lomadee:2e12febc:468",
 "titulo": "Body Splash Escandalosa 100ml - Insp Scandal",
@@ -160,14 +168,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-129",
-"id": "",
-"titulo": "Kit c/2 Calcinhas Lateral Larga Microfibra Del Rio ref.50027",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-129"
 },
 {
 "codigo": "AMZ-130",
@@ -490,6 +490,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-169"
 },
 {
+"codigo": "AMZ-170",
+"id": "",
+"titulo": "Bebida Láctea UHT de Coco com Batata-Doce YoPRO, 250ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-170"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -584,6 +592,14 @@
 "loja": "Brinox",
 "preco": 294.72,
 "pagina": "https://kiachados.com.br/?q=BRN-001"
+},
+{
+"codigo": "BRN-002",
+"id": "lomadee:24e709ab:994242225",
+"titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
+"loja": "Brinox",
+"preco": 36.83,
+"pagina": "https://kiachados.com.br/?q=BRN-002"
 },
 {
 "codigo": "BRN-360",
@@ -1632,6 +1648,14 @@
 "loja": "Riachuelo",
 "preco": 109.99,
 "pagina": "https://kiachados.com.br/?q=RCH-015"
+},
+{
+"codigo": "SHP-015",
+"id": "shopee:23098766321",
+"titulo": "Conjunto Moletom Bebe Menina Escolha Seu Modelo, com Estampas Fofas e Conforto Infantil Bebê Feminino Frio Inverno. l16",
+"loja": "Shopee",
+"preco": 29.9,
+"pagina": "https://kiachados.com.br/?q=SHP-015"
 },
 {
 "codigo": "SHP-027",
