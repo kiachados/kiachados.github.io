@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 20:55",
+"gerado_em": "29/12/2026 21:34",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -104,6 +104,14 @@
 "loja": "Adidas",
 "preco": 529.99,
 "pagina": "https://kiachados.com.br/?q=ADD-4239"
+},
+{
+"codigo": "AMK-022",
+"id": "lomadee:2e12febc:468",
+"titulo": "Body Splash Escandalosa 100ml - Insp Scandal",
+"loja": "Amakha Paris",
+"preco": 34.05,
+"pagina": "https://kiachados.com.br/?q=AMK-022"
 },
 {
 "codigo": "AMK-026",
@@ -426,6 +434,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-162"
 },
 {
+"codigo": "AMZ-163",
+"id": "",
+"titulo": "EUDORA Niina Secrets Corretivo Perfect Match Cor 05 10Ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-163"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -458,6 +474,14 @@
 "pagina": "https://kiachados.com.br/?q=ARN-011"
 },
 {
+"codigo": "BRA-007",
+"id": "rak:54095:254",
+"titulo": "High Protect - Spray Protetor Térmico 200ml",
+"loja": "Braé",
+"preco": 49.9,
+"pagina": "https://kiachados.com.br/?q=BRA-007"
+},
+{
 "codigo": "BRA-011",
 "id": "rak:54095:260",
 "titulo": "Blonde Repair - Leave In de Tratamento para Loiras 200ml",
@@ -472,14 +496,6 @@
 "loja": "Brinox",
 "preco": 294.72,
 "pagina": "https://kiachados.com.br/?q=BRN-001"
-},
-{
-"codigo": "BRN-351",
-"id": "lomadee:24e709ab:2506313",
-"titulo": "Faca para Açougue Brinox Precision 12\" 42,5cm Aço Inox",
-"loja": "Brinox",
-"preco": 42.09,
-"pagina": "https://kiachados.com.br/?q=BRN-351"
 },
 {
 "codigo": "BRN-352",
@@ -1098,6 +1114,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-048"
 },
 {
+"codigo": "MLV-049",
+"id": "",
+"titulo": "Bebedouro fonte elétrica para gatos e cães silencioso AGBE",
+"loja": "Mercado Livre",
+"preco": 42.5,
+"pagina": "https://kiachados.com.br/?q=MLV-049"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1192,6 +1216,14 @@
 "loja": "Morena Rosa",
 "preco": 449.95,
 "pagina": "https://kiachados.com.br/?q=MRN-596"
+},
+{
+"codigo": "MRN-601",
+"id": "catalogo:www.morenarosa.com.br:16079",
+"titulo": "Saia Morena Rosa Reta Alta Curta Bordo",
+"loja": "Morena Rosa",
+"preco": 549.95,
+"pagina": "https://kiachados.com.br/?q=MRN-601"
 },
 {
 "codigo": "NKE-037",
@@ -1440,14 +1472,6 @@
 "loja": "Polishop",
 "preco": 55.98,
 "pagina": "https://kiachados.com.br/?q=PLS-196"
-},
-{
-"codigo": "RCH-011",
-"id": "",
-"titulo": "Calça Pantalona Feminina UltraCotton em Algodão Cinza Escuro Mescla Riachuelo (PP ao GG)",
-"loja": "Riachuelo",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=RCH-011"
 },
 {
 "codigo": "RCH-012",
