@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 10:28",
+"gerado_em": "30/12/2026 11:09",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -512,6 +512,14 @@
 "loja": "Braé",
 "preco": 49.9,
 "pagina": "https://kiachados.com.br/?q=BRA-007"
+},
+{
+"codigo": "BRA-008",
+"id": "rak:54095:218",
+"titulo": "Defense - Shampoo Antiqueda 250ml",
+"loja": "Braé",
+"preco": 49.9,
+"pagina": "https://kiachados.com.br/?q=BRA-008"
 },
 {
 "codigo": "BRA-009",
@@ -1067,10 +1075,10 @@
 },
 {
 "codigo": "MLV-043",
-"id": "",
+"id": "manual:1ddb9745703a22fd",
 "titulo": "Hidratante corporal Natura Tododia Pistache 400ml",
 "loja": "Mercado Livre",
-"preco": 49.7,
+"preco": 39.22,
 "pagina": "https://kiachados.com.br/?q=MLV-043"
 },
 {
@@ -1274,22 +1282,6 @@
 "pagina": "https://kiachados.com.br/?q=MRN-603"
 },
 {
-"codigo": "NKE-233",
-"id": "awin:nike:HQ1675700",
-"titulo": "Women's Air Pegasus 2005 - verde",
-"loja": "Nike",
-"preco": 805.26,
-"pagina": "https://kiachados.com.br/?q=NKE-233"
-},
-{
-"codigo": "NKE-296",
-"id": "awin:nike:HV9213423",
-"titulo": "Jaqueta Nike Sportswear X Susan Fang Feminina - azul",
-"loja": "Nike",
-"preco": 378.94,
-"pagina": "https://kiachados.com.br/?q=NKE-296"
-},
-{
 "codigo": "NKE-4674",
 "id": "awin:nike:DH9552494",
 "titulo": "Saia Nike Court Dri-FIT Victory Feminina - azul",
@@ -1360,6 +1352,14 @@
 "loja": "Océane",
 "preco": 39.9,
 "pagina": "https://kiachados.com.br/?q=OCN-270"
+},
+{
+"codigo": "OCN-364",
+"id": "catalogo:www.oceane.com.br:162301",
+"titulo": "Caneta Delineadora Rosa - Flash Color Pen Neon Pink 4you 1,2ml",
+"loja": "Océane",
+"preco": 29.9,
+"pagina": "https://kiachados.com.br/?q=OCN-364"
 },
 {
 "codigo": "OLY-487",
@@ -1520,6 +1520,14 @@
 "loja": "Puma",
 "preco": 149.99,
 "pagina": "https://kiachados.com.br/?q=PUM-015"
+},
+{
+"codigo": "PUM-016",
+"id": "",
+"titulo": "Shorts Justos Femininos Train All Day Essentials 5\"",
+"loja": "Puma",
+"preco": 149.99,
+"pagina": "https://kiachados.com.br/?q=PUM-016"
 },
 {
 "codigo": "RCH-014",
