@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 12:59",
+"gerado_em": "30/12/2026 13:30",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -112,6 +112,14 @@
 "loja": "Adidas",
 "preco": 449.99,
 "pagina": "https://kiachados.com.br/?q=ADD-3877"
+},
+{
+"codigo": "ADD-3878",
+"id": "awin:adidas:JR2401",
+"titulo": "Tênis Lightblaze Mulher adidas",
+"loja": "Adidas",
+"preco": 329.99,
+"pagina": "https://kiachados.com.br/?q=ADD-3878"
 },
 {
 "codigo": "ADD-3879",
@@ -450,6 +458,22 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-165"
 },
 {
+"codigo": "AMZ-166",
+"id": "",
+"titulo": "MEDICUBE JELLY BRUSH Pincel Aplicador de Gel em Silicone para Máscaras Faciais",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-166"
+},
+{
+"codigo": "AMZ-167",
+"id": "",
+"titulo": "EUCERIN Dermopure Clinical Gel de Limpeza Gentil 200ml, Redução da oleosidade e acne, Desobstrui os poros",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-167"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -626,14 +650,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-618"
 },
 {
-"codigo": "CEA-624",
-"id": "awin:cea:fad89fcc8cb64a",
-"titulo": "Saia longa feminina de algodão com renda mindset preta",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-624"
-},
-{
 "codigo": "CEA-639",
 "id": "awin:cea:93dc3ae228c288",
 "titulo": "Saia midi feminina de renda floral laranja",
@@ -664,14 +680,6 @@
 "loja": "C&A",
 "preco": 19.99,
 "pagina": "https://kiachados.com.br/?q=CEA-1251"
-},
-{
-"codigo": "CEA-3826",
-"id": "awin:cea:01be2ff4a7cdf1",
-"titulo": "Bata masculina de algodão manga longa texturizada off white",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-3826"
 },
 {
 "codigo": "CEA-15997",
@@ -914,14 +922,6 @@
 "pagina": "https://kiachados.com.br/?q=FNK-311"
 },
 {
-"codigo": "INS-405",
-"id": "rak:50056:vestido-curto-tube-dress-feminino",
-"titulo": "Vestido Curto Tube Dress",
-"loja": "Insider",
-"preco": 249.0,
-"pagina": "https://kiachados.com.br/?q=INS-405"
-},
-{
 "codigo": "INS-409",
 "id": "rak:50056:high-neck",
 "titulo": "Regata Gola Alta Tech T-Shirt High Neck",
@@ -1074,14 +1074,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-042"
 },
 {
-"codigo": "MLV-043",
-"id": "manual:1ddb9745703a22fd",
-"titulo": "Hidratante corporal Natura Tododia Pistache 400ml",
-"loja": "Mercado Livre",
-"preco": 39.22,
-"pagina": "https://kiachados.com.br/?q=MLV-043"
-},
-{
 "codigo": "MLV-045",
 "id": "",
 "titulo": "Cesto de roupa suja de bambu Kontuz com tampa e alças 50L",
@@ -1168,6 +1160,14 @@
 "loja": "Mercado Livre",
 "preco": 39.9,
 "pagina": "https://kiachados.com.br/?q=MLV-056"
+},
+{
+"codigo": "MLV-057",
+"id": "",
+"titulo": "Body splash feminino árabe Ayra Primacial 100ml",
+"loja": "Mercado Livre",
+"preco": 25.9,
+"pagina": "https://kiachados.com.br/?q=MLV-057"
 },
 {
 "codigo": "MRN-564",
