@@ -1,6 +1,14 @@
 {
-"gerado_em": "30/12/2026 09:58",
+"gerado_em": "30/12/2026 10:28",
 "produtos": [
+{
+"codigo": "ADD-034",
+"id": "awin:adidas:KK2605",
+"titulo": "Tênis Care Bears x Adistar Control 5 Mulher adidas",
+"loja": "Adidas",
+"preco": 649.99,
+"pagina": "https://kiachados.com.br/?q=ADD-034"
+},
 {
 "codigo": "ADD-064",
 "id": "awin:adidas:JM1658",
@@ -442,6 +450,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-163"
 },
 {
+"codigo": "AMZ-164",
+"id": "",
+"titulo": "Jogo Trinchante Inox 2pc Plenus Mar Tramontina Marron No Voltagev",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-164"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -528,14 +544,6 @@
 "loja": "Brinox",
 "preco": 294.72,
 "pagina": "https://kiachados.com.br/?q=BRN-001"
-},
-{
-"codigo": "BRN-357",
-"id": "lomadee:24e709ab:1660301",
-"titulo": "Colher para Arroz Brinox Arienzo 33cm Aço Inox",
-"loja": "Brinox",
-"preco": 11.57,
-"pagina": "https://kiachados.com.br/?q=BRN-357"
 },
 {
 "codigo": "BRN-360",
@@ -738,6 +746,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16118"
 },
 {
+"codigo": "CEA-16148",
+"id": "",
+"titulo": "Vestido Longo Feminino de Tule Franzido Floral Vermelho C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16148"
+},
+{
 "codigo": "CND-486",
 "id": "catalogo:www.candide.com.br:1653",
 "titulo": "Boneco Colecionável 6cm Super Mario - Toad Felino",
@@ -888,6 +904,14 @@
 "loja": "FUNKO",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=FNK-311"
+},
+{
+"codigo": "INS-405",
+"id": "rak:50056:vestido-curto-tube-dress-feminino",
+"titulo": "Vestido Curto Tube Dress",
+"loja": "Insider",
+"preco": 249.0,
+"pagina": "https://kiachados.com.br/?q=INS-405"
 },
 {
 "codigo": "INS-409",
@@ -1258,14 +1282,6 @@
 "pagina": "https://kiachados.com.br/?q=NKE-233"
 },
 {
-"codigo": "NKE-283",
-"id": "awin:nike:FV7643338",
-"titulo": "Calça Nike Sportswear Essentials Feminina - verde",
-"loja": "Nike",
-"preco": 378.94,
-"pagina": "https://kiachados.com.br/?q=NKE-283"
-},
-{
 "codigo": "NKE-296",
 "id": "awin:nike:HV9213423",
 "titulo": "Jaqueta Nike Sportswear X Susan Fang Feminina - azul",
@@ -1496,6 +1512,14 @@
 "loja": "Puma",
 "preco": 169.99,
 "pagina": "https://kiachados.com.br/?q=PUM-014"
+},
+{
+"codigo": "PUM-015",
+"id": "",
+"titulo": "Leggings Femininas Train All Day Essentials Cintura Alta 7/8",
+"loja": "Puma",
+"preco": 149.99,
+"pagina": "https://kiachados.com.br/?q=PUM-015"
 },
 {
 "codigo": "RCH-014",
@@ -1872,6 +1896,14 @@
 "loja": "Shopee",
 "preco": 44.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2782"
+},
+{
+"codigo": "SHP-2798",
+"id": "shopee:11772353125",
+"titulo": "Banila co clean It zero cleansing balm original 25ml/50ml/100ml/180ml caseless",
+"loja": "Shopee",
+"preco": 43.0,
+"pagina": "https://kiachados.com.br/?q=SHP-2798"
 },
 {
 "codigo": "SMP-112",
