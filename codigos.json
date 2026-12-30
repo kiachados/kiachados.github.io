@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 13:30",
+"gerado_em": "30/12/2026 14:10",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -474,6 +474,22 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-167"
 },
 {
+"codigo": "AMZ-168",
+"id": "",
+"titulo": "Aventuras Bíblicas em Quebra-Cabeça: A Arca de Noé",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-168"
+},
+{
+"codigo": "AMZ-169",
+"id": "",
+"titulo": "Luva Látex Natural Descartável Com Pó Inoven Tamanho P - Cartucho com 100 Unidades",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-169"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -842,14 +858,6 @@
 "pagina": "https://kiachados.com.br/?q=CNT-033"
 },
 {
-"codigo": "CTT-192",
-"id": "rak:47675:6340149-05",
-"titulo": "Moletom - Sculpt Fleece Cap Sleeve Zip Through",
-"loja": "Cotton On",
-"preco": 105.0,
-"pagina": "https://kiachados.com.br/?q=CTT-192"
-},
-{
 "codigo": "CTT-210",
 "id": "rak:47675:2061730-01",
 "titulo": "Vestido - Boxy Tuck T-Shirt Mini Dress",
@@ -1168,6 +1176,14 @@
 "loja": "Mercado Livre",
 "preco": 25.9,
 "pagina": "https://kiachados.com.br/?q=MLV-057"
+},
+{
+"codigo": "MLV-058",
+"id": "",
+"titulo": "Kit 10 cuecas boxer Lupo algodão",
+"loja": "Mercado Livre",
+"preco": 179.99,
+"pagina": "https://kiachados.com.br/?q=MLV-058"
 },
 {
 "codigo": "MRN-564",
@@ -2064,6 +2080,14 @@
 "loja": "UVLine",
 "preco": 100.0,
 "pagina": "https://kiachados.com.br/?q=UVL-306"
+},
+{
+"codigo": "UVL-310",
+"id": "catalogo:www.uvline.com.br:8072047394891",
+"titulo": "Camiseta UVLINE Uvlight MC Feminino",
+"loja": "UVLine",
+"preco": 100.0,
+"pagina": "https://kiachados.com.br/?q=UVL-310"
 }
 ]
 }
