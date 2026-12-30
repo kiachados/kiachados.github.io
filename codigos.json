@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 11:09",
+"gerado_em": "30/12/2026 11:49",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -456,6 +456,14 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-164"
+},
+{
+"codigo": "AMZ-165",
+"id": "",
+"titulo": "KIT PERFECT SERUM ORIGINAL SHAMPOO E CONDICIONADOR 200ML – MISE EN SCENE",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-165"
 },
 {
 "codigo": "ARN-001",
@@ -1082,14 +1090,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-043"
 },
 {
-"codigo": "MLV-044",
-"id": "manual:e7a658506dccfdc8",
-"titulo": "Perfume Lancôme Idôle Power EDP Intense feminino 25ml",
-"loja": "Mercado Livre",
-"preco": 364.09,
-"pagina": "https://kiachados.com.br/?q=MLV-044"
-},
-{
 "codigo": "MLV-045",
 "id": "",
 "titulo": "Cesto de roupa suja de bambu Kontuz com tampa e alças 50L",
@@ -1168,6 +1168,14 @@
 "loja": "Mercado Livre",
 "preco": 29.9,
 "pagina": "https://kiachados.com.br/?q=MLV-054"
+},
+{
+"codigo": "MLV-055",
+"id": "",
+"titulo": "Carteira mini BellVOLPE couro legítimo marrom",
+"loja": "Mercado Livre",
+"preco": 58.0,
+"pagina": "https://kiachados.com.br/?q=MLV-055"
 },
 {
 "codigo": "MRN-564",
@@ -1362,6 +1370,14 @@
 "pagina": "https://kiachados.com.br/?q=OCN-364"
 },
 {
+"codigo": "OCN-365",
+"id": "catalogo:www.oceane.com.br:202908",
+"titulo": "Kit Spray Bucal de Menta com Refil Travel (2 Produtos)",
+"loja": "Océane",
+"preco": 56.9,
+"pagina": "https://kiachados.com.br/?q=OCN-365"
+},
+{
 "codigo": "OLY-487",
 "id": "catalogo:www.olympikus.com.br:9910",
 "titulo": "Mochila Olympikus Shammy",
@@ -1464,6 +1480,14 @@
 "loja": "Osklen",
 "preco": 697.0,
 "pagina": "https://kiachados.com.br/?q=OSK-138"
+},
+{
+"codigo": "OSK-933",
+"id": "rak:53785:83001",
+"titulo": "Vestido washed touch - vinho",
+"loja": "Osklen",
+"preco": 497.0,
+"pagina": "https://kiachados.com.br/?q=OSK-933"
 },
 {
 "codigo": "PLS-092",
@@ -1576,6 +1600,14 @@
 "loja": "Shopee",
 "preco": 16.6,
 "pagina": "https://kiachados.com.br/?q=SHP-210"
+},
+{
+"codigo": "SHP-226",
+"id": "shopee:58209719846",
+"titulo": "Refil Desodorante Corporal Natura Luna 100ml",
+"loja": "Shopee",
+"preco": 24.9,
+"pagina": "https://kiachados.com.br/?q=SHP-226"
 },
 {
 "codigo": "SHP-228",
