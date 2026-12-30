@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 22:39",
+"gerado_em": "29/12/2026 23:15",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -882,14 +882,6 @@
 "pagina": "https://kiachados.com.br/?q=INS-400"
 },
 {
-"codigo": "KBM-1052",
-"id": "awin:39962701005",
-"titulo": "Microfone Gamer Fifine Ampligame AM6 RGB, USB-C, Anti-Ruído e Ganho, Preto - AM6",
-"loja": "Kabum",
-"preco": 223.52,
-"pagina": "https://kiachados.com.br/?q=KBM-1052"
-},
-{
 "codigo": "KBM-1053",
 "id": "awin:27555009565",
 "titulo": "Abraçadeira MD9 de Nylon, 3X100mm, 100 Unidades, Preto - 3572",
@@ -928,22 +920,6 @@
 "loja": "Lauri Esportes",
 "preco": 999.0,
 "pagina": "https://kiachados.com.br/?q=LRS-008"
-},
-{
-"codigo": "MLV-025",
-"id": "",
-"titulo": "Kit C/ 4 Toalha De Banho Gigante 80x150 Atacado+Softmax",
-"loja": "Mercado Livre",
-"preco": 74.99,
-"pagina": "https://kiachados.com.br/?q=MLV-025"
-},
-{
-"codigo": "MLV-026",
-"id": "",
-"titulo": "Kit Colcha Cobre Leito Casal Queen 3 Pçs Dupla Face 200 Fios",
-"loja": "Mercado Livre",
-"preco": 78.99,
-"pagina": "https://kiachados.com.br/?q=MLV-026"
 },
 {
 "codigo": "MLV-028",
@@ -1006,7 +982,7 @@
 "id": "",
 "titulo": "Creatina monohidratada Max Titanium sem sabor 100g",
 "loja": "Mercado Livre",
-"preco": 21.9,
+"preco": 21.5,
 "pagina": "https://kiachados.com.br/?q=MLV-036"
 },
 {
@@ -1130,6 +1106,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-051"
 },
 {
+"codigo": "MLV-052",
+"id": "",
+"titulo": "Kit gloss labial Fran By Franciny Ehlke Franboesa + Lip Bunny Triple Chocolate",
+"loja": "Mercado Livre",
+"preco": 38.0,
+"pagina": "https://kiachados.com.br/?q=MLV-052"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1232,6 +1216,14 @@
 "loja": "Morena Rosa",
 "preco": 549.95,
 "pagina": "https://kiachados.com.br/?q=MRN-601"
+},
+{
+"codigo": "MRN-603",
+"id": "catalogo:www.morenarosa.com.br:16068",
+"titulo": "Vestido Morena Rosa Solto Gola Alta Sem Manga Curto Verde",
+"loja": "Morena Rosa",
+"preco": 499.95,
+"pagina": "https://kiachados.com.br/?q=MRN-603"
 },
 {
 "codigo": "NKE-037",
@@ -1656,6 +1648,14 @@
 "loja": "Shopee",
 "preco": 97.0,
 "pagina": "https://kiachados.com.br/?q=SHP-2099"
+},
+{
+"codigo": "SHP-2101",
+"id": "shopee:22691297138",
+"titulo": "[OFFICIAL] SKIN1004 madagascar centella ampoule 30ml,55ml,100ml,120ml",
+"loja": "Shopee",
+"preco": 47.98,
+"pagina": "https://kiachados.com.br/?q=SHP-2101"
 },
 {
 "codigo": "SHP-2528",
