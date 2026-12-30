@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 20:01",
+"gerado_em": "30/12/2026 20:32",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -482,6 +482,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-177"
 },
 {
+"codigo": "AMZ-178",
+"id": "",
+"titulo": "Argila Branca Dermare, Clareadora, 500g",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-178"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -624,6 +632,14 @@
 "loja": "C&A",
 "preco": 89.99,
 "pagina": "https://kiachados.com.br/?q=CEA-472"
+},
+{
+"codigo": "CEA-558",
+"id": "awin:cea:6c6c226b384056",
+"titulo": "Colete peplum feminino de alfaiataria frente única vermelho",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-558"
 },
 {
 "codigo": "CEA-572",
@@ -1258,6 +1274,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-064"
 },
 {
+"codigo": "MLV-065",
+"id": "",
+"titulo": "Bolsa transversal feminina média Selten com carteira preta",
+"loja": "Mercado Livre",
+"preco": 67.89,
+"pagina": "https://kiachados.com.br/?q=MLV-065"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1626,14 +1650,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-103"
 },
 {
-"codigo": "OSK-138",
-"id": "rak:53785:94146",
-"titulo": "Polo tricot stone ml - preto",
-"loja": "Osklen",
-"preco": 697.0,
-"pagina": "https://kiachados.com.br/?q=OSK-138"
-},
-{
 "codigo": "OSK-933",
 "id": "rak:53785:83001",
 "titulo": "Vestido washed touch - vinho",
@@ -1672,54 +1688,6 @@
 "loja": "Polishop",
 "preco": 55.98,
 "pagina": "https://kiachados.com.br/?q=PLS-196"
-},
-{
-"codigo": "PUM-013",
-"id": "",
-"titulo": "Camiseta ESS Small Puma Logo Poly Feminina",
-"loja": "Puma",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=PUM-013"
-},
-{
-"codigo": "PUM-014",
-"id": "",
-"titulo": "Moletom Polo PUMA Class Feminino",
-"loja": "Puma",
-"preco": 169.99,
-"pagina": "https://kiachados.com.br/?q=PUM-014"
-},
-{
-"codigo": "PUM-015",
-"id": "",
-"titulo": "Leggings Femininas Train All Day Essentials Cintura Alta 7/8",
-"loja": "Puma",
-"preco": 149.99,
-"pagina": "https://kiachados.com.br/?q=PUM-015"
-},
-{
-"codigo": "PUM-016",
-"id": "",
-"titulo": "Shorts Justos Femininos Train All Day Essentials 5\"",
-"loja": "Puma",
-"preco": 149.99,
-"pagina": "https://kiachados.com.br/?q=PUM-016"
-},
-{
-"codigo": "PUM-017",
-"id": "",
-"titulo": "Moletom com Capuz Essentials Logo Lab Feminino",
-"loja": "Puma",
-"preco": 199.99,
-"pagina": "https://kiachados.com.br/?q=PUM-017"
-},
-{
-"codigo": "PUM-018",
-"id": "",
-"titulo": "Shorts Essentials Small No. 1 Logo Feminino",
-"loja": "Puma",
-"preco": 139.99,
-"pagina": "https://kiachados.com.br/?q=PUM-018"
 },
 {
 "codigo": "RCH-014",
@@ -1874,14 +1842,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-486"
 },
 {
-"codigo": "SHP-521",
-"id": "shopee:51309425644",
-"titulo": "Lovito Kids Vestido Casual com Estampa Floral Drapeado Primavera/verão Branco para Meninas L192AD013",
-"loja": "Shopee",
-"preco": 37.9,
-"pagina": "https://kiachados.com.br/?q=SHP-521"
-},
-{
 "codigo": "SHP-586",
 "id": "shopee:21316811936",
 "titulo": "Kit De 4 Cuecas Originais Lupo Basic Boxer Box Microfibra Sem Costura",
@@ -1984,14 +1944,6 @@
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
-},
-{
-"codigo": "SHP-2707",
-"id": "shopee:20199773414",
-"titulo": "Mini Processador Multifunções 120W - Kian",
-"loja": "Shopee",
-"preco": 75.9,
-"pagina": "https://kiachados.com.br/?q=SHP-2707"
 },
 {
 "codigo": "SHP-2708",
