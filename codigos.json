@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 08:48",
+"gerado_em": "30/12/2026 09:20",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -112,6 +112,14 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-022"
+},
+{
+"codigo": "AMK-025",
+"id": "lomadee:2e12febc:420",
+"titulo": "Body Splash 521 Vip Rosé 100ml - Insp. 212 Vip Rosé",
+"loja": "Amakha Paris",
+"preco": 34.05,
+"pagina": "https://kiachados.com.br/?q=AMK-025"
 },
 {
 "codigo": "AMK-026",
@@ -472,6 +480,14 @@
 "loja": "Arno",
 "preco": 239.99,
 "pagina": "https://kiachados.com.br/?q=ARN-011"
+},
+{
+"codigo": "BRA-004",
+"id": "rak:54095:314",
+"titulo": "Stages Fluido Reparador Multifuncional 260ml",
+"loja": "Braé",
+"preco": 44.9,
+"pagina": "https://kiachados.com.br/?q=BRA-004"
 },
 {
 "codigo": "BRA-007",
@@ -872,14 +888,6 @@
 "loja": "FUNKO",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=FNK-311"
-},
-{
-"codigo": "INS-400",
-"id": "rak:50056:camiseta-henley-game-changer-cores-selecionadas",
-"titulo": "Camiseta Henley Game Changer - Cores Selecionadas",
-"loja": "Insider",
-"preco": 178.0,
-"pagina": "https://kiachados.com.br/?q=INS-400"
 },
 {
 "codigo": "INS-409",
