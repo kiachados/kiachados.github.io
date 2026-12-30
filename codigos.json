@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 22:05",
+"gerado_em": "29/12/2026 22:39",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -482,6 +482,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-007"
 },
 {
+"codigo": "BRA-010",
+"id": "rak:54095:227",
+"titulo": "Glow Shine - Condicionador Brilho Radiante 250ml",
+"loja": "Braé",
+"preco": 39.9,
+"pagina": "https://kiachados.com.br/?q=BRA-010"
+},
+{
 "codigo": "BRA-011",
 "id": "rak:54095:260",
 "titulo": "Blonde Repair - Leave In de Tratamento para Loiras 200ml",
@@ -496,14 +504,6 @@
 "loja": "Brinox",
 "preco": 294.72,
 "pagina": "https://kiachados.com.br/?q=BRN-001"
-},
-{
-"codigo": "BRN-352",
-"id": "lomadee:24e709ab:1425132",
-"titulo": "Bandeja para Servir Brinox Atina 32 x 15,5 cm Aço Inox",
-"loja": "Brinox",
-"preco": 42.09,
-"pagina": "https://kiachados.com.br/?q=BRN-352"
 },
 {
 "codigo": "BRN-357",
@@ -930,14 +930,6 @@
 "pagina": "https://kiachados.com.br/?q=LRS-008"
 },
 {
-"codigo": "MLV-024",
-"id": "",
-"titulo": "Kit 4 Travesseiros 50x70 Toque De Pluma Médio Antialérgico",
-"loja": "Mercado Livre",
-"preco": 84.99,
-"pagina": "https://kiachados.com.br/?q=MLV-024"
-},
-{
 "codigo": "MLV-025",
 "id": "",
 "titulo": "Kit C/ 4 Toalha De Banho Gigante 80x150 Atacado+Softmax",
@@ -1128,6 +1120,14 @@
 "loja": "Mercado Livre",
 "preco": 52.9,
 "pagina": "https://kiachados.com.br/?q=MLV-050"
+},
+{
+"codigo": "MLV-051",
+"id": "",
+"titulo": "Kit 6 pares de meias Lupo cano médio esportivas",
+"loja": "Mercado Livre",
+"preco": 55.64,
+"pagina": "https://kiachados.com.br/?q=MLV-051"
 },
 {
 "codigo": "MRN-564",
@@ -1832,6 +1832,14 @@
 "loja": "Shopee",
 "preco": 29.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2774"
+},
+{
+"codigo": "SHP-2782",
+"id": "shopee:58212710640",
+"titulo": "Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume, Cor Preto, The Colossal Volum' Express Maybelline NY, 8ml",
+"loja": "Shopee",
+"preco": 44.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2782"
 },
 {
 "codigo": "SMP-112",
