@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 16:01",
+"gerado_em": "30/12/2026 16:41",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -176,14 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-133",
-"id": "",
-"titulo": "Kit banho para cães, Sanol Dog, Shampoo + Colônia + Condicionador",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-133"
 },
 {
 "codigo": "AMZ-134",
@@ -514,6 +506,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-174"
 },
 {
+"codigo": "AMZ-175",
+"id": "",
+"titulo": "Tapete para Banho Buba, Fundo do Mar",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-175"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -792,6 +792,14 @@
 "loja": "C&A",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16149"
+},
+{
+"codigo": "CEA-16201",
+"id": "",
+"titulo": "Camisola Feminina Alça Fina com Renda Rosa C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 49.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16201"
 },
 {
 "codigo": "CND-486",
@@ -1218,6 +1226,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-060"
 },
 {
+"codigo": "MLV-061",
+"id": "",
+"titulo": "Kit Amend Seca Sem Frizz + acidificante O Queridinho",
+"loja": "Mercado Livre",
+"preco": 68.5,
+"pagina": "https://kiachados.com.br/?q=MLV-061"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1344,6 +1360,14 @@
 "loja": "Morena Rosa",
 "preco": 549.95,
 "pagina": "https://kiachados.com.br/?q=MRN-624"
+},
+{
+"codigo": "MRN-625",
+"id": "catalogo:www.morenarosa.com.br:15987",
+"titulo": "Vestido Morena Rosa Ajustado Decote Canoa Manga Longa Longo Marrom",
+"loja": "Morena Rosa",
+"preco": 449.95,
+"pagina": "https://kiachados.com.br/?q=MRN-625"
 },
 {
 "codigo": "NKE-4674",
@@ -1672,6 +1696,14 @@
 "loja": "Riachuelo",
 "preco": 109.99,
 "pagina": "https://kiachados.com.br/?q=RCH-015"
+},
+{
+"codigo": "RCH-016",
+"id": "",
+"titulo": "Blusa Feminina de Tricot Canelado Bege Riachuelo (M, G, GG)",
+"loja": "Riachuelo",
+"preco": 45.99,
+"pagina": "https://kiachados.com.br/?q=RCH-016"
 },
 {
 "codigo": "SHP-015",
@@ -2040,14 +2072,6 @@
 "loja": "Shopee",
 "preco": 48.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2804"
-},
-{
-"codigo": "SMP-112",
-"id": "",
-"titulo": "Duo Best-sellers Simple Organic (Ultra Sérum Niacinamida 30ml + Balm Antiolheiras 12g)",
-"loja": "Simple Organic",
-"preco": 69.0,
-"pagina": "https://kiachados.com.br/?q=SMP-112"
 },
 {
 "codigo": "SMP-113",
