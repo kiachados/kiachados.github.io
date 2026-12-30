@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 19:22",
+"gerado_em": "30/12/2026 20:01",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -176,14 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-139",
-"id": "",
-"titulo": "Sanremo - Pote Plástico Hermético com 3 Divisórias, para Leite em Pó de 280ml, Linha Baby",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-139"
 },
 {
 "codigo": "AMZ-140",
@@ -522,6 +514,14 @@
 "pagina": "https://kiachados.com.br/?q=ARN-011"
 },
 {
+"codigo": "BRA-003",
+"id": "rak:54095:212",
+"titulo": "Kit Cachos Brilho Intenso - Go Curly Shampoo, Condicionador, Gelatina e Creme",
+"loja": "Braé",
+"preco": 169.9,
+"pagina": "https://kiachados.com.br/?q=BRA-003"
+},
+{
 "codigo": "BRA-004",
 "id": "rak:54095:314",
 "titulo": "Stages Fluido Reparador Multifuncional 260ml",
@@ -648,6 +648,14 @@
 "loja": "C&A",
 "preco": 89.99,
 "pagina": "https://kiachados.com.br/?q=CEA-639"
+},
+{
+"codigo": "CEA-643",
+"id": "awin:cea:404cff54b60575",
+"titulo": "Vestido longo feminino com decote v e amarração azul",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-643"
 },
 {
 "codigo": "CEA-669",
@@ -970,6 +978,14 @@
 "pagina": "https://kiachados.com.br/?q=LRS-008"
 },
 {
+"codigo": "LRS-009",
+"id": "awin:lauri:0cefeacdec0491",
+"titulo": "Tênis Asics Gel-Nimbus 28 Feminino Roxo 35",
+"loja": "Lauri Esportes",
+"preco": 999.0,
+"pagina": "https://kiachados.com.br/?q=LRS-009"
+},
+{
 "codigo": "MLW-003",
 "id": "lomadee:c364d4e3:70016",
 "titulo": "Pijama Curto Feminino Blusa Estampada Em Viscose Stretch",
@@ -984,6 +1000,14 @@
 "loja": "Malwee",
 "preco": 50.0,
 "pagina": "https://kiachados.com.br/?q=MLW-006"
+},
+{
+"codigo": "MLW-402",
+"id": "lomadee:c364d4e3:70062",
+"titulo": "Camisola Feminina Ampla Manga Curta Estampada Em Malha Rajada",
+"loja": "Malwee",
+"preco": 72.0,
+"pagina": "https://kiachados.com.br/?q=MLW-402"
 },
 {
 "codigo": "MLV-028",
@@ -1378,6 +1402,14 @@
 "pagina": "https://kiachados.com.br/?q=MRN-627"
 },
 {
+"codigo": "MRN-628",
+"id": "catalogo:www.morenarosa.com.br:15630",
+"titulo": "Calça Morena Rosa Reta Alta Preto",
+"loja": "Morena Rosa",
+"preco": 434.95,
+"pagina": "https://kiachados.com.br/?q=MRN-628"
+},
+{
 "codigo": "NKE-371",
 "id": "awin:nike:FB7679100",
 "titulo": "Colete Nike Sportswear Classic Puffer Feminino - branco",
@@ -1622,7 +1654,7 @@
 "id": "awin:47328160151",
 "titulo": "Modelador Corporal Feminino - Regata Fitnow Polishop - T-Shirt - Outlet | Preto - G",
 "loja": "Polishop",
-"preco": 59.9,
+"preco": 71.88,
 "pagina": "https://kiachados.com.br/?q=PLS-194"
 },
 {
