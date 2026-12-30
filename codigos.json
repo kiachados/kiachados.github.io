@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 11:49",
+"gerado_em": "30/12/2026 12:21",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -96,6 +96,14 @@
 "loja": "Adidas",
 "preco": 149.99,
 "pagina": "https://kiachados.com.br/?q=ADD-3876"
+},
+{
+"codigo": "ADD-3877",
+"id": "awin:adidas:KI6687",
+"titulo": "Tênis Japan Mulher adidas",
+"loja": "Adidas",
+"preco": 449.99,
+"pagina": "https://kiachados.com.br/?q=ADD-3877"
 },
 {
 "codigo": "ADD-3879",
@@ -770,6 +778,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16148"
 },
 {
+"codigo": "CEA-16149",
+"id": "",
+"titulo": "Vestido Curto Feminino de Laise com Recorte Vermelho C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 119.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16149"
+},
+{
 "codigo": "CND-486",
 "id": "catalogo:www.candide.com.br:1653",
 "titulo": "Boneco Colecionável 6cm Super Mario - Toad Felino",
@@ -1138,14 +1154,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-050"
 },
 {
-"codigo": "MLV-051",
-"id": "",
-"titulo": "Kit 6 pares de meias Lupo cano médio esportivas",
-"loja": "Mercado Livre",
-"preco": 55.64,
-"pagina": "https://kiachados.com.br/?q=MLV-051"
-},
-{
 "codigo": "MLV-052",
 "id": "",
 "titulo": "Kit gloss labial Fran By Franciny Ehlke Franboesa + Lip Bunny Triple Chocolate",
@@ -1376,6 +1384,14 @@
 "loja": "Océane",
 "preco": 56.9,
 "pagina": "https://kiachados.com.br/?q=OCN-365"
+},
+{
+"codigo": "OCN-366",
+"id": "catalogo:www.oceane.com.br:20744",
+"titulo": "Hidratante labial morango | Lip balm",
+"loja": "Océane",
+"preco": 29.9,
+"pagina": "https://kiachados.com.br/?q=OCN-366"
 },
 {
 "codigo": "OLY-487",
@@ -1992,6 +2008,14 @@
 "loja": "Sofá na Caixa",
 "preco": 1166.0,
 "pagina": "https://kiachados.com.br/?q=SFN-233"
+},
+{
+"codigo": "TYM-592",
+"id": "catalogo:www.toymania.com.br:116885",
+"titulo": "Jogo Uno Elite NFL Expansão - Mattel",
+"loja": "Toymania",
+"preco": 27.99,
+"pagina": "https://kiachados.com.br/?q=TYM-592"
 },
 {
 "codigo": "UVL-305",
