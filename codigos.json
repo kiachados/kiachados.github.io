@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 17:21",
+"gerado_em": "30/12/2026 18:01",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -176,14 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-135",
-"id": "",
-"titulo": "Panquequeira/tapioqueira Em Alumínio Com Revestimento Interno Antiaderente Starflon T1 Ø22 Cm Tramontina Verme",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-135"
 },
 {
 "codigo": "AMZ-136",
@@ -786,6 +778,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16201"
 },
 {
+"codigo": "CEA-16202",
+"id": "",
+"titulo": "Vestido Midi Feminino de Cetim com Alças Finas Vinho C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 119.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16202"
+},
+{
 "codigo": "CND-486",
 "id": "catalogo:www.candide.com.br:1653",
 "titulo": "Boneco Colecionável 6cm Super Mario - Toad Felino",
@@ -1182,7 +1182,7 @@
 "id": "manual:57fc9040d1207d47",
 "titulo": "Body splash feminino árabe Ayra Primacial 100ml",
 "loja": "Mercado Livre",
-"preco": 25.9,
+"preco": 24.6,
 "pagina": "https://kiachados.com.br/?q=MLV-057"
 },
 {
@@ -1360,6 +1360,14 @@
 "loja": "Morena Rosa",
 "preco": 449.95,
 "pagina": "https://kiachados.com.br/?q=MRN-625"
+},
+{
+"codigo": "NKE-371",
+"id": "awin:nike:FB7679100",
+"titulo": "Colete Nike Sportswear Classic Puffer Feminino - branco",
+"loja": "Nike",
+"preco": 460.51,
+"pagina": "https://kiachados.com.br/?q=NKE-371"
 },
 {
 "codigo": "NKE-4674",
@@ -1712,6 +1720,14 @@
 "loja": "Shopee",
 "preco": 37.38,
 "pagina": "https://kiachados.com.br/?q=SHP-067"
+},
+{
+"codigo": "SHP-104",
+"id": "shopee:23199035279",
+"titulo": "GOKOCO Secador de Cabelo de Alta Velocidade Secador de Cabelo Profissional 1500W Alta Velocida de 2Minutos Secagem Rápid",
+"loja": "Shopee",
+"preco": 199.0,
+"pagina": "https://kiachados.com.br/?q=SHP-104"
 },
 {
 "codigo": "SHP-195",
