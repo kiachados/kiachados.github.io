@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 18:42",
+"gerado_em": "30/12/2026 19:22",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -176,22 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-137",
-"id": "",
-"titulo": "Meia Meia Lupofeminino",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-137"
-},
-{
-"codigo": "AMZ-138",
-"id": "",
-"titulo": "Limpador Veja X14, Com Cloro Ativo, 500ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-138"
 },
 {
 "codigo": "AMZ-139",
@@ -986,6 +970,22 @@
 "pagina": "https://kiachados.com.br/?q=LRS-008"
 },
 {
+"codigo": "MLW-003",
+"id": "lomadee:c364d4e3:70016",
+"titulo": "Pijama Curto Feminino Blusa Estampada Em Viscose Stretch",
+"loja": "Malwee",
+"preco": 85.0,
+"pagina": "https://kiachados.com.br/?q=MLW-003"
+},
+{
+"codigo": "MLW-006",
+"id": "lomadee:c364d4e3:70063",
+"titulo": "Camisola Feminina Slim Alça Fina Estampa Frontal Em Viscose Stretch",
+"loja": "Malwee",
+"preco": 50.0,
+"pagina": "https://kiachados.com.br/?q=MLW-006"
+},
+{
 "codigo": "MLV-028",
 "id": "",
 "titulo": "Calça Cargo Feminina Wide Leg Jeans Pantalona Cintura Alta Stillger",
@@ -1226,6 +1226,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-063"
 },
 {
+"codigo": "MLV-064",
+"id": "",
+"titulo": "Porta-temperos giratório Indue com 9 potes de vidro e etiquetas",
+"loja": "Mercado Livre",
+"preco": 36.65,
+"pagina": "https://kiachados.com.br/?q=MLV-064"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1360,6 +1368,14 @@
 "loja": "Morena Rosa",
 "preco": 449.95,
 "pagina": "https://kiachados.com.br/?q=MRN-625"
+},
+{
+"codigo": "MRN-627",
+"id": "catalogo:www.morenarosa.com.br:15973",
+"titulo": "Saia Morena Rosa Reta Alta Midi Preto",
+"loja": "Morena Rosa",
+"preco": 499.95,
+"pagina": "https://kiachados.com.br/?q=MRN-627"
 },
 {
 "codigo": "NKE-371",
@@ -1606,7 +1622,7 @@
 "id": "awin:47328160151",
 "titulo": "Modelador Corporal Feminino - Regata Fitnow Polishop - T-Shirt - Outlet | Preto - G",
 "loja": "Polishop",
-"preco": 71.88,
+"preco": 59.9,
 "pagina": "https://kiachados.com.br/?q=PLS-194"
 },
 {
@@ -1936,14 +1952,6 @@
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
-},
-{
-"codigo": "SHP-2705",
-"id": "shopee:41803369533",
-"titulo": "Cápsula Kopenhagen Lajotinha Com 10 Unidades Dolce Gusto",
-"loja": "Shopee",
-"preco": 22.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2705"
 },
 {
 "codigo": "SHP-2707",
