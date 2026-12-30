@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 12:21",
+"gerado_em": "30/12/2026 12:59",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -48,6 +48,14 @@
 "loja": "Adidas",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=ADD-812"
+},
+{
+"codigo": "ADD-3610",
+"id": "awin:adidas:KH9247",
+"titulo": "Tênis Adistar Control 5 Mulher adidas",
+"loja": "Adidas",
+"preco": 549.99,
+"pagina": "https://kiachados.com.br/?q=ADD-3610"
 },
 {
 "codigo": "ADD-3616",
@@ -144,38 +152,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-125",
-"id": "",
-"titulo": "Gel Incolor Cílios Sobrancelhas Game On Ruby Rose - Fixação Forte Duradoura - Máscara Transparente HB-509",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-125"
-},
-{
-"codigo": "AMZ-126",
-"id": "",
-"titulo": "Trocador Descartável Mili, Lençol Absorvente, 5 Lenços",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-126"
-},
-{
-"codigo": "AMZ-127",
-"id": "",
-"titulo": "Cestos Organizadores de Bambu Mimo Style, Kit com 3 Unidades",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-127"
-},
-{
-"codigo": "AMZ-128",
-"id": "",
-"titulo": "Refrigerante Guaraná Antarctica, Lata 350ml, Pack com 12 unidades",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-128"
 },
 {
 "codigo": "AMZ-129",
@@ -1054,7 +1030,7 @@
 "id": "",
 "titulo": "Creatina monohidratada Max Titanium sem sabor 100g",
 "loja": "Mercado Livre",
-"preco": 21.5,
+"preco": 21.9,
 "pagina": "https://kiachados.com.br/?q=MLV-036"
 },
 {
@@ -1186,6 +1162,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-055"
 },
 {
+"codigo": "MLV-056",
+"id": "",
+"titulo": "Pista de carrinhos construção Atentu 98 peças",
+"loja": "Mercado Livre",
+"preco": 39.9,
+"pagina": "https://kiachados.com.br/?q=MLV-056"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1298,6 +1282,14 @@
 "pagina": "https://kiachados.com.br/?q=MRN-603"
 },
 {
+"codigo": "MRN-623",
+"id": "catalogo:www.morenarosa.com.br:10492",
+"titulo": "Camisa Morena Rosa Manga Longa Composê De Tecidos Preto",
+"loja": "Morena Rosa",
+"preco": 529.95,
+"pagina": "https://kiachados.com.br/?q=MRN-623"
+},
+{
 "codigo": "NKE-4674",
 "id": "awin:nike:DH9552494",
 "titulo": "Saia Nike Court Dri-FIT Victory Feminina - azul",
@@ -1392,6 +1384,30 @@
 "loja": "Océane",
 "preco": 29.9,
 "pagina": "https://kiachados.com.br/?q=OCN-366"
+},
+{
+"codigo": "OCN-367",
+"id": "catalogo:www.oceane.com.br:142320",
+"titulo": "Iluminador Facial Rosado - Shimmer Highlighter Rose 4you 6g",
+"loja": "Océane",
+"preco": 49.9,
+"pagina": "https://kiachados.com.br/?q=OCN-367"
+},
+{
+"codigo": "OCN-368",
+"id": "catalogo:www.oceane.com.br:142321",
+"titulo": "Hidratante labial coral 4YOU | Lip balm pen coral",
+"loja": "Océane",
+"preco": 39.9,
+"pagina": "https://kiachados.com.br/?q=OCN-368"
+},
+{
+"codigo": "OCN-369",
+"id": "catalogo:www.oceane.com.br:142180",
+"titulo": "Hidratante labial cereja 4YOU | Lip balm pen berry",
+"loja": "Océane",
+"preco": 39.9,
+"pagina": "https://kiachados.com.br/?q=OCN-369"
 },
 {
 "codigo": "OLY-487",
@@ -1570,6 +1586,22 @@
 "pagina": "https://kiachados.com.br/?q=PUM-016"
 },
 {
+"codigo": "PUM-017",
+"id": "",
+"titulo": "Moletom com Capuz Essentials Logo Lab Feminino",
+"loja": "Puma",
+"preco": 199.99,
+"pagina": "https://kiachados.com.br/?q=PUM-017"
+},
+{
+"codigo": "PUM-018",
+"id": "",
+"titulo": "Shorts Essentials Small No. 1 Logo Feminino",
+"loja": "Puma",
+"preco": 139.99,
+"pagina": "https://kiachados.com.br/?q=PUM-018"
+},
+{
 "codigo": "RCH-014",
 "id": "",
 "titulo": "Kit Calcinha Biquíni Feminina Corte a Laser 10 Peças Riachuelo (P ao GG)",
@@ -1592,14 +1624,6 @@
 "loja": "Shopee",
 "preco": 84.98,
 "pagina": "https://kiachados.com.br/?q=SHP-027"
-},
-{
-"codigo": "SHP-129",
-"id": "shopee:57058076834",
-"titulo": "Garrafa Térmica Inox Café Bomba De Pressão 1,9L",
-"loja": "Shopee",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=SHP-129"
 },
 {
 "codigo": "SHP-195",
@@ -1722,6 +1746,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-1800"
 },
 {
+"codigo": "SHP-1801",
+"id": "shopee:18697682647",
+"titulo": "Creatina Monohidratada Pura 150g - Dark Lab",
+"loja": "Shopee",
+"preco": 29.9,
+"pagina": "https://kiachados.com.br/?q=SHP-1801"
+},
+{
 "codigo": "SHP-1805",
 "id": "shopee:18699254225",
 "titulo": "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura",
@@ -1808,14 +1840,6 @@
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
-},
-{
-"codigo": "SHP-2695",
-"id": "shopee:48518406302",
-"titulo": "Panettone Lindt Trufado ao Leite 410g",
-"loja": "Shopee",
-"preco": 77.0,
-"pagina": "https://kiachados.com.br/?q=SHP-2695"
 },
 {
 "codigo": "SHP-2702",
@@ -1960,6 +1984,14 @@
 "loja": "Shopee",
 "preco": 43.0,
 "pagina": "https://kiachados.com.br/?q=SHP-2798"
+},
+{
+"codigo": "SHP-2804",
+"id": "shopee:54267636101",
+"titulo": "Bermuda Trifil Feminina Fitness Sem Costura Secagem Rápida Sem Transparência",
+"loja": "Shopee",
+"preco": 48.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2804"
 },
 {
 "codigo": "SMP-112",
