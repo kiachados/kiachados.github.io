@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 15:30",
+"gerado_em": "30/12/2026 16:01",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -80,6 +80,14 @@
 "loja": "Adidas",
 "preco": 299.99,
 "pagina": "https://kiachados.com.br/?q=ADD-3649"
+},
+{
+"codigo": "ADD-3870",
+"id": "awin:adidas:JQ4775",
+"titulo": "Tênis Taekwondo Mulher adidas",
+"loja": "Adidas",
+"preco": 299.99,
+"pagina": "https://kiachados.com.br/?q=ADD-3870"
 },
 {
 "codigo": "ADD-3874",
@@ -168,14 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-132",
-"id": "",
-"titulo": "LIMP & HIDRAT",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-132"
 },
 {
 "codigo": "AMZ-133",
@@ -488,6 +488,30 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-171"
+},
+{
+"codigo": "AMZ-172",
+"id": "",
+"titulo": "I love love Moschino - Perfume Feminino - Eau de Toilette",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-172"
+},
+{
+"codigo": "AMZ-173",
+"id": "",
+"titulo": "Tapete para Banho Buba, Arco-Íris, Colorido",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-173"
+},
+{
+"codigo": "AMZ-174",
+"id": "",
+"titulo": "Bloco Espiralado XL A5 300g/m², Canson, Aquarelle, 20 Folhas",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-174"
 },
 {
 "codigo": "ARN-001",
@@ -840,6 +864,14 @@
 "loja": "Continental",
 "preco": 849.0,
 "pagina": "https://kiachados.com.br/?q=CNT-033"
+},
+{
+"codigo": "CNT-034",
+"id": "catalogo:www.continentalbrasil.com.br:2003451",
+"titulo": "Forno de Embutir Elétrico Continental 80L com TOPLimpaFácil (OC8EM)",
+"loja": "Continental",
+"preco": 1399.0,
+"pagina": "https://kiachados.com.br/?q=CNT-034"
 },
 {
 "codigo": "CTT-210",
@@ -1306,6 +1338,14 @@
 "pagina": "https://kiachados.com.br/?q=MRN-623"
 },
 {
+"codigo": "MRN-624",
+"id": "catalogo:www.morenarosa.com.br:16008",
+"titulo": "Calça Morena Rosa Cenoura Alta Bordo",
+"loja": "Morena Rosa",
+"preco": 549.95,
+"pagina": "https://kiachados.com.br/?q=MRN-624"
+},
+{
 "codigo": "NKE-4674",
 "id": "awin:nike:DH9552494",
 "titulo": "Saia Nike Court Dri-FIT Victory Feminina - azul",
@@ -1650,6 +1690,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-027"
 },
 {
+"codigo": "SHP-067",
+"id": "shopee:25659127695",
+"titulo": "[OFFICIAL] COSRX The 6 Peptide Skin Booster Serum 30ml, 50ml, 150ml",
+"loja": "Shopee",
+"preco": 37.38,
+"pagina": "https://kiachados.com.br/?q=SHP-067"
+},
+{
 "codigo": "SHP-195",
 "id": "shopee:20216811538",
 "titulo": "Kit De 2 Cuecas Originais Lupo Basic Boxer Box Microfibra Sem Costura",
@@ -1786,22 +1834,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-1805"
 },
 {
-"codigo": "SHP-1901",
-"id": "shopee:40331456554",
-"titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
-"loja": "Shopee",
-"preco": 20.37,
-"pagina": "https://kiachados.com.br/?q=SHP-1901"
-},
-{
-"codigo": "SHP-1903",
-"id": "shopee:23099869803",
-"titulo": "Kit Clareador Facial Completo Hidrabene – Sabonete, Sérum Multicorretivo, Hidratante e Protetor Solar FPS 70",
-"loja": "Shopee",
-"preco": 99.9,
-"pagina": "https://kiachados.com.br/?q=SHP-1903"
-},
-{
 "codigo": "SHP-1946",
 "id": "shopee:48518294240",
 "titulo": "Kit Com 2 Sutia Nayane Rodrigues Tomara que Caia com Bojo e Aro Liso de Alta Sustentacao Push Up Confortavel",
@@ -1864,14 +1896,6 @@
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
-},
-{
-"codigo": "SHP-2702",
-"id": "shopee:56518278451",
-"titulo": "Camiseta Masculina Básica Ogochi Algodão Cotton Camiseta Ogochi Masculino Original Elegante Slim",
-"loja": "Shopee",
-"preco": 49.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2702"
 },
 {
 "codigo": "SHP-2704",
@@ -2080,6 +2104,14 @@
 "loja": "Toymania",
 "preco": 27.99,
 "pagina": "https://kiachados.com.br/?q=TYM-592"
+},
+{
+"codigo": "TYM-645",
+"id": "catalogo:www.toymania.com.br:74856",
+"titulo": "Super Wings Change em Up Dizzy - Fun Divirta-se",
+"loja": "Toymania",
+"preco": 39.99,
+"pagina": "https://kiachados.com.br/?q=TYM-645"
 },
 {
 "codigo": "UVL-305",
