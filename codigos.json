@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 14:50",
+"gerado_em": "30/12/2026 15:30",
 "produtos": [
 {
 "codigo": "ADD-034",
@@ -168,22 +168,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-130",
-"id": "",
-"titulo": "Corretivo, Faber-Castell, SM/107070, Branca",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-130"
-},
-{
-"codigo": "AMZ-131",
-"id": "",
-"titulo": "Barra Nuts Castanhas e Chocolate 12un 25g Banana Brasil",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-131"
 },
 {
 "codigo": "AMZ-132",
@@ -498,6 +482,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-170"
 },
 {
+"codigo": "AMZ-171",
+"id": "",
+"titulo": "LYOR - Travessa de Cristal Dragon 34cm x 15cm x 2,5cm",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-171"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -586,36 +578,12 @@
 "pagina": "https://kiachados.com.br/?q=BRA-011"
 },
 {
-"codigo": "BRN-001",
-"id": "lomadee:24e709ab:994242136",
-"titulo": "Carrinho Organizador Inox Suprema Brinox",
-"loja": "Brinox",
-"preco": 294.72,
-"pagina": "https://kiachados.com.br/?q=BRN-001"
-},
-{
 "codigo": "BRN-002",
 "id": "lomadee:24e709ab:994242225",
 "titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
 "loja": "Brinox",
 "preco": 36.83,
 "pagina": "https://kiachados.com.br/?q=BRN-002"
-},
-{
-"codigo": "BRN-360",
-"id": "lomadee:24e709ab:2118101",
-"titulo": "Balde Térmico com Tampa Brinox Suprema 1,5 Litros Aço Inox",
-"loja": "Brinox",
-"preco": 210.52,
-"pagina": "https://kiachados.com.br/?q=BRN-360"
-},
-{
-"codigo": "BRN-361",
-"id": "lomadee:24e709ab:994242474",
-"titulo": "Pipoqueira Brinox Antiaderente Ceramic Life Rainbow Ø20cm 4,2 Litros Grafite",
-"loja": "Brinox",
-"preco": 115.78,
-"pagina": "https://kiachados.com.br/?q=BRN-361"
 },
 {
 "codigo": "BRN-363",
@@ -1200,6 +1168,22 @@
 "loja": "Mercado Livre",
 "preco": 179.99,
 "pagina": "https://kiachados.com.br/?q=MLV-058"
+},
+{
+"codigo": "MLV-059",
+"id": "",
+"titulo": "Perfume Yara Tous feminino EDP 100ml",
+"loja": "Mercado Livre",
+"preco": 176.36,
+"pagina": "https://kiachados.com.br/?q=MLV-059"
+},
+{
+"codigo": "MLV-060",
+"id": "",
+"titulo": "Shampoo cabelo e corpo Natura Kaiak Pulso masculino 200ml",
+"loja": "Mercado Livre",
+"preco": 32.94,
+"pagina": "https://kiachados.com.br/?q=MLV-060"
 },
 {
 "codigo": "MRN-564",
@@ -2080,6 +2064,14 @@
 "loja": "Sofá na Caixa",
 "preco": 1166.0,
 "pagina": "https://kiachados.com.br/?q=SFN-233"
+},
+{
+"codigo": "SFN-235",
+"id": "catalogo:sofanacaixa.com.br:15860112851310",
+"titulo": "Sofá Cama Bloom Tecido Boucle Azul Claro - Sofá na Caixa",
+"loja": "Sofá na Caixa",
+"preco": 2900.13,
+"pagina": "https://kiachados.com.br/?q=SFN-235"
 },
 {
 "codigo": "TYM-592",
