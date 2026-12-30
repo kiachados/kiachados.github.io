@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 23:50",
+"gerado_em": "30/12/2026 00:22",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -1130,6 +1130,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-053"
 },
 {
+"codigo": "MLV-054",
+"id": "",
+"titulo": "Kit 10 potes herméticos Ponte Lar transparentes 1 litro",
+"loja": "Mercado Livre",
+"preco": 29.9,
+"pagina": "https://kiachados.com.br/?q=MLV-054"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1544,6 +1552,14 @@
 "loja": "Shopee",
 "preco": 40.26,
 "pagina": "https://kiachados.com.br/?q=SHP-228"
+},
+{
+"codigo": "SHP-247",
+"id": "shopee:20698330242",
+"titulo": "BATOM LABIAL LIQUIDO OBSIDIAN OCL03 - RUBY ROSE HB7100",
+"loja": "Shopee",
+"preco": 13.9,
+"pagina": "https://kiachados.com.br/?q=SHP-247"
 },
 {
 "codigo": "SHP-266",
