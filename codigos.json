@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 04:23",
+"gerado_em": "30/12/2026 08:48",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -570,6 +570,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-412"
 },
 {
+"codigo": "CEA-427",
+"id": "awin:cea:4d590e67c70446",
+"titulo": "Blazer feminino com linho decote redondo bege",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-427"
+},
+{
 "codigo": "CEA-472",
 "id": "awin:cea:38496438ea68d5",
 "titulo": "Blusa feminina sem alças de algodão com detalhe central off white",
@@ -584,14 +592,6 @@
 "loja": "C&A",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=CEA-572"
-},
-{
-"codigo": "CEA-594",
-"id": "awin:cea:a1414c38b1585e",
-"titulo": "Saia curta feminina de paetê mindset lilás",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-594"
 },
 {
 "codigo": "CEA-618",
@@ -874,20 +874,20 @@
 "pagina": "https://kiachados.com.br/?q=FNK-311"
 },
 {
-"codigo": "INS-399",
-"id": "rak:50056:calcinha-brief",
-"titulo": "Calcinha Biquíni Brief",
-"loja": "Insider",
-"preco": 55.0,
-"pagina": "https://kiachados.com.br/?q=INS-399"
-},
-{
 "codigo": "INS-400",
 "id": "rak:50056:camiseta-henley-game-changer-cores-selecionadas",
 "titulo": "Camiseta Henley Game Changer - Cores Selecionadas",
 "loja": "Insider",
 "preco": 178.0,
 "pagina": "https://kiachados.com.br/?q=INS-400"
+},
+{
+"codigo": "INS-409",
+"id": "rak:50056:high-neck",
+"titulo": "Regata Gola Alta Tech T-Shirt High Neck",
+"loja": "Insider",
+"preco": 125.0,
+"pagina": "https://kiachados.com.br/?q=INS-409"
 },
 {
 "codigo": "KBM-1053",
@@ -1242,14 +1242,6 @@
 "pagina": "https://kiachados.com.br/?q=MRN-603"
 },
 {
-"codigo": "NKE-229",
-"id": "awin:nike:HQ7397001",
-"titulo": "Women's Field General - cinza",
-"loja": "Nike",
-"preco": 546.04,
-"pagina": "https://kiachados.com.br/?q=NKE-229"
-},
-{
 "codigo": "NKE-233",
 "id": "awin:nike:HQ1675700",
 "titulo": "Women's Air Pegasus 2005 - verde",
@@ -1496,6 +1488,14 @@
 "loja": "Shopee",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=SHP-129"
+},
+{
+"codigo": "SHP-195",
+"id": "shopee:20216811538",
+"titulo": "Kit De 2 Cuecas Originais Lupo Basic Boxer Box Microfibra Sem Costura",
+"loja": "Shopee",
+"preco": 48.99,
+"pagina": "https://kiachados.com.br/?q=SHP-195"
 },
 {
 "codigo": "SHP-210",
