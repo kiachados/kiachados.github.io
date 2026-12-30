@@ -1,14 +1,6 @@
 {
-"gerado_em": "30/12/2026 16:41",
+"gerado_em": "30/12/2026 17:21",
 "produtos": [
-{
-"codigo": "ADD-034",
-"id": "awin:adidas:KK2605",
-"titulo": "Tênis Care Bears x Adistar Control 5 Mulher adidas",
-"loja": "Adidas",
-"preco": 649.99,
-"pagina": "https://kiachados.com.br/?q=ADD-034"
-},
 {
 "codigo": "ADD-064",
 "id": "awin:adidas:JM1658",
@@ -146,6 +138,14 @@
 "pagina": "https://kiachados.com.br/?q=ADD-4239"
 },
 {
+"codigo": "ADD-4414",
+"id": "awin:adidas:KK2606",
+"titulo": "Tênis Care Bears x Adistar Control 5 Mulher adidas",
+"loja": "Adidas",
+"preco": 649.99,
+"pagina": "https://kiachados.com.br/?q=ADD-4414"
+},
+{
 "codigo": "AMK-014",
 "id": "lomadee:2e12febc:492",
 "titulo": "Duo Fragrâncias Affection - Insp. Love Speel",
@@ -176,14 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-134",
-"id": "",
-"titulo": "CIF Cremoso Limpeza Milagrosa Limão 250 ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-134"
 },
 {
 "codigo": "AMZ-135",
@@ -514,6 +506,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-175"
 },
 {
+"codigo": "AMZ-176",
+"id": "",
+"titulo": "Red Bull Energético, Energy Drink, 250ml, 4 latas",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-176"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -610,14 +610,6 @@
 "pagina": "https://kiachados.com.br/?q=BRN-002"
 },
 {
-"codigo": "BRN-363",
-"id": "lomadee:24e709ab:994242268",
-"titulo": "Escorredor de Louças Brinox Suprema 16 Pratos em Aço Inox com Dispenser Preto",
-"loja": "Brinox",
-"preco": 105.25,
-"pagina": "https://kiachados.com.br/?q=BRN-363"
-},
-{
 "codigo": "BRN-366",
 "id": "lomadee:24e709ab:1423137",
 "titulo": "Bandeja com Alça Brinox Atina 37 x 23 cm Aço Inox",
@@ -704,14 +696,6 @@
 "loja": "C&A",
 "preco": 19.99,
 "pagina": "https://kiachados.com.br/?q=CEA-1251"
-},
-{
-"codigo": "CEA-15997",
-"id": "",
-"titulo": "Vestido Longo Feminino de Tricot Manga Longa Mindset Giomei Preto C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 99.99,
-"pagina": "https://kiachados.com.br/?q=CEA-15997"
 },
 {
 "codigo": "CEA-15998",
@@ -1195,7 +1179,7 @@
 },
 {
 "codigo": "MLV-057",
-"id": "",
+"id": "manual:57fc9040d1207d47",
 "titulo": "Body splash feminino árabe Ayra Primacial 100ml",
 "loja": "Mercado Livre",
 "preco": 25.9,
@@ -1227,11 +1211,19 @@
 },
 {
 "codigo": "MLV-061",
-"id": "",
+"id": "manual:c8a5215abaddb5da",
 "titulo": "Kit Amend Seca Sem Frizz + acidificante O Queridinho",
 "loja": "Mercado Livre",
-"preco": 68.5,
+"preco": 61.9,
 "pagina": "https://kiachados.com.br/?q=MLV-061"
+},
+{
+"codigo": "MLV-062",
+"id": "",
+"titulo": "Perfume masculino Banderas The Golden Secret EDT 200ml",
+"loja": "Mercado Livre",
+"preco": 196.41,
+"pagina": "https://kiachados.com.br/?q=MLV-062"
 },
 {
 "codigo": "MRN-564",
@@ -1560,14 +1552,6 @@
 "loja": "Osklen",
 "preco": 497.0,
 "pagina": "https://kiachados.com.br/?q=OSK-029"
-},
-{
-"codigo": "OSK-033",
-"id": "rak:53785:79503",
-"titulo": "Vestido plissado curto - branco",
-"loja": "Osklen",
-"preco": 447.0,
-"pagina": "https://kiachados.com.br/?q=OSK-033"
 },
 {
 "codigo": "OSK-034",
@@ -2072,14 +2056,6 @@
 "loja": "Shopee",
 "preco": 48.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2804"
-},
-{
-"codigo": "SMP-113",
-"id": "",
-"titulo": "Duo Tchau Acne Simple Organic (Gel de Limpeza Profunda + Ultra Sérum Ácido Salicílico)",
-"loja": "Simple Organic",
-"preco": 69.0,
-"pagina": "https://kiachados.com.br/?q=SMP-113"
 },
 {
 "codigo": "SMP-114",
