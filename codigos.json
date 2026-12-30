@@ -1,5 +1,5 @@
 {
-"gerado_em": "29/12/2026 21:34",
+"gerado_em": "29/12/2026 22:05",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -1122,6 +1122,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-049"
 },
 {
+"codigo": "MLV-050",
+"id": "",
+"titulo": "Patinete infantil Atentu 3 rodas dobrável com LED",
+"loja": "Mercado Livre",
+"preco": 52.9,
+"pagina": "https://kiachados.com.br/?q=MLV-050"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1434,6 +1442,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-034"
 },
 {
+"codigo": "OSK-103",
+"id": "rak:53785:90066",
+"titulo": "Camisa daisy light mc - off white",
+"loja": "Osklen",
+"preco": 347.0,
+"pagina": "https://kiachados.com.br/?q=OSK-103"
+},
+{
 "codigo": "OSK-138",
 "id": "rak:53785:94146",
 "titulo": "Polo tricot stone ml - preto",
@@ -1504,14 +1520,6 @@
 "loja": "Shopee",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=SHP-129"
-},
-{
-"codigo": "SHP-152",
-"id": "shopee:40920813131",
-"titulo": "Sandália Feminina Lumiss Rasteira Chinelo Confortável Bico Redondo Fivela Dourada",
-"loja": "Shopee",
-"preco": 48.9,
-"pagina": "https://kiachados.com.br/?q=SHP-152"
 },
 {
 "codigo": "SHP-210",
