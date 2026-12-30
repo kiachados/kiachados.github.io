@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 18:01",
+"gerado_em": "30/12/2026 18:42",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -176,14 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-136",
-"id": "",
-"titulo": "Dreamies Petisco Carne Tentadora Gatos Adultos 150G",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-136"
 },
 {
 "codigo": "AMZ-137",
@@ -504,6 +496,14 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-176"
+},
+{
+"codigo": "AMZ-177",
+"id": "",
+"titulo": "Darrow Actine Oil Control Gel de Limpeza Dermatológico Facial 300g, Refil",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-177"
 },
 {
 "codigo": "ARN-001",
@@ -1178,14 +1178,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-056"
 },
 {
-"codigo": "MLV-057",
-"id": "manual:57fc9040d1207d47",
-"titulo": "Body splash feminino árabe Ayra Primacial 100ml",
-"loja": "Mercado Livre",
-"preco": 24.6,
-"pagina": "https://kiachados.com.br/?q=MLV-057"
-},
-{
 "codigo": "MLV-058",
 "id": "",
 "titulo": "Kit 10 cuecas boxer Lupo algodão",
@@ -1224,6 +1216,14 @@
 "loja": "Mercado Livre",
 "preco": 196.41,
 "pagina": "https://kiachados.com.br/?q=MLV-062"
+},
+{
+"codigo": "MLV-063",
+"id": "manual:8cacc632ee91b1cc",
+"titulo": "Shampoo Truss Color Shield proteção da cor 300ml",
+"loja": "Mercado Livre",
+"preco": 63.24,
+"pagina": "https://kiachados.com.br/?q=MLV-063"
 },
 {
 "codigo": "MRN-564",
@@ -1706,6 +1706,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-015"
 },
 {
+"codigo": "SHP-018",
+"id": "shopee:18999764072",
+"titulo": "Océane Purple Blush Me Hot Pink - Blush 6,5g",
+"loja": "Shopee",
+"preco": 46.99,
+"pagina": "https://kiachados.com.br/?q=SHP-018"
+},
+{
 "codigo": "SHP-027",
 "id": "shopee:24688533489",
 "titulo": "[NEW] Laneige Lip Glowy Balm 10g 9 Tipos Envio Da Coreia",
@@ -1930,14 +1938,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
 },
 {
-"codigo": "SHP-2704",
-"id": "shopee:19999317214",
-"titulo": "Bebedouro Automático Beba Pet One Galão - 2 Litros",
-"loja": "Shopee",
-"preco": 22.35,
-"pagina": "https://kiachados.com.br/?q=SHP-2704"
-},
-{
 "codigo": "SHP-2705",
 "id": "shopee:41803369533",
 "titulo": "Cápsula Kopenhagen Lajotinha Com 10 Unidades Dolce Gusto",
@@ -2072,6 +2072,14 @@
 "loja": "Shopee",
 "preco": 48.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2804"
+},
+{
+"codigo": "SHP-2824",
+"id": "shopee:42912492760",
+"titulo": "Sandália Feminina Lumiss Salto Baixo Bloco Confortável Bico Redondo Fivela Dourada",
+"loja": "Shopee",
+"preco": 52.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2824"
 },
 {
 "codigo": "SMP-114",
