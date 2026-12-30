@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 01:02",
+"gerado_em": "30/12/2026 01:42",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -1026,14 +1026,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-040"
 },
 {
-"codigo": "MLV-041",
-"id": "manual:3b72c40f79052413",
-"titulo": "Hidratante facial Sallve beta-glucan e fitoesqualano 40g",
-"loja": "Mercado Livre",
-"preco": 40.45,
-"pagina": "https://kiachados.com.br/?q=MLV-041"
-},
-{
 "codigo": "MLV-042",
 "id": "",
 "titulo": "Perfume feminino Elegance Blue Amakha Paris 15ml",
@@ -1046,7 +1038,7 @@
 "id": "",
 "titulo": "Hidratante corporal Natura Tododia Pistache 400ml",
 "loja": "Mercado Livre",
-"preco": 49.9,
+"preco": 49.7,
 "pagina": "https://kiachados.com.br/?q=MLV-043"
 },
 {
@@ -1288,14 +1280,6 @@
 "loja": "Nike",
 "preco": 378.94,
 "pagina": "https://kiachados.com.br/?q=NKE-296"
-},
-{
-"codigo": "NKE-4662",
-"id": "awin:nike:FD1068011",
-"titulo": "Top Nike Indy Feminino - preto",
-"loja": "Nike",
-"preco": 189.46,
-"pagina": "https://kiachados.com.br/?q=NKE-4662"
 },
 {
 "codigo": "NKE-4674",
