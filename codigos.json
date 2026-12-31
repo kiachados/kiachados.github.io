@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 14:18",
+"gerado_em": "31/12/2026 14:49",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -802,6 +802,14 @@
 "pagina": "https://kiachados.com.br/?q=CND-495"
 },
 {
+"codigo": "CND-501",
+"id": "catalogo:www.candide.com.br:271",
+"titulo": "Boneca LOL Surprise! OMG Remix 2 Pack",
+"loja": "Candide",
+"preco": 299.99,
+"pagina": "https://kiachados.com.br/?q=CND-501"
+},
+{
 "codigo": "CNT-033",
 "id": "catalogo:www.continentalbrasil.com.br:2002534",
 "titulo": "Coifa de parede Continental 90cm Inox com Vidro (CC9VX)",
@@ -898,6 +906,14 @@
 "pagina": "https://kiachados.com.br/?q=INS-281"
 },
 {
+"codigo": "INS-286",
+"id": "rak:50056:camiseta-esportiva-uv50-sportee-pp-xgg",
+"titulo": "Camiseta Esportiva UV50+ Sportee",
+"loja": "Insider",
+"preco": 85.0,
+"pagina": "https://kiachados.com.br/?q=INS-286"
+},
+{
 "codigo": "INS-303",
 "id": "rak:50056:timeless-rise-undie",
 "titulo": "Calcinha de Biquíni Timeless Rise",
@@ -952,6 +968,14 @@
 "loja": "Malwee",
 "preco": 85.0,
 "pagina": "https://kiachados.com.br/?q=MLW-003"
+},
+{
+"codigo": "MLW-272",
+"id": "lomadee:c364d4e3:69980",
+"titulo": "Pijama Infantil Menina Blusa E Shorts Estampado Malwee Kids",
+"loja": "Malwee",
+"preco": 59.9,
+"pagina": "https://kiachados.com.br/?q=MLW-272"
 },
 {
 "codigo": "MLV-031",
@@ -1482,14 +1506,6 @@
 "pagina": "https://kiachados.com.br/?q=OCN-369"
 },
 {
-"codigo": "OLY-487",
-"id": "catalogo:www.olympikus.com.br:9910",
-"titulo": "Mochila Olympikus Shammy",
-"loja": "Olympikus",
-"preco": 59.99,
-"pagina": "https://kiachados.com.br/?q=OLY-487"
-},
-{
 "codigo": "OSK-014",
 "id": "rak:53785:89577",
 "titulo": "Short knot blue - azul",
@@ -1576,14 +1592,6 @@
 "loja": "Osklen",
 "preco": 347.0,
 "pagina": "https://kiachados.com.br/?q=OSK-1125"
-},
-{
-"codigo": "OSK-1127",
-"id": "rak:53785:88646",
-"titulo": "Vestido chemise tela coqueiro - off white",
-"loja": "Osklen",
-"preco": 647.0,
-"pagina": "https://kiachados.com.br/?q=OSK-1127"
 },
 {
 "codigo": "PLS-092",
