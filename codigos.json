@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 13:07",
+"gerado_em": "31/12/2026 13:38",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -32,6 +32,14 @@
 "loja": "Adidas",
 "preco": 499.99,
 "pagina": "https://kiachados.com.br/?q=ADD-834"
+},
+{
+"codigo": "ADD-836",
+"id": "awin:adidas:KD2430",
+"titulo": "Shorts Bermuda Mulher adidas",
+"loja": "Adidas",
+"preco": 499.99,
+"pagina": "https://kiachados.com.br/?q=ADD-836"
 },
 {
 "codigo": "ADD-838",
@@ -176,14 +184,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-152",
-"id": "",
-"titulo": "Bebida Láctea UHT YoPRO, Morango, 15g de Proteínas, 250ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-152"
 },
 {
 "codigo": "AMZ-153",
@@ -570,6 +570,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-014"
 },
 {
+"codigo": "BRA-015",
+"id": "rak:54095:482",
+"titulo": "KIT Completo Intense Repair Braé by Ana Paula Siebert",
+"loja": "Braé",
+"preco": 299.9,
+"pagina": "https://kiachados.com.br/?q=BRA-015"
+},
+{
 "codigo": "BRN-002",
 "id": "lomadee:24e709ab:994242225",
 "titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
@@ -640,14 +648,6 @@
 "loja": "C&A",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=CEA-643"
-},
-{
-"codigo": "CEA-669",
-"id": "awin:cea:754ce943f17672",
-"titulo": "Saia midi lápis feminina de renda com franjas floral off white",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-669"
 },
 {
 "codigo": "CEA-813",
@@ -760,14 +760,6 @@
 "loja": "C&A",
 "preco": 59.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16219"
-},
-{
-"codigo": "CND-488",
-"id": "catalogo:www.candide.com.br:1564",
-"titulo": "Boneco Colecionável 6cm Super Mario - Mario De Fogo",
-"loja": "Candide",
-"preco": 49.99,
-"pagina": "https://kiachados.com.br/?q=CND-488"
 },
 {
 "codigo": "CND-489",
@@ -906,20 +898,20 @@
 "pagina": "https://kiachados.com.br/?q=INS-279"
 },
 {
+"codigo": "INS-281",
+"id": "rak:50056:sutia-lounge",
+"titulo": "Sutiã Top Bojo Removível Sustentação Média Lounge",
+"loja": "Insider",
+"preco": 99.0,
+"pagina": "https://kiachados.com.br/?q=INS-281"
+},
+{
 "codigo": "INS-415",
 "id": "rak:50056:regata-cropped-in-form-seamless-feminino",
 "titulo": "Regata Cropped IN-FORM Seamless Feminino",
 "loja": "Insider",
 "preco": 79.0,
 "pagina": "https://kiachados.com.br/?q=INS-415"
-},
-{
-"codigo": "KDY-653",
-"id": "catalogo:www.kidy.com.br:9310414536933",
-"titulo": "Sandália Infantil Kidy Belinha Gloss Marine Conforto Estilo",
-"loja": "Kidy Calçados",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=KDY-653"
 },
 {
 "codigo": "KDY-654",
@@ -1874,14 +1866,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-1801"
 },
 {
-"codigo": "SHP-1946",
-"id": "shopee:48518294240",
-"titulo": "Kit Com 2 Sutia Nayane Rodrigues Tomara que Caia com Bojo e Aro Liso de Alta Sustentacao Push Up Confortavel",
-"loja": "Shopee",
-"preco": 124.99,
-"pagina": "https://kiachados.com.br/?q=SHP-1946"
-},
-{
 "codigo": "SHP-2091",
 "id": "shopee:23524387565",
 "titulo": "[OFFICIAL] SKIN1004 madagascar tone brightening capsule ampoule 30ml,50ml,100ml",
@@ -1904,6 +1888,14 @@
 "loja": "Shopee",
 "preco": 47.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2101"
+},
+{
+"codigo": "SHP-2495",
+"id": "shopee:46407347628",
+"titulo": "Cadeira De Praia Dobrável Aço Cores Sortidas Resistente Estrutura Reforçada Leve Praia Piscina Camping Lazer Luvinco",
+"loja": "Shopee",
+"preco": 69.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2495"
 },
 {
 "codigo": "SHP-2528",
