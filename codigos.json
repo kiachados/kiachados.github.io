@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 12:28",
+"gerado_em": "31/12/2026 13:07",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -32,6 +32,14 @@
 "loja": "Adidas",
 "preco": 499.99,
 "pagina": "https://kiachados.com.br/?q=ADD-834"
+},
+{
+"codigo": "ADD-838",
+"id": "awin:adidas:KC6396",
+"titulo": "Jaqueta Teamgeist 2.0 Mulher adidas",
+"loja": "Adidas",
+"preco": 499.99,
+"pagina": "https://kiachados.com.br/?q=ADD-838"
 },
 {
 "codigo": "ADD-3610",
@@ -154,36 +162,20 @@
 "pagina": "https://kiachados.com.br/?q=AMK-026"
 },
 {
+"codigo": "AMZ-028",
+"id": "manual:f1aef4b79c1f6296",
+"titulo": "Protetor Solar Beauty of Joseon Matte Sun Stick FPS50+ 18g",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-028"
+},
+{
 "codigo": "AMZ-033",
 "id": "manual:98560f478e88715b",
 "titulo": "Sérum Facial Medicube PDRN Pink Peptide 30ml (skincare coreano)",
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-149",
-"id": "",
-"titulo": "Creme em Cápsulas Medicube Deep Vita C, 55g",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-149"
-},
-{
-"codigo": "AMZ-150",
-"id": "",
-"titulo": "Sabonete Líquido Baby Dove Hidratação Enriquecida, 200ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-150"
-},
-{
-"codigo": "AMZ-151",
-"id": "",
-"titulo": "Óculos de Sol Ray-Ban Erika RB4171L Feminino",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-151"
 },
 {
 "codigo": "AMZ-152",
@@ -299,7 +291,7 @@
 },
 {
 "codigo": "AMZ-166",
-"id": "",
+"id": "manual:59f6780138bb164c",
 "titulo": "MEDICUBE JELLY BRUSH Pincel Aplicador de Gel em Silicone para Máscaras Faciais",
 "loja": "Amazon",
 "preco": null,
@@ -376,14 +368,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-175"
-},
-{
-"codigo": "AMZ-176",
-"id": "",
-"titulo": "Red Bull Energético, Energy Drink, 250ml, 4 latas",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-176"
 },
 {
 "codigo": "AMZ-177",
@@ -914,6 +898,14 @@
 "pagina": "https://kiachados.com.br/?q=FNK-314"
 },
 {
+"codigo": "INS-279",
+"id": "rak:50056:timeless-string-undie",
+"titulo": "Calcinha de Biquíni Timeless String",
+"loja": "Insider",
+"preco": 59.0,
+"pagina": "https://kiachados.com.br/?q=INS-279"
+},
+{
 "codigo": "INS-415",
 "id": "rak:50056:regata-cropped-in-form-seamless-feminino",
 "titulo": "Regata Cropped IN-FORM Seamless Feminino",
@@ -936,6 +928,14 @@
 "loja": "Kidy Calçados",
 "preco": 71.99,
 "pagina": "https://kiachados.com.br/?q=KDY-654"
+},
+{
+"codigo": "KDY-655",
+"id": "catalogo:www.kidy.com.br:9310876795109",
+"titulo": "Kit Sandália Infantil Menina Kidy Fly Nude + Livro Bob Goods",
+"loja": "Kidy Calçados",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=KDY-655"
 },
 {
 "codigo": "LRS-008",
@@ -1224,14 +1224,6 @@
 "loja": "Mercado Livre",
 "preco": 65.06,
 "pagina": "https://kiachados.com.br/?q=MLV-075"
-},
-{
-"codigo": "MRN-567",
-"id": "catalogo:www.morenarosa.com.br:16125",
-"titulo": "Vestido Morena Rosa Ajustado Cava Francesa Sem Manga Longo Verde",
-"loja": "Morena Rosa",
-"preco": 499.95,
-"pagina": "https://kiachados.com.br/?q=MRN-567"
 },
 {
 "codigo": "MRN-569",
@@ -1578,14 +1570,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-033"
 },
 {
-"codigo": "OSK-034",
-"id": "rak:53785:87577",
-"titulo": "Vestido curto gola cristais - off white",
-"loja": "Osklen",
-"preco": 747.0,
-"pagina": "https://kiachados.com.br/?q=OSK-034"
-},
-{
 "codigo": "OSK-103",
 "id": "rak:53785:90066",
 "titulo": "Camisa daisy light mc - off white",
@@ -1720,6 +1704,14 @@
 "loja": "Puma",
 "preco": 259.99,
 "pagina": "https://kiachados.com.br/?q=PUM-035"
+},
+{
+"codigo": "PUM-036",
+"id": "",
+"titulo": "Tênis Flyer Flex Feminino",
+"loja": "Puma",
+"preco": 259.99,
+"pagina": "https://kiachados.com.br/?q=PUM-036"
 },
 {
 "codigo": "RCH-017",
@@ -1938,20 +1930,20 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2618"
 },
 {
+"codigo": "SHP-2620",
+"id": "shopee:22498771408",
+"titulo": "Pijama Infantil Bebe Menina Manga Longa Escolha Seu Modelo, Estampas Fofas e Conforto Infantil Feminino Frio Inverno l15",
+"loja": "Shopee",
+"preco": 32.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2620"
+},
+{
 "codigo": "SHP-2682",
 "id": "shopee:48852424107",
 "titulo": "Jogo De Taças De Vidro Diamond Cristal 330 ml 6 Peças",
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
-},
-{
-"codigo": "SHP-2728",
-"id": "shopee:23097335960",
-"titulo": "Amaciante de Roupa Concentrado Comfort Lavanda 1,5l Embalagem Econômica",
-"loja": "Shopee",
-"preco": 38.19,
-"pagina": "https://kiachados.com.br/?q=SHP-2728"
 },
 {
 "codigo": "SHP-2732",
@@ -2136,14 +2128,6 @@
 "loja": "Toymania",
 "preco": 39.99,
 "pagina": "https://kiachados.com.br/?q=TYM-645"
-},
-{
-"codigo": "UVL-305",
-"id": "catalogo:www.uvline.com.br:8063902842955",
-"titulo": "Shorts UVLINE Acqua Tubarão Infantil",
-"loja": "UVLine",
-"preco": 100.0,
-"pagina": "https://kiachados.com.br/?q=UVL-305"
 },
 {
 "codigo": "UVL-306",
