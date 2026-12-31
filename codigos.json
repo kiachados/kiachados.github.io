@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 11:16",
+"gerado_em": "31/12/2026 11:56",
 "produtos": [
 {
 "codigo": "ADD-677",
@@ -56,14 +56,6 @@
 "loja": "Adidas",
 "preco": 299.99,
 "pagina": "https://kiachados.com.br/?q=ADD-3870"
-},
-{
-"codigo": "ADD-3874",
-"id": "awin:adidas:KQ6650",
-"titulo": "Top Tubo Três Listras Mulher adidas",
-"loja": "Adidas",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3874"
 },
 {
 "codigo": "ADD-3875",
@@ -554,6 +546,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-012"
 },
 {
+"codigo": "BRA-013",
+"id": "rak:54095:198",
+"titulo": "Kit Essential Shampoo + Condicionador + Máscara",
+"loja": "Braé",
+"preco": 139.9,
+"pagina": "https://kiachados.com.br/?q=BRA-013"
+},
+{
 "codigo": "BRA-014",
 "id": "rak:54095:431",
 "titulo": "KIT Revival Shampoo 1L + Condicionador 1L + Máscara 500g",
@@ -842,14 +842,6 @@
 "pagina": "https://kiachados.com.br/?q=CTT-212"
 },
 {
-"codigo": "FOM-125",
-"id": "catalogo:www.fom.com.br:2888",
-"titulo": "Meia Cano Curto Fio Emana Preto",
-"loja": "FOM",
-"preco": 27.99,
-"pagina": "https://kiachados.com.br/?q=FOM-125"
-},
-{
 "codigo": "FOM-130",
 "id": "catalogo:www.fom.com.br:2926",
 "titulo": "Frasqueira FOM Preto",
@@ -912,14 +904,6 @@
 "loja": "Insider",
 "preco": 79.0,
 "pagina": "https://kiachados.com.br/?q=INS-415"
-},
-{
-"codigo": "KBM-1053",
-"id": "awin:27555009565",
-"titulo": "Abraçadeira MD9 de Nylon, 3X100mm, 100 Unidades, Preto - 3572",
-"loja": "Kabum",
-"preco": 7.31,
-"pagina": "https://kiachados.com.br/?q=KBM-1053"
 },
 {
 "codigo": "KDY-652",
@@ -1234,14 +1218,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-074"
 },
 {
-"codigo": "MRN-565",
-"id": "catalogo:www.morenarosa.com.br:15631",
-"titulo": "Blusa Morena Rosa Solta Decote V Manga Longa Padrão Preto",
-"loja": "Morena Rosa",
-"preco": 449.95,
-"pagina": "https://kiachados.com.br/?q=MRN-565"
-},
-{
 "codigo": "MRN-566",
 "id": "catalogo:www.morenarosa.com.br:16050",
 "titulo": "Calça Morena Rosa Pantalona Alta Marrom",
@@ -1384,6 +1360,14 @@
 "loja": "Morena Rosa",
 "preco": 499.95,
 "pagina": "https://kiachados.com.br/?q=MRN-649"
+},
+{
+"codigo": "MRN-656",
+"id": "catalogo:www.morenarosa.com.br:15626",
+"titulo": "Vestido Morena Rosa Solto Decote Careca Manga Longa Midi Preto",
+"loja": "Morena Rosa",
+"preco": 499.95,
+"pagina": "https://kiachados.com.br/?q=MRN-656"
 },
 {
 "codigo": "NKE-371",
@@ -1720,6 +1704,14 @@
 "loja": "Puma",
 "preco": 69.99,
 "pagina": "https://kiachados.com.br/?q=PUM-033"
+},
+{
+"codigo": "PUM-034",
+"id": "",
+"titulo": "Tênis Carina Slip-On Feminino",
+"loja": "Puma",
+"preco": 329.99,
+"pagina": "https://kiachados.com.br/?q=PUM-034"
 },
 {
 "codigo": "RCH-017",
@@ -2072,6 +2064,14 @@
 "loja": "Shopee",
 "preco": 34.14,
 "pagina": "https://kiachados.com.br/?q=SHP-2875"
+},
+{
+"codigo": "SHP-2877",
+"id": "shopee:58212715148",
+"titulo": "Máscara de Cílios À Prova d'Água Longa Duração 9x Mais Volume Cor Preto, The Colossal Volum' Express Maybelline NY, 8ml",
+"loja": "Shopee",
+"preco": 44.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2877"
 },
 {
 "codigo": "SMP-114",
