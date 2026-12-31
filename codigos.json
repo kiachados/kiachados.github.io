@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 14:49",
+"gerado_em": "31/12/2026 15:27",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -136,6 +136,14 @@
 "loja": "Amakha Paris",
 "preco": 57.85,
 "pagina": "https://kiachados.com.br/?q=AMK-014"
+},
+{
+"codigo": "AMK-015",
+"id": "lomadee:2e12febc:428",
+"titulo": "Body Splash Hasan Rose 100ml - Insp. Fakhar Rose",
+"loja": "Amakha Paris",
+"preco": 34.05,
+"pagina": "https://kiachados.com.br/?q=AMK-015"
 },
 {
 "codigo": "AMK-017",
@@ -570,6 +578,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-015"
 },
 {
+"codigo": "BRA-016",
+"id": "rak:54095:13",
+"titulo": "Divine - Máscara Capilar Anti-Frizz 500g",
+"loja": "Braé",
+"preco": 119.9,
+"pagina": "https://kiachados.com.br/?q=BRA-016"
+},
+{
 "codigo": "BRN-002",
 "id": "lomadee:24e709ab:994242225",
 "titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
@@ -856,14 +872,6 @@
 "loja": "FOM",
 "preco": 271.99,
 "pagina": "https://kiachados.com.br/?q=FOM-146"
-},
-{
-"codigo": "FNK-306",
-"id": "catalogo:www.funko.com.br:1682",
-"titulo": "Boneco Funko Pop! Exclusivo O Exorcista - Regan Flutuando",
-"loja": "FUNKO",
-"preco": 99.99,
-"pagina": "https://kiachados.com.br/?q=FNK-306"
 },
 {
 "codigo": "FNK-310",
@@ -1378,6 +1386,14 @@
 "pagina": "https://kiachados.com.br/?q=MRN-656"
 },
 {
+"codigo": "MRN-657",
+"id": "catalogo:www.morenarosa.com.br:6913",
+"titulo": "Vestido Morena Rosa Curto Decote Reto Com Faixa Laranja",
+"loja": "Morena Rosa",
+"preco": 499.95,
+"pagina": "https://kiachados.com.br/?q=MRN-657"
+},
+{
 "codigo": "NKE-371",
 "id": "awin:nike:FB7679100",
 "titulo": "Colete Nike Sportswear Classic Puffer Feminino - branco",
@@ -1624,14 +1640,6 @@
 "loja": "Polishop",
 "preco": 55.98,
 "pagina": "https://kiachados.com.br/?q=PLS-196"
-},
-{
-"codigo": "PUM-002",
-"id": "",
-"titulo": "Calça Legging Cintura Alta Flared Essentials Feminina",
-"loja": "Puma",
-"preco": 149.99,
-"pagina": "https://kiachados.com.br/?q=PUM-002"
 },
 {
 "codigo": "PUM-029",
@@ -1898,6 +1906,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2495"
 },
 {
+"codigo": "SHP-2511",
+"id": "shopee:42781855570",
+"titulo": "Batom Avon Power Stay Preciso Matte 10h",
+"loja": "Shopee",
+"preco": 29.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2511"
+},
+{
 "codigo": "SHP-2528",
 "id": "shopee:25834703616",
 "titulo": "Missha Blush Algodão 8 Cores/Contorno 5 4g",
@@ -2090,28 +2106,12 @@
 "pagina": "https://kiachados.com.br/?q=SMP-116"
 },
 {
-"codigo": "SFN-233",
-"id": "catalogo:sofanacaixa.com.br:14622484398446",
-"titulo": "Puff Cama Pet Humana - Sofá na Caixa",
-"loja": "Sofá na Caixa",
-"preco": 1166.0,
-"pagina": "https://kiachados.com.br/?q=SFN-233"
-},
-{
 "codigo": "SFN-235",
 "id": "catalogo:sofanacaixa.com.br:15860112851310",
 "titulo": "Sofá Cama Bloom Tecido Boucle Azul Claro - Sofá na Caixa",
 "loja": "Sofá na Caixa",
 "preco": 2900.13,
 "pagina": "https://kiachados.com.br/?q=SFN-235"
-},
-{
-"codigo": "TYM-592",
-"id": "catalogo:www.toymania.com.br:116885",
-"titulo": "Jogo Uno Elite NFL Expansão - Mattel",
-"loja": "Toymania",
-"preco": 27.99,
-"pagina": "https://kiachados.com.br/?q=TYM-592"
 },
 {
 "codigo": "TYM-645",
