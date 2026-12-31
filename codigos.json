@@ -1,14 +1,6 @@
 {
-"gerado_em": "31/12/2026 09:37",
+"gerado_em": "31/12/2026 10:12",
 "produtos": [
-{
-"codigo": "ADD-064",
-"id": "awin:adidas:JM1658",
-"titulo": "TOP Soft LUX Solto COM Fecho DE Zíper Mulher adidas",
-"loja": "Adidas",
-"preco": 329.99,
-"pagina": "https://kiachados.com.br/?q=ADD-064"
-},
 {
 "codigo": "ADD-329",
 "id": "awin:adidas:JE0068",
@@ -168,14 +160,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-148",
-"id": "",
-"titulo": "LAVITAN COLAGENO TIPO II 2 BL X 15 CAPS",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-148"
 },
 {
 "codigo": "AMZ-149",
@@ -578,6 +562,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-012"
 },
 {
+"codigo": "BRA-014",
+"id": "rak:54095:431",
+"titulo": "KIT Revival Shampoo 1L + Condicionador 1L + Máscara 500g",
+"loja": "Braé",
+"preco": 269.9,
+"pagina": "https://kiachados.com.br/?q=BRA-014"
+},
+{
 "codigo": "BRN-002",
 "id": "lomadee:24e709ab:994242225",
 "titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
@@ -664,22 +656,6 @@
 "loja": "C&A",
 "preco": 89.99,
 "pagina": "https://kiachados.com.br/?q=CEA-813"
-},
-{
-"codigo": "CEA-15998",
-"id": "",
-"titulo": "Vestido Curto Feminino Acetinado Alça com Strass e Fenda Off White C&A (PP, P, M, GG)",
-"loja": "C&A",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=CEA-15998"
-},
-{
-"codigo": "CEA-15999",
-"id": "",
-"titulo": "Blusa Sem Alça Feminina de Paetê com Lenço Mindset Plus Size Bege C&A (GG ao GG3)",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-15999"
 },
 {
 "codigo": "CEA-16067",
@@ -1203,10 +1179,10 @@
 },
 {
 "codigo": "MLV-062",
-"id": "",
+"id": "manual:4933f18ef452a9be",
 "titulo": "Perfume masculino Banderas The Golden Secret EDT 200ml",
 "loja": "Mercado Livre",
-"preco": 196.41,
+"preco": 190.52,
 "pagina": "https://kiachados.com.br/?q=MLV-062"
 },
 {
@@ -1266,12 +1242,12 @@
 "pagina": "https://kiachados.com.br/?q=MLV-072"
 },
 {
-"codigo": "MRN-564",
-"id": "",
-"titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
-"loja": "Morena Rosa",
-"preco": 699.95,
-"pagina": "https://kiachados.com.br/?q=MRN-564"
+"codigo": "MLV-073",
+"id": "manual:cf36a75b3a65ff6b",
+"titulo": "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
+"loja": "Mercado Livre",
+"preco": 91.0,
+"pagina": "https://kiachados.com.br/?q=MLV-073"
 },
 {
 "codigo": "MRN-565",
@@ -1722,6 +1698,22 @@
 "pagina": "https://kiachados.com.br/?q=PUM-029"
 },
 {
+"codigo": "PUM-030",
+"id": "",
+"titulo": "Tênis X-Ray 3 Feminino",
+"loja": "Puma",
+"preco": 399.99,
+"pagina": "https://kiachados.com.br/?q=PUM-030"
+},
+{
+"codigo": "PUM-031",
+"id": "",
+"titulo": "Top Esportivo Feminino 4KEEPS Médio",
+"loja": "Puma",
+"preco": 119.99,
+"pagina": "https://kiachados.com.br/?q=PUM-031"
+},
+{
 "codigo": "RCH-017",
 "id": "",
 "titulo": "Blusa Feminina Ombro a Ombro em Chiffon Marrom Escuro Riachuelo (PP, P, M)",
@@ -1842,6 +1834,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-427"
 },
 {
+"codigo": "SHP-434",
+"id": "shopee:26719508486",
+"titulo": "Laneige lip sleeping mask 20g 7types & water,cica sleeping mask 60g,70g",
+"loja": "Shopee",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=SHP-434"
+},
+{
 "codigo": "SHP-486",
 "id": "shopee:58204153704",
 "titulo": "Kit Shampoo + Condicionador + Creme para Pentear 300ml SOS Cachos Kids Hidratação Salon Line",
@@ -1880,14 +1880,6 @@
 "loja": "Shopee",
 "preco": 29.9,
 "pagina": "https://kiachados.com.br/?q=SHP-1801"
-},
-{
-"codigo": "SHP-1805",
-"id": "shopee:18699254225",
-"titulo": "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura",
-"loja": "Shopee",
-"preco": 39.9,
-"pagina": "https://kiachados.com.br/?q=SHP-1805"
 },
 {
 "codigo": "SHP-1946",
