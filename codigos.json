@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 22:52",
+"gerado_em": "30/12/2026 23:23",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -176,14 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-145",
-"id": "",
-"titulo": "Play-Doh, Massinha de Modelar Infantil, Mini Sorveteria Divertida - Conjunto de Brinquedo com Acessórios e 2 P",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-145"
 },
 {
 "codigo": "AMZ-146",
@@ -568,6 +560,14 @@
 "loja": "Braé",
 "preco": 49.9,
 "pagina": "https://kiachados.com.br/?q=BRA-011"
+},
+{
+"codigo": "BRA-012",
+"id": "rak:54095:45",
+"titulo": "Kit Revival Trio completo",
+"loja": "Braé",
+"preco": 139.9,
+"pagina": "https://kiachados.com.br/?q=BRA-012"
 },
 {
 "codigo": "BRN-002",
@@ -1008,22 +1008,6 @@
 "loja": "Malwee",
 "preco": 107.0,
 "pagina": "https://kiachados.com.br/?q=MLW-403"
-},
-{
-"codigo": "MLV-028",
-"id": "",
-"titulo": "Calça Cargo Feminina Wide Leg Jeans Pantalona Cintura Alta Stillger",
-"loja": "Mercado Livre",
-"preco": 62.99,
-"pagina": "https://kiachados.com.br/?q=MLV-028"
-},
-{
-"codigo": "MLV-029",
-"id": "",
-"titulo": "Armario Aereo Joia 70cm Geladeira Cozinha Moderna Madeirado/Branco",
-"loja": "Mercado Livre",
-"preco": 290.0,
-"pagina": "https://kiachados.com.br/?q=MLV-029"
 },
 {
 "codigo": "MLV-031",
@@ -1760,6 +1744,14 @@
 "loja": "Riachuelo",
 "preco": 45.99,
 "pagina": "https://kiachados.com.br/?q=RCH-016"
+},
+{
+"codigo": "SHP-008",
+"id": "shopee:43333994403",
+"titulo": "Kit 10 Calcinhas DelRio Biquíni Cotton Algodão Cintura Média Confortável Feminina",
+"loja": "Shopee",
+"preco": 120.99,
+"pagina": "https://kiachados.com.br/?q=SHP-008"
 },
 {
 "codigo": "SHP-015",
