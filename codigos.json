@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 10:46",
+"gerado_em": "31/12/2026 11:16",
 "produtos": [
 {
 "codigo": "ADD-677",
@@ -74,14 +74,6 @@
 "pagina": "https://kiachados.com.br/?q=ADD-3875"
 },
 {
-"codigo": "ADD-3876",
-"id": "awin:adidas:KK4793",
-"titulo": "Tênis Lite Racer 4.0 Mulher adidas",
-"loja": "Adidas",
-"preco": 149.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3876"
-},
-{
 "codigo": "ADD-3877",
 "id": "awin:adidas:KI6687",
 "titulo": "Tênis Japan Mulher adidas",
@@ -128,6 +120,14 @@
 "loja": "Amakha Paris",
 "preco": 57.85,
 "pagina": "https://kiachados.com.br/?q=AMK-014"
+},
+{
+"codigo": "AMK-021",
+"id": "lomadee:2e12febc:473",
+"titulo": "Body Splash Masculino Imortal 100ml - Insp. Invictus",
+"loja": "Amakha Paris",
+"preco": 34.05,
+"pagina": "https://kiachados.com.br/?q=AMK-021"
 },
 {
 "codigo": "AMK-022",
@@ -1226,12 +1226,12 @@
 "pagina": "https://kiachados.com.br/?q=MLV-072"
 },
 {
-"codigo": "MLV-073",
-"id": "manual:cf36a75b3a65ff6b",
-"titulo": "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
+"codigo": "MLV-074",
+"id": "",
+"titulo": "NIVEA KIT Creme Facial Noturno Ultraleve 7 em 1 100g - Ajuda na renovação da pele e hidrata durante a noite - 2 unidades",
 "loja": "Mercado Livre",
-"preco": 91.0,
-"pagina": "https://kiachados.com.br/?q=MLV-073"
+"preco": 45.22,
+"pagina": "https://kiachados.com.br/?q=MLV-074"
 },
 {
 "codigo": "MRN-565",
@@ -1674,6 +1674,14 @@
 "pagina": "https://kiachados.com.br/?q=PLS-196"
 },
 {
+"codigo": "PUM-002",
+"id": "",
+"titulo": "Calça Legging Cintura Alta Flared Essentials Feminina",
+"loja": "Puma",
+"preco": 149.99,
+"pagina": "https://kiachados.com.br/?q=PUM-002"
+},
+{
 "codigo": "PUM-029",
 "id": "",
 "titulo": "Camiseta Graphic DOWNTOWN Feminina",
@@ -1704,6 +1712,14 @@
 "loja": "Puma",
 "preco": 169.99,
 "pagina": "https://kiachados.com.br/?q=PUM-032"
+},
+{
+"codigo": "PUM-033",
+"id": "",
+"titulo": "Camiseta Essentials No. 1 Logo Feminina",
+"loja": "Puma",
+"preco": 69.99,
+"pagina": "https://kiachados.com.br/?q=PUM-033"
 },
 {
 "codigo": "RCH-017",
@@ -2048,14 +2064,6 @@
 "loja": "Shopee",
 "preco": 24.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2871"
-},
-{
-"codigo": "SHP-2872",
-"id": "shopee:20799758681",
-"titulo": "Océane Edition Celebrate Palette - Paleta Multifuncional",
-"loja": "Shopee",
-"preco": 129.9,
-"pagina": "https://kiachados.com.br/?q=SHP-2872"
 },
 {
 "codigo": "SHP-2875",
