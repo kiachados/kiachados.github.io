@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 08:26",
+"gerado_em": "31/12/2026 09:06",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -594,14 +594,6 @@
 "pagina": "https://kiachados.com.br/?q=BRN-002"
 },
 {
-"codigo": "CEA-290",
-"id": "awin:cea:2fe64332755276",
-"titulo": "Colete feminino gola mandarim acetinado mindset off white",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-290"
-},
-{
 "codigo": "CEA-412",
 "id": "awin:cea:5172a9ae3162c6",
 "titulo": "Regata feminina alça fina acetinada com renda floral mindset amarela",
@@ -656,14 +648,6 @@
 "loja": "C&A",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=CEA-618"
-},
-{
-"codigo": "CEA-639",
-"id": "awin:cea:93dc3ae228c288",
-"titulo": "Saia midi feminina de renda floral laranja",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-639"
 },
 {
 "codigo": "CEA-643",
@@ -882,14 +866,6 @@
 "pagina": "https://kiachados.com.br/?q=CNT-034"
 },
 {
-"codigo": "CTT-210",
-"id": "rak:47675:2061730-01",
-"titulo": "Vestido - Boxy Tuck T-Shirt Mini Dress",
-"loja": "Cotton On",
-"preco": 90.0,
-"pagina": "https://kiachados.com.br/?q=CTT-210"
-},
-{
 "codigo": "CTT-211",
 "id": "rak:47675:6339834-04",
 "titulo": "Moletom - Plush Micro Cropped Zip Through",
@@ -930,6 +906,14 @@
 "pagina": "https://kiachados.com.br/?q=FOM-131"
 },
 {
+"codigo": "FOM-146",
+"id": "catalogo:www.fom.com.br:2927",
+"titulo": "Mochila para Notebook Preto",
+"loja": "FOM",
+"preco": 271.99,
+"pagina": "https://kiachados.com.br/?q=FOM-146"
+},
+{
 "codigo": "FNK-306",
 "id": "catalogo:www.funko.com.br:1682",
 "titulo": "Boneco Funko Pop! Exclusivo O Exorcista - Regan Flutuando",
@@ -960,6 +944,14 @@
 "loja": "FUNKO",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=FNK-314"
+},
+{
+"codigo": "INS-415",
+"id": "rak:50056:regata-cropped-in-form-seamless-feminino",
+"titulo": "Regata Cropped IN-FORM Seamless Feminino",
+"loja": "Insider",
+"preco": 79.0,
+"pagina": "https://kiachados.com.br/?q=INS-415"
 },
 {
 "codigo": "KBM-1053",
@@ -1446,7 +1438,7 @@
 "id": "awin:nike:FB7679100",
 "titulo": "Colete Nike Sportswear Classic Puffer Feminino - branco",
 "loja": "Nike",
-"preco": 460.51,
+"preco": 460.5,
 "pagina": "https://kiachados.com.br/?q=NKE-371"
 },
 {
@@ -1672,6 +1664,14 @@
 "loja": "Osklen",
 "preco": 497.0,
 "pagina": "https://kiachados.com.br/?q=OSK-933"
+},
+{
+"codigo": "OSK-1124",
+"id": "rak:53785:85644",
+"titulo": "Camisa cotton linen lace ml - natural",
+"loja": "Osklen",
+"preco": 397.0,
+"pagina": "https://kiachados.com.br/?q=OSK-1124"
 },
 {
 "codigo": "OSK-1125",
@@ -2064,6 +2064,14 @@
 "loja": "Shopee",
 "preco": 24.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2871"
+},
+{
+"codigo": "SHP-2872",
+"id": "shopee:20799758681",
+"titulo": "Océane Edition Celebrate Palette - Paleta Multifuncional",
+"loja": "Shopee",
+"preco": 129.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2872"
 },
 {
 "codigo": "SMP-114",
