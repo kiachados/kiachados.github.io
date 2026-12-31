@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 09:06",
+"gerado_em": "31/12/2026 09:37",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -168,14 +168,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-147",
-"id": "",
-"titulo": "Flash Limp - Pano Microfibra Multiuso com 3 Peças - FLP6742",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-147"
 },
 {
 "codigo": "AMZ-148",
@@ -674,14 +666,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-813"
 },
 {
-"codigo": "CEA-1251",
-"id": "awin:cea:d36fe6d8fa131a",
-"titulo": "Camiseta masculina de algodão básica manga curta bege",
-"loja": "C&A",
-"preco": 19.99,
-"pagina": "https://kiachados.com.br/?q=CEA-1251"
-},
-{
 "codigo": "CEA-15998",
 "id": "",
 "titulo": "Vestido Curto Feminino Acetinado Alça com Strass e Fenda Off White C&A (PP, P, M, GG)",
@@ -786,6 +770,22 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16203"
 },
 {
+"codigo": "CEA-16218",
+"id": "",
+"titulo": "Vestido Midi Corset Vermelho C&A",
+"loja": "C&A",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16218"
+},
+{
+"codigo": "CEA-16219",
+"id": "",
+"titulo": "Pijama Short Doll Feminino Alça Fina com Renda Marrom C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16219"
+},
+{
 "codigo": "CND-486",
 "id": "catalogo:www.candide.com.br:1653",
 "titulo": "Boneco Colecionável 6cm Super Mario - Toad Felino",
@@ -864,14 +864,6 @@
 "loja": "Continental",
 "preco": 1399.0,
 "pagina": "https://kiachados.com.br/?q=CNT-034"
-},
-{
-"codigo": "CTT-211",
-"id": "rak:47675:6339834-04",
-"titulo": "Moletom - Plush Micro Cropped Zip Through",
-"loja": "Cotton On",
-"preco": 105.0,
-"pagina": "https://kiachados.com.br/?q=CTT-211"
 },
 {
 "codigo": "CTT-212",
@@ -1438,7 +1430,7 @@
 "id": "awin:nike:FB7679100",
 "titulo": "Colete Nike Sportswear Classic Puffer Feminino - branco",
 "loja": "Nike",
-"preco": 460.5,
+"preco": 460.51,
 "pagina": "https://kiachados.com.br/?q=NKE-371"
 },
 {
@@ -1720,6 +1712,22 @@
 "loja": "Polishop",
 "preco": 55.98,
 "pagina": "https://kiachados.com.br/?q=PLS-196"
+},
+{
+"codigo": "PUM-029",
+"id": "",
+"titulo": "Camiseta Graphic DOWNTOWN Feminina",
+"loja": "Puma",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=PUM-029"
+},
+{
+"codigo": "RCH-017",
+"id": "",
+"titulo": "Blusa Feminina Ombro a Ombro em Chiffon Marrom Escuro Riachuelo (PP, P, M)",
+"loja": "Riachuelo",
+"preco": 75.99,
+"pagina": "https://kiachados.com.br/?q=RCH-017"
 },
 {
 "codigo": "SHP-008",
