@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 19:22",
+"gerado_em": "31/12/2026 20:00",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -208,14 +208,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-160",
-"id": "",
-"titulo": "Red Bull, Pomelo, 473ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-160"
 },
 {
 "codigo": "AMZ-161",
@@ -458,14 +450,6 @@
 "pagina": "https://kiachados.com.br/?q=BRA-001"
 },
 {
-"codigo": "BRA-002",
-"id": "rak:54095:10",
-"titulo": "Divine - Ten in One Leave in Anti-frizz 200g",
-"loja": "Braé",
-"preco": 69.9,
-"pagina": "https://kiachados.com.br/?q=BRA-002"
-},
-{
 "codigo": "BRA-003",
 "id": "rak:54095:212",
 "titulo": "Kit Cachos Brilho Intenso - Go Curly Shampoo, Condicionador, Gelatina e Creme",
@@ -642,14 +626,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-813"
 },
 {
-"codigo": "CEA-16068",
-"id": "",
-"titulo": "Vestido Longo Feminino de Renda Alça Fina com Recorte Off White C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 119.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16068"
-},
-{
 "codigo": "CEA-16099",
 "id": "",
 "titulo": "Camisetão de Pijama Feminino Sardinha Amarelo C&A (PP ao G)",
@@ -752,6 +728,14 @@
 "loja": "C&A",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16247"
+},
+{
+"codigo": "CND-004",
+"id": "lomadee:de93faa0:1493",
+"titulo": "Carrinho de Fricção Hot Wheels Formula Racer - Vermelho",
+"loja": "Candide",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=CND-004"
 },
 {
 "codigo": "CND-492",
@@ -968,14 +952,6 @@
 "loja": "Kidy Calçados",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=KDY-655"
-},
-{
-"codigo": "LRS-008",
-"id": "awin:lauri:d5a7ae208bb82c",
-"titulo": "Tênis Asics Gel-Nimbus 28 Feminino Azul 35",
-"loja": "Lauri Esportes",
-"preco": 999.0,
-"pagina": "https://kiachados.com.br/?q=LRS-008"
 },
 {
 "codigo": "LRS-009",
@@ -1614,7 +1590,7 @@
 "id": "awin:47328160151",
 "titulo": "Modelador Corporal Feminino - Regata Fitnow Polishop - T-Shirt - Outlet | Preto - G",
 "loja": "Polishop",
-"preco": 71.88,
+"preco": 59.9,
 "pagina": "https://kiachados.com.br/?q=PLS-194"
 },
 {
@@ -1938,14 +1914,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2620"
 },
 {
-"codigo": "SHP-2738",
-"id": "shopee:55712625556",
-"titulo": "Deo Colônia Avon 300Km/H Quantum 100ml",
-"loja": "Shopee",
-"preco": 74.9,
-"pagina": "https://kiachados.com.br/?q=SHP-2738"
-},
-{
 "codigo": "SHP-2739",
 "id": "shopee:58209720137",
 "titulo": "Body Splash Natura Tododia Acerola e Hibisco 200ml",
@@ -2062,7 +2030,7 @@
 "id": "shopee:19256369292",
 "titulo": "Creme para Pentear SOS Cachos Coco Tratamento Profundo Salon Line 1kg",
 "loja": "Shopee",
-"preco": 31.5,
+"preco": 27.93,
 "pagina": "https://kiachados.com.br/?q=SHP-2887"
 },
 {
@@ -2106,6 +2074,14 @@
 "pagina": "https://kiachados.com.br/?q=SMP-117"
 },
 {
+"codigo": "SMP-118",
+"id": "catalogo:simpleorganic.com.br:10434502492322",
+"titulo": "Duo Antimanchas Limpeza Profunda + Mandélico",
+"loja": "Simple Organic",
+"preco": 69.0,
+"pagina": "https://kiachados.com.br/?q=SMP-118"
+},
+{
 "codigo": "SFN-235",
 "id": "catalogo:sofanacaixa.com.br:15860112851310",
 "titulo": "Sofá Cama Bloom Tecido Boucle Azul Claro - Sofá na Caixa",
@@ -2128,6 +2104,14 @@
 "loja": "UVLine",
 "preco": 100.0,
 "pagina": "https://kiachados.com.br/?q=UVL-310"
+},
+{
+"codigo": "UVL-311",
+"id": "catalogo:www.uvline.com.br:8064326795339",
+"titulo": "Casaco UVLINE New Fit Color ML Masculino",
+"loja": "UVLine",
+"preco": 294.9,
+"pagina": "https://kiachados.com.br/?q=UVL-311"
 }
 ]
 }
