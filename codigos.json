@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 18:00",
+"gerado_em": "31/12/2026 18:40",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -218,22 +218,6 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
 },
 {
-"codigo": "AMZ-157",
-"id": "",
-"titulo": "Açúcar em Cubos União, 250g",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-157"
-},
-{
-"codigo": "AMZ-158",
-"id": "",
-"titulo": "Pads de Tônico Medicube Zero Pore Pad, 70 Unidades",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-158"
-},
-{
 "codigo": "AMZ-159",
 "id": "",
 "titulo": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Bebê 60cmx60cm 30 unid.",
@@ -432,6 +416,14 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-184"
+},
+{
+"codigo": "AMZ-185",
+"id": "",
+"titulo": "Beeps Shampoo Neutro 500ml Beeps para Cães",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-185"
 },
 {
 "codigo": "ARN-001",
@@ -1274,14 +1266,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-075"
 },
 {
-"codigo": "MRN-570",
-"id": "catalogo:www.morenarosa.com.br:16072",
-"titulo": "Calça Morena Rosa Legging Alta Preto",
-"loja": "Morena Rosa",
-"preco": 449.95,
-"pagina": "https://kiachados.com.br/?q=MRN-570"
-},
-{
 "codigo": "MRN-571",
 "id": "catalogo:www.morenarosa.com.br:15990",
 "titulo": "Camisa Morena Rosa Ajustada Gola Clássica Manga Longa Padrão Vermelho",
@@ -1416,6 +1400,22 @@
 "loja": "Morena Rosa",
 "preco": 449.95,
 "pagina": "https://kiachados.com.br/?q=MRN-658"
+},
+{
+"codigo": "MRN-661",
+"id": "catalogo:www.morenarosa.com.br:15971",
+"titulo": "Calça Morena Rosa Cenoura Alta Azul Claro",
+"loja": "Morena Rosa",
+"preco": 499.95,
+"pagina": "https://kiachados.com.br/?q=MRN-661"
+},
+{
+"codigo": "NKE-011",
+"id": "awin:nike:IQ9757001",
+"titulo": "Tênis Nike Court Vision Low Suede Feminino - branco",
+"loja": "Nike",
+"preco": 452.62,
+"pagina": "https://kiachados.com.br/?q=NKE-011"
 },
 {
 "codigo": "NKE-371",
@@ -2048,6 +2048,22 @@
 "loja": "Shopee",
 "preco": 73.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2881"
+},
+{
+"codigo": "SHP-2887",
+"id": "shopee:19256369292",
+"titulo": "Creme para Pentear SOS Cachos Coco Tratamento Profundo Salon Line 1kg",
+"loja": "Shopee",
+"preco": 31.5,
+"pagina": "https://kiachados.com.br/?q=SHP-2887"
+},
+{
+"codigo": "SHP-2888",
+"id": "shopee:19899258737",
+"titulo": "Colônia Huggies para Bebê Extra Suave Hipoalergênica 100 ml",
+"loja": "Shopee",
+"preco": 18.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2888"
 },
 {
 "codigo": "SMP-114",
