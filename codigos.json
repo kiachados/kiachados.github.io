@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 20:00",
+"gerado_em": "31/12/2026 20:30",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -144,6 +144,14 @@
 "loja": "Adidas",
 "preco": 199.99,
 "pagina": "https://kiachados.com.br/?q=ADD-4483"
+},
+{
+"codigo": "AMK-008",
+"id": "lomadee:2e12febc:429",
+"titulo": "Body Splash Al Sabah 100ml - Insp Sabah Al Ward",
+"loja": "Amakha Paris",
+"preco": 34.05,
+"pagina": "https://kiachados.com.br/?q=AMK-008"
 },
 {
 "codigo": "AMK-014",
@@ -402,20 +410,20 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-185"
 },
 {
+"codigo": "AMZ-186",
+"id": "",
+"titulo": "Óculos de Sol Ray-Ban RB3503L Masculino",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-186"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
 "loja": "Arno",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=ARN-001"
-},
-{
-"codigo": "ARN-008",
-"id": "awin:40352632369",
-"titulo": "Vaporizador de Roupas Portátil Arno Steam Power HS81",
-"loja": "Arno",
-"preco": 299.99,
-"pagina": "https://kiachados.com.br/?q=ARN-008"
 },
 {
 "codigo": "ARN-011",
@@ -490,6 +498,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-008"
 },
 {
+"codigo": "BRA-009",
+"id": "rak:54095:219",
+"titulo": "Defense - Condicionador Antiqueda 250ml",
+"loja": "Braé",
+"preco": 49.9,
+"pagina": "https://kiachados.com.br/?q=BRA-009"
+},
+{
 "codigo": "BRA-010",
 "id": "rak:54095:227",
 "titulo": "Glow Shine - Condicionador Brilho Radiante 250ml",
@@ -544,6 +560,14 @@
 "loja": "Braé",
 "preco": 119.9,
 "pagina": "https://kiachados.com.br/?q=BRA-016"
+},
+{
+"codigo": "BRA-259",
+"id": "rak:54095:193",
+"titulo": "Essential - Máscara de Hidratação e Reparação 500g",
+"loja": "Braé",
+"preco": 119.9,
+"pagina": "https://kiachados.com.br/?q=BRA-259"
 },
 {
 "codigo": "BRN-002",
@@ -616,6 +640,14 @@
 "loja": "C&A",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=CEA-643"
+},
+{
+"codigo": "CEA-714",
+"id": "awin:cea:4c7e24f5d395c7",
+"titulo": "Macacão ombro único feminino com viscose vermelho",
+"loja": "C&A",
+"preco": 129.99,
+"pagina": "https://kiachados.com.br/?q=CEA-714"
 },
 {
 "codigo": "CEA-813",
@@ -736,14 +768,6 @@
 "loja": "Candide",
 "preco": 59.99,
 "pagina": "https://kiachados.com.br/?q=CND-004"
-},
-{
-"codigo": "CND-492",
-"id": "catalogo:www.candide.com.br:1353",
-"titulo": "Boneco Colecionável 6cm Super Mario - Yoshi Blanco",
-"loja": "Candide",
-"preco": 49.99,
-"pagina": "https://kiachados.com.br/?q=CND-492"
 },
 {
 "codigo": "CND-493",
@@ -1230,16 +1254,8 @@
 "id": "",
 "titulo": "Esterilizador de Mamadeiras para Micro-ondas Buba",
 "loja": "Mercado Livre",
-"preco": 64.3,
+"preco": 65.06,
 "pagina": "https://kiachados.com.br/?q=MLV-075"
-},
-{
-"codigo": "MRN-571",
-"id": "catalogo:www.morenarosa.com.br:15990",
-"titulo": "Camisa Morena Rosa Ajustada Gola Clássica Manga Longa Padrão Vermelho",
-"loja": "Morena Rosa",
-"preco": 449.95,
-"pagina": "https://kiachados.com.br/?q=MRN-571"
 },
 {
 "codigo": "MRN-572",
@@ -1586,6 +1602,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-1149"
 },
 {
+"codigo": "OSK-1157",
+"id": "rak:53785:88367",
+"titulo": "Short tela coqueiro - off white",
+"loja": "Osklen",
+"preco": 267.0,
+"pagina": "https://kiachados.com.br/?q=OSK-1157"
+},
+{
 "codigo": "PLS-194",
 "id": "awin:47328160151",
 "titulo": "Modelador Corporal Feminino - Regata Fitnow Polishop - T-Shirt - Outlet | Preto - G",
@@ -1608,70 +1632,6 @@
 "loja": "Polishop",
 "preco": 55.98,
 "pagina": "https://kiachados.com.br/?q=PLS-196"
-},
-{
-"codigo": "PUM-029",
-"id": "",
-"titulo": "Camiseta Graphic DOWNTOWN Feminina",
-"loja": "Puma",
-"preco": 99.99,
-"pagina": "https://kiachados.com.br/?q=PUM-029"
-},
-{
-"codigo": "PUM-030",
-"id": "",
-"titulo": "Tênis X-Ray 3 Feminino",
-"loja": "Puma",
-"preco": 399.99,
-"pagina": "https://kiachados.com.br/?q=PUM-030"
-},
-{
-"codigo": "PUM-031",
-"id": "",
-"titulo": "Top Esportivo Feminino 4KEEPS Médio",
-"loja": "Puma",
-"preco": 119.99,
-"pagina": "https://kiachados.com.br/?q=PUM-031"
-},
-{
-"codigo": "PUM-032",
-"id": "",
-"titulo": "Camiseta Top Crop RACEDAY Ultraform Running Feminina",
-"loja": "Puma",
-"preco": 169.99,
-"pagina": "https://kiachados.com.br/?q=PUM-032"
-},
-{
-"codigo": "PUM-033",
-"id": "",
-"titulo": "Camiseta Essentials No. 1 Logo Feminina",
-"loja": "Puma",
-"preco": 69.99,
-"pagina": "https://kiachados.com.br/?q=PUM-033"
-},
-{
-"codigo": "PUM-034",
-"id": "",
-"titulo": "Tênis Carina Slip-On Feminino",
-"loja": "Puma",
-"preco": 329.99,
-"pagina": "https://kiachados.com.br/?q=PUM-034"
-},
-{
-"codigo": "PUM-035",
-"id": "",
-"titulo": "Tênis Flyer Lite 3 BDP Feminino",
-"loja": "Puma",
-"preco": 259.99,
-"pagina": "https://kiachados.com.br/?q=PUM-035"
-},
-{
-"codigo": "PUM-036",
-"id": "",
-"titulo": "Tênis Flyer Flex Feminino",
-"loja": "Puma",
-"preco": 259.99,
-"pagina": "https://kiachados.com.br/?q=PUM-036"
 },
 {
 "codigo": "RCH-017",
@@ -1744,14 +1704,6 @@
 "loja": "Shopee",
 "preco": 48.99,
 "pagina": "https://kiachados.com.br/?q=SHP-195"
-},
-{
-"codigo": "SHP-210",
-"id": "shopee:20755335618",
-"titulo": "Laneige Máscara De Dormir Água 15ml , cica 8ml , 10ml , barry 3ml , Sweet Candy Creme gel Hidratante bouncy E Firme Intensivo 10ml Gummy Bear 3ml",
-"loja": "Shopee",
-"preco": 16.6,
-"pagina": "https://kiachados.com.br/?q=SHP-210"
 },
 {
 "codigo": "SHP-226",
