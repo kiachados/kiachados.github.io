@@ -1,14 +1,6 @@
 {
-"gerado_em": "31/12/2026 10:12",
+"gerado_em": "31/12/2026 10:46",
 "produtos": [
-{
-"codigo": "ADD-329",
-"id": "awin:adidas:JE0068",
-"titulo": "Legging Algodão Essentials 3-stripes Mulher adidas",
-"loja": "Adidas",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=ADD-329"
-},
 {
 "codigo": "ADD-677",
 "id": "awin:adidas:JE7848",
@@ -18,20 +10,20 @@
 "pagina": "https://kiachados.com.br/?q=ADD-677"
 },
 {
-"codigo": "ADD-741",
-"id": "awin:adidas:KJ7833",
-"titulo": "Grand Court Alpha 00s Mulher adidas",
-"loja": "Adidas",
-"preco": 249.99,
-"pagina": "https://kiachados.com.br/?q=ADD-741"
-},
-{
 "codigo": "ADD-812",
 "id": "awin:adidas:KQ6646",
 "titulo": "Body Três Listras Mulher adidas",
 "loja": "Adidas",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=ADD-812"
+},
+{
+"codigo": "ADD-834",
+"id": "awin:adidas:KD7769",
+"titulo": "Moletom Gola Careca com Recorte Mulher adidas",
+"loja": "Adidas",
+"preco": 499.99,
+"pagina": "https://kiachados.com.br/?q=ADD-834"
 },
 {
 "codigo": "ADD-3610",
@@ -978,14 +970,6 @@
 "pagina": "https://kiachados.com.br/?q=MLW-003"
 },
 {
-"codigo": "MLW-006",
-"id": "lomadee:c364d4e3:70063",
-"titulo": "Camisola Feminina Slim Alça Fina Estampa Frontal Em Viscose Stretch",
-"loja": "Malwee",
-"preco": 50.0,
-"pagina": "https://kiachados.com.br/?q=MLW-006"
-},
-{
 "codigo": "MLW-403",
 "id": "lomadee:c364d4e3:69977",
 "titulo": "Pijama Curto Feminino Plus Size Estampado Em Malha Algodão",
@@ -1714,6 +1698,14 @@
 "pagina": "https://kiachados.com.br/?q=PUM-031"
 },
 {
+"codigo": "PUM-032",
+"id": "",
+"titulo": "Camiseta Top Crop RACEDAY Ultraform Running Feminina",
+"loja": "Puma",
+"preco": 169.99,
+"pagina": "https://kiachados.com.br/?q=PUM-032"
+},
+{
 "codigo": "RCH-017",
 "id": "",
 "titulo": "Blusa Feminina Ombro a Ombro em Chiffon Marrom Escuro Riachuelo (PP, P, M)",
@@ -1736,14 +1728,6 @@
 "loja": "Shopee",
 "preco": 29.9,
 "pagina": "https://kiachados.com.br/?q=SHP-015"
-},
-{
-"codigo": "SHP-018",
-"id": "shopee:18999764072",
-"titulo": "Océane Purple Blush Me Hot Pink - Blush 6,5g",
-"loja": "Shopee",
-"preco": 46.99,
-"pagina": "https://kiachados.com.br/?q=SHP-018"
 },
 {
 "codigo": "SHP-027",
@@ -2072,6 +2056,14 @@
 "loja": "Shopee",
 "preco": 129.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2872"
+},
+{
+"codigo": "SHP-2875",
+"id": "shopee:55014684903",
+"titulo": "Desodorante Corporal Natura Kriska Drama 100ml",
+"loja": "Shopee",
+"preco": 34.14,
+"pagina": "https://kiachados.com.br/?q=SHP-2875"
 },
 {
 "codigo": "SMP-114",
