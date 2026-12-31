@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 23:23",
+"gerado_em": "31/12/2026 00:07",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -448,6 +448,22 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-179"
+},
+{
+"codigo": "AMZ-180",
+"id": "",
+"titulo": "Dove Baby Sabonete Líquido Hidratação Glicerinada da Cabeça aos Pés 400ml Refil",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-180"
+},
+{
+"codigo": "AMZ-181",
+"id": "",
+"titulo": "Motorola, Fone de Ouvido com Microfone, Intra Auricular, Preto",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-181"
 },
 {
 "codigo": "ARN-001",
@@ -1222,7 +1238,7 @@
 "id": "",
 "titulo": "Perfume masculino Banderas The Golden Secret EDT 200ml",
 "loja": "Mercado Livre",
-"preco": 196.41,
+"preco": 196.64,
 "pagina": "https://kiachados.com.br/?q=MLV-062"
 },
 {
@@ -1296,6 +1312,14 @@
 "loja": "Mercado Livre",
 "preco": 34.7,
 "pagina": "https://kiachados.com.br/?q=MLV-071"
+},
+{
+"codigo": "MLV-072",
+"id": "",
+"titulo": "Vestido Feminino Poá Tomara Que Caia Tule Balse",
+"loja": "Mercado Livre",
+"preco": 41.03,
+"pagina": "https://kiachados.com.br/?q=MLV-072"
 },
 {
 "codigo": "MRN-564",
@@ -1842,14 +1866,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-266"
 },
 {
-"codigo": "SHP-272",
-"id": "shopee:23698941051",
-"titulo": "Panela de Pressão Elétrica 6L 1000W PPE102 - Kian",
-"loja": "Shopee",
-"preco": 329.0,
-"pagina": "https://kiachados.com.br/?q=SHP-272"
-},
-{
 "codigo": "SHP-300",
 "id": "shopee:50066175703",
 "titulo": "Kit Com 6 Calcinhas DelRio Biquíni Microfibra Confortável Feminina Original",
@@ -1976,14 +1992,6 @@
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
-},
-{
-"codigo": "SHP-2712",
-"id": "shopee:26658014702",
-"titulo": "Ckd Retino Collagen Low Molecer 300 Guasha Neck Cream/Peel Talk Shot 50ml , Serum 30ml , 40ml (original E Recarga)",
-"loja": "Shopee",
-"preco": 73.25,
-"pagina": "https://kiachados.com.br/?q=SHP-2712"
 },
 {
 "codigo": "SHP-2728",
