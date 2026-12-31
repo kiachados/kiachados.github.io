@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 21:33",
+"gerado_em": "30/12/2026 22:13",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -498,6 +498,14 @@
 "pagina": "https://kiachados.com.br/?q=ARN-011"
 },
 {
+"codigo": "BRA-001",
+"id": "rak:54095:483",
+"titulo": "KIT Completo Blonde Oil Braé by Ana Paula Siebert",
+"loja": "Braé",
+"preco": 209.9,
+"pagina": "https://kiachados.com.br/?q=BRA-001"
+},
+{
 "codigo": "BRA-002",
 "id": "rak:54095:10",
 "titulo": "Divine - Ten in One Leave in Anti-frizz 200g",
@@ -576,14 +584,6 @@
 "loja": "Brinox",
 "preco": 36.83,
 "pagina": "https://kiachados.com.br/?q=BRN-002"
-},
-{
-"codigo": "BRN-366",
-"id": "lomadee:24e709ab:1423137",
-"titulo": "Bandeja com Alça Brinox Atina 37 x 23 cm Aço Inox",
-"loja": "Brinox",
-"preco": 115.78,
-"pagina": "https://kiachados.com.br/?q=BRN-366"
 },
 {
 "codigo": "CEA-290",
@@ -1010,12 +1010,12 @@
 "pagina": "https://kiachados.com.br/?q=MLW-006"
 },
 {
-"codigo": "MLW-402",
-"id": "lomadee:c364d4e3:70062",
-"titulo": "Camisola Feminina Ampla Manga Curta Estampada Em Malha Rajada",
+"codigo": "MLW-403",
+"id": "lomadee:c364d4e3:69977",
+"titulo": "Pijama Curto Feminino Plus Size Estampado Em Malha Algodão",
 "loja": "Malwee",
-"preco": 72.0,
-"pagina": "https://kiachados.com.br/?q=MLW-402"
+"preco": 107.0,
+"pagina": "https://kiachados.com.br/?q=MLW-403"
 },
 {
 "codigo": "MLV-028",
@@ -1298,6 +1298,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-068"
 },
 {
+"codigo": "MLV-069",
+"id": "manual:60635e277de8a6bf",
+"titulo": "Perfume feminino Benetton United Dreams Love Yourself EDT 80ml",
+"loja": "Mercado Livre",
+"preco": 137.01,
+"pagina": "https://kiachados.com.br/?q=MLV-069"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1448,6 +1456,14 @@
 "loja": "Morena Rosa",
 "preco": 434.95,
 "pagina": "https://kiachados.com.br/?q=MRN-628"
+},
+{
+"codigo": "MRN-649",
+"id": "catalogo:www.morenarosa.com.br:9981",
+"titulo": "Jaqueta Morena Rosa Bomber Composê De Tecidos Off White",
+"loja": "Morena Rosa",
+"preco": 499.95,
+"pagina": "https://kiachados.com.br/?q=MRN-649"
 },
 {
 "codigo": "NKE-371",
@@ -1842,6 +1858,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-300"
 },
 {
+"codigo": "SHP-427",
+"id": "shopee:57214519785",
+"titulo": "Medicube PDRN Collagen Gua Sha Neck Wrinkle Cream 90g",
+"loja": "Shopee",
+"preco": 196.0,
+"pagina": "https://kiachados.com.br/?q=SHP-427"
+},
+{
 "codigo": "SHP-486",
 "id": "shopee:58204153704",
 "titulo": "Kit Shampoo + Condicionador + Creme para Pentear 300ml SOS Cachos Kids Hidratação Salon Line",
@@ -1952,14 +1976,6 @@
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
-},
-{
-"codigo": "SHP-2710",
-"id": "shopee:58270029815",
-"titulo": "Camiseta Básica Masculina Manga Curta Slim",
-"loja": "Shopee",
-"preco": 29.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2710"
 },
 {
 "codigo": "SHP-2711",
