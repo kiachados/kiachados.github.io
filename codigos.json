@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 06:03",
+"gerado_em": "31/12/2026 06:33",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -1232,14 +1232,6 @@
 "loja": "Mercado Livre",
 "preco": 196.41,
 "pagina": "https://kiachados.com.br/?q=MLV-062"
-},
-{
-"codigo": "MLV-063",
-"id": "manual:8cacc632ee91b1cc",
-"titulo": "Shampoo Truss Color Shield proteção da cor 300ml",
-"loja": "Mercado Livre",
-"preco": 63.24,
-"pagina": "https://kiachados.com.br/?q=MLV-063"
 },
 {
 "codigo": "MLV-064",
