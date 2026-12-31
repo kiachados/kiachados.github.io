@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 16:39",
+"gerado_em": "31/12/2026 17:20",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -482,6 +482,14 @@
 "pagina": "https://kiachados.com.br/?q=ARN-014"
 },
 {
+"codigo": "BRA-001",
+"id": "rak:54095:483",
+"titulo": "KIT Completo Blonde Oil Braé by Ana Paula Siebert",
+"loja": "Braé",
+"preco": 209.9,
+"pagina": "https://kiachados.com.br/?q=BRA-001"
+},
+{
 "codigo": "BRA-002",
 "id": "rak:54095:10",
 "titulo": "Divine - Ten in One Leave in Anti-frizz 200g",
@@ -666,14 +674,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-813"
 },
 {
-"codigo": "CEA-16067",
-"id": "",
-"titulo": "Vestido Curto Feminino com Viscose Canelado Preto C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 39.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16067"
-},
-{
 "codigo": "CEA-16068",
 "id": "",
 "titulo": "Vestido Longo Feminino de Renda Alça Fina com Recorte Off White C&A (PP ao GG)",
@@ -776,6 +776,14 @@
 "loja": "C&A",
 "preco": 49.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16246"
+},
+{
+"codigo": "CEA-16247",
+"id": "",
+"titulo": "Vestido Curto Feminino em Laise de Algodão com Alças Finas Azul C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 119.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16247"
 },
 {
 "codigo": "CND-490",
@@ -906,6 +914,14 @@
 "pagina": "https://kiachados.com.br/?q=FNK-321"
 },
 {
+"codigo": "FNK-322",
+"id": "catalogo:www.funko.com.br:1471",
+"titulo": "Boneco Funko Pop! Ranma 1/2 - Genma (Panda)",
+"loja": "FUNKO",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=FNK-322"
+},
+{
 "codigo": "INS-279",
 "id": "rak:50056:timeless-string-undie",
 "titulo": "Calcinha de Biquíni Timeless String",
@@ -952,6 +968,14 @@
 "loja": "Insider",
 "preco": 99.0,
 "pagina": "https://kiachados.com.br/?q=INS-349"
+},
+{
+"codigo": "INS-350",
+"id": "rak:50056:calcinha-minimal-corte-a-laser-feminino",
+"titulo": "Calcinha Fio Minimal Corte a Laser Feminino",
+"loja": "Insider",
+"preco": 29.0,
+"pagina": "https://kiachados.com.br/?q=INS-350"
 },
 {
 "codigo": "INS-415",
@@ -1570,14 +1594,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-103"
 },
 {
-"codigo": "OSK-933",
-"id": "rak:53785:83001",
-"titulo": "Vestido washed touch - vinho",
-"loja": "Osklen",
-"preco": 497.0,
-"pagina": "https://kiachados.com.br/?q=OSK-933"
-},
-{
 "codigo": "OSK-1124",
 "id": "rak:53785:85644",
 "titulo": "Camisa cotton linen lace ml - natural",
@@ -1930,14 +1946,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2620"
 },
 {
-"codigo": "SHP-2682",
-"id": "shopee:48852424107",
-"titulo": "Jogo De Taças De Vidro Diamond Cristal 330 ml 6 Peças",
-"loja": "Shopee",
-"preco": 29.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2682"
-},
-{
 "codigo": "SHP-2738",
 "id": "shopee:55712625556",
 "titulo": "Deo Colônia Avon 300Km/H Quantum 100ml",
@@ -1968,14 +1976,6 @@
 "loja": "Shopee",
 "preco": 38.4,
 "pagina": "https://kiachados.com.br/?q=SHP-2763"
-},
-{
-"codigo": "SHP-2774",
-"id": "shopee:56168786435",
-"titulo": "Óleo Capilar Nutritivo OX Nutre 120ml",
-"loja": "Shopee",
-"preco": 29.9,
-"pagina": "https://kiachados.com.br/?q=SHP-2774"
 },
 {
 "codigo": "SHP-2782",
