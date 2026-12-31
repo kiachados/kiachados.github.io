@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 15:59",
+"gerado_em": "31/12/2026 16:39",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -434,6 +434,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-183"
 },
 {
+"codigo": "AMZ-184",
+"id": "",
+"titulo": "Colgate Sensitive Pro Alívio Imediato Xtreme Creme Dental, 3 x 90 g",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-184"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -472,14 +480,6 @@
 "loja": "Arno",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=ARN-014"
-},
-{
-"codigo": "BRA-001",
-"id": "rak:54095:483",
-"titulo": "KIT Completo Blonde Oil Braé by Ana Paula Siebert",
-"loja": "Braé",
-"preco": 209.9,
-"pagina": "https://kiachados.com.br/?q=BRA-001"
 },
 {
 "codigo": "BRA-002",
@@ -528,14 +528,6 @@
 "loja": "Braé",
 "preco": 49.9,
 "pagina": "https://kiachados.com.br/?q=BRA-008"
-},
-{
-"codigo": "BRA-009",
-"id": "rak:54095:219",
-"titulo": "Defense - Condicionador Antiqueda 250ml",
-"loja": "Braé",
-"preco": 49.9,
-"pagina": "https://kiachados.com.br/?q=BRA-009"
 },
 {
 "codigo": "BRA-010",
@@ -778,6 +770,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16219"
 },
 {
+"codigo": "CEA-16246",
+"id": "",
+"titulo": "Pijama Short Doll Feminino Canelado Amarelo Claro C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 49.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16246"
+},
+{
 "codigo": "CND-490",
 "id": "catalogo:www.candide.com.br:1354",
 "titulo": "Boneco Colecionável 6cm Super Mario - Punzón",
@@ -840,6 +840,14 @@
 "loja": "Cotton On",
 "preco": 100.0,
 "pagina": "https://kiachados.com.br/?q=CTT-031"
+},
+{
+"codigo": "CTT-153",
+"id": "rak:47675:4595406-06",
+"titulo": "Gilmore Girls Sticker Club Mini",
+"loja": "Cotton On",
+"preco": 15.0,
+"pagina": "https://kiachados.com.br/?q=CTT-153"
 },
 {
 "codigo": "FOM-130",
@@ -938,6 +946,14 @@
 "pagina": "https://kiachados.com.br/?q=INS-341"
 },
 {
+"codigo": "INS-349",
+"id": "rak:50056:sutia-comfy",
+"titulo": "Sutiã Sem Bojo Sustentação Leve Comfy",
+"loja": "Insider",
+"preco": 99.0,
+"pagina": "https://kiachados.com.br/?q=INS-349"
+},
+{
 "codigo": "INS-415",
 "id": "rak:50056:regata-cropped-in-form-seamless-feminino",
 "titulo": "Regata Cropped IN-FORM Seamless Feminino",
@@ -992,14 +1008,6 @@
 "loja": "Malwee",
 "preco": 59.9,
 "pagina": "https://kiachados.com.br/?q=MLW-272"
-},
-{
-"codigo": "MLV-031",
-"id": "manual:1cd16030ee13261f",
-"titulo": "Creme Hidratante Corporal Natura Homem Identidade 200 ml",
-"loja": "Mercado Livre",
-"preco": 40.0,
-"pagina": "https://kiachados.com.br/?q=MLV-031"
 },
 {
 "codigo": "MLV-032",
@@ -1256,14 +1264,6 @@
 "loja": "Mercado Livre",
 "preco": 65.06,
 "pagina": "https://kiachados.com.br/?q=MLV-075"
-},
-{
-"codigo": "MRN-569",
-"id": "catalogo:www.morenarosa.com.br:16550",
-"titulo": "Blusa Morena Rosa Ajustada Decote Transpassado Manga Longa Alongada Bege",
-"loja": "Morena Rosa",
-"preco": 434.95,
-"pagina": "https://kiachados.com.br/?q=MRN-569"
 },
 {
 "codigo": "MRN-570",
@@ -1546,14 +1546,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-019"
 },
 {
-"codigo": "OSK-022",
-"id": "rak:53785:85842",
-"titulo": "Calça atoalhada garden party - off white",
-"loja": "Osklen",
-"preco": 347.0,
-"pagina": "https://kiachados.com.br/?q=OSK-022"
-},
-{
 "codigo": "OSK-026",
 "id": "rak:53785:87574",
 "titulo": "Vestido curto gola cristais - preto",
@@ -1600,6 +1592,14 @@
 "loja": "Osklen",
 "preco": 347.0,
 "pagina": "https://kiachados.com.br/?q=OSK-1125"
+},
+{
+"codigo": "OSK-1149",
+"id": "rak:53785:82998",
+"titulo": "Vestido washed touch - preto",
+"loja": "Osklen",
+"preco": 497.0,
+"pagina": "https://kiachados.com.br/?q=OSK-1149"
 },
 {
 "codigo": "PLS-092",
@@ -1824,14 +1824,6 @@
 "loja": "Shopee",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=SHP-434"
-},
-{
-"codigo": "SHP-486",
-"id": "shopee:58204153704",
-"titulo": "Kit Shampoo + Condicionador + Creme para Pentear 300ml SOS Cachos Kids Hidratação Salon Line",
-"loja": "Shopee",
-"preco": 46.1,
-"pagina": "https://kiachados.com.br/?q=SHP-486"
 },
 {
 "codigo": "SHP-586",
@@ -2064,6 +2056,14 @@
 "loja": "Shopee",
 "preco": 44.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2877"
+},
+{
+"codigo": "SHP-2881",
+"id": "shopee:58262710542",
+"titulo": "Máscara de Cílios, Escova Flexível e Alongamento sem Limites, Cor Preto, Lash Sensational Sky High Maybelline NY, 7,2ml",
+"loja": "Shopee",
+"preco": 73.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2881"
 },
 {
 "codigo": "SMP-114",
