@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 17:20",
+"gerado_em": "31/12/2026 18:00",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -138,6 +138,14 @@
 "pagina": "https://kiachados.com.br/?q=ADD-4414"
 },
 {
+"codigo": "ADD-4483",
+"id": "awin:adidas:JM2635",
+"titulo": "Regata Cropped Basketball Mulher adidas",
+"loja": "Adidas",
+"preco": 199.99,
+"pagina": "https://kiachados.com.br/?q=ADD-4483"
+},
+{
 "codigo": "AMK-014",
 "id": "lomadee:2e12febc:492",
 "titulo": "Duo Fragrâncias Affection - Insp. Love Speel",
@@ -208,22 +216,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-155",
-"id": "",
-"titulo": "Kit 3X Pares Meia Cano Médio Atoalhada Ref 4530 Tamanho 39 a 43 - Puma (3X Preto)",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-155"
-},
-{
-"codigo": "AMZ-156",
-"id": "",
-"titulo": "Granado Sabonete Líquido Bebê, Lavanda, 500ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-156"
 },
 {
 "codigo": "AMZ-157",
@@ -784,14 +776,6 @@
 "loja": "C&A",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16247"
-},
-{
-"codigo": "CND-490",
-"id": "catalogo:www.candide.com.br:1354",
-"titulo": "Boneco Colecionável 6cm Super Mario - Punzón",
-"loja": "Candide",
-"preco": 49.99,
-"pagina": "https://kiachados.com.br/?q=CND-490"
 },
 {
 "codigo": "CND-492",
