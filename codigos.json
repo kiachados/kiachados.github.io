@@ -1,6 +1,14 @@
 {
-"gerado_em": "31/12/2026 11:56",
+"gerado_em": "31/12/2026 12:28",
 "produtos": [
+{
+"codigo": "ADD-631",
+"id": "awin:adidas:KD2966",
+"titulo": "Camisa Sponsor Mulher adidas",
+"loja": "Adidas",
+"preco": 249.99,
+"pagina": "https://kiachados.com.br/?q=ADD-631"
+},
 {
 "codigo": "ADD-677",
 "id": "awin:adidas:JE7848",
@@ -144,6 +152,14 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
+},
+{
+"codigo": "AMZ-033",
+"id": "manual:98560f478e88715b",
+"titulo": "Sérum Facial Medicube PDRN Pink Peptide 30ml (skincare coreano)",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-033"
 },
 {
 "codigo": "AMZ-149",
@@ -416,6 +432,14 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-182"
+},
+{
+"codigo": "AMZ-183",
+"id": "",
+"titulo": "World Veterinária Sabonete Clorexidina Para Cães Branco 80 G",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-183"
 },
 {
 "codigo": "ARN-001",
@@ -754,14 +778,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16219"
 },
 {
-"codigo": "CND-486",
-"id": "catalogo:www.candide.com.br:1653",
-"titulo": "Boneco Colecionável 6cm Super Mario - Toad Felino",
-"loja": "Candide",
-"preco": 49.99,
-"pagina": "https://kiachados.com.br/?q=CND-486"
-},
-{
 "codigo": "CND-488",
 "id": "catalogo:www.candide.com.br:1564",
 "titulo": "Boneco Colecionável 6cm Super Mario - Mario De Fogo",
@@ -906,14 +922,6 @@
 "pagina": "https://kiachados.com.br/?q=INS-415"
 },
 {
-"codigo": "KDY-652",
-"id": "catalogo:www.kidy.com.br:9310882955493",
-"titulo": "Sandália Kidy Toys Branco e Azul Marinho + Livro de Colorir Kidy Goods",
-"loja": "Kidy Calçados",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=KDY-652"
-},
-{
 "codigo": "KDY-653",
 "id": "catalogo:www.kidy.com.br:9310414536933",
 "titulo": "Sandália Infantil Kidy Belinha Gloss Marine Conforto Estilo",
@@ -952,14 +960,6 @@
 "loja": "Malwee",
 "preco": 85.0,
 "pagina": "https://kiachados.com.br/?q=MLW-003"
-},
-{
-"codigo": "MLW-403",
-"id": "lomadee:c364d4e3:69977",
-"titulo": "Pijama Curto Feminino Plus Size Estampado Em Malha Algodão",
-"loja": "Malwee",
-"preco": 107.0,
-"pagina": "https://kiachados.com.br/?q=MLW-403"
 },
 {
 "codigo": "MLV-031",
@@ -1218,12 +1218,12 @@
 "pagina": "https://kiachados.com.br/?q=MLV-074"
 },
 {
-"codigo": "MRN-566",
-"id": "catalogo:www.morenarosa.com.br:16050",
-"titulo": "Calça Morena Rosa Pantalona Alta Marrom",
-"loja": "Morena Rosa",
-"preco": 449.95,
-"pagina": "https://kiachados.com.br/?q=MRN-566"
+"codigo": "MLV-075",
+"id": "",
+"titulo": "Esterilizador de Mamadeiras para Micro-ondas Buba",
+"loja": "Mercado Livre",
+"preco": 65.06,
+"pagina": "https://kiachados.com.br/?q=MLV-075"
 },
 {
 "codigo": "MRN-567",
@@ -1712,6 +1712,14 @@
 "loja": "Puma",
 "preco": 329.99,
 "pagina": "https://kiachados.com.br/?q=PUM-034"
+},
+{
+"codigo": "PUM-035",
+"id": "",
+"titulo": "Tênis Flyer Lite 3 BDP Feminino",
+"loja": "Puma",
+"preco": 259.99,
+"pagina": "https://kiachados.com.br/?q=PUM-035"
 },
 {
 "codigo": "RCH-017",
