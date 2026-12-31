@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 07:12",
+"gerado_em": "31/12/2026 08:26",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -48,14 +48,6 @@
 "loja": "Adidas",
 "preco": 549.99,
 "pagina": "https://kiachados.com.br/?q=ADD-3610"
-},
-{
-"codigo": "ADD-3616",
-"id": "awin:adidas:ID3692",
-"titulo": "Tênis Supernova Stride Homem adidas",
-"loja": "Adidas",
-"preco": 409.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3616"
 },
 {
 "codigo": "ADD-3628",
@@ -176,14 +168,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-146",
-"id": "",
-"titulo": "Creme Preventivo de Assaduras para Bebês Hipoglós, Fragrância Suave, 120g",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-146"
 },
 {
 "codigo": "AMZ-147",
@@ -808,6 +792,14 @@
 "loja": "C&A",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16202"
+},
+{
+"codigo": "CEA-16203",
+"id": "awin:cea:315d1ec2815ec6",
+"titulo": "Macacão feminino de sarja halterneck off white",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16203"
 },
 {
 "codigo": "CND-486",
@@ -2064,6 +2056,14 @@
 "loja": "Shopee",
 "preco": 244.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2832"
+},
+{
+"codigo": "SHP-2871",
+"id": "shopee:58259716274",
+"titulo": "Refil Desodorante Corporal Natura Kaiak Feminino 100ml",
+"loja": "Shopee",
+"preco": 24.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2871"
 },
 {
 "codigo": "SMP-114",
