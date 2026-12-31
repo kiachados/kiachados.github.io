@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 20:32",
+"gerado_em": "30/12/2026 21:02",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -176,38 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
-"codigo": "AMZ-140",
-"id": "",
-"titulo": "Chaleira Infusor, Venice, 1 Litro, Western",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-140"
-},
-{
-"codigo": "AMZ-141",
-"id": "",
-"titulo": "STABILO BOSS ORIGINAL Pastel - Marca-Texto",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-141"
-},
-{
-"codigo": "AMZ-142",
-"id": "",
-"titulo": "Vassoura Metálica Tramontina, Regulável, 22 Dentes, Sem Cabo",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-142"
-},
-{
-"codigo": "AMZ-143",
-"id": "",
-"titulo": "Sanremo - Rodo Plástico para Pia de 14cm, Cor Preta Linha Casar",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-143"
 },
 {
 "codigo": "AMZ-144",
@@ -520,6 +488,14 @@
 "loja": "Arno",
 "preco": 239.99,
 "pagina": "https://kiachados.com.br/?q=ARN-011"
+},
+{
+"codigo": "BRA-002",
+"id": "rak:54095:10",
+"titulo": "Divine - Ten in One Leave in Anti-frizz 200g",
+"loja": "Braé",
+"preco": 69.9,
+"pagina": "https://kiachados.com.br/?q=BRA-002"
 },
 {
 "codigo": "BRA-003",
@@ -1282,6 +1258,22 @@
 "pagina": "https://kiachados.com.br/?q=MLV-065"
 },
 {
+"codigo": "MLV-066",
+"id": "manual:7d1cc600c205bd0d",
+"titulo": "Shampoo antiqueda Vichy Dercos Energy+ Aminexil 400g",
+"loja": "Mercado Livre",
+"preco": 127.17,
+"pagina": "https://kiachados.com.br/?q=MLV-066"
+},
+{
+"codigo": "MLV-067",
+"id": "",
+"titulo": "Calcinha Plié cintura dupla fio dental cupuaçu tamanho P",
+"loja": "Mercado Livre",
+"preco": 79.96,
+"pagina": "https://kiachados.com.br/?q=MLV-067"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1658,6 +1650,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-933"
 },
 {
+"codigo": "OSK-1125",
+"id": "rak:53785:72785",
+"titulo": "Vestido alças plissado - branco",
+"loja": "Osklen",
+"preco": 347.0,
+"pagina": "https://kiachados.com.br/?q=OSK-1125"
+},
+{
 "codigo": "PLS-092",
 "id": "awin:46850904207",
 "titulo": "Chapa e Grill Elétrica ichef Smart Touch | 127V",
@@ -1800,14 +1800,6 @@
 "loja": "Shopee",
 "preco": 17.98,
 "pagina": "https://kiachados.com.br/?q=SHP-266"
-},
-{
-"codigo": "SHP-270",
-"id": "shopee:44719649644",
-"titulo": "Kit 6 Cuecas Trifil Boxer Microfibra Masculina Anatômica Confortável Ajuste ao Corpo",
-"loja": "Shopee",
-"preco": 115.99,
-"pagina": "https://kiachados.com.br/?q=SHP-270"
 },
 {
 "codigo": "SHP-272",
@@ -2072,6 +2064,22 @@
 "loja": "Shopee",
 "preco": 52.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2824"
+},
+{
+"codigo": "SHP-2827",
+"id": "shopee:23094190180",
+"titulo": "Bermuda Térmica Masculina Microfibra Usee Brasil Original Sem Costura Antiassadura Confortável Leve",
+"loja": "Shopee",
+"preco": 26.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2827"
+},
+{
+"codigo": "SHP-2828",
+"id": "shopee:42932577514",
+"titulo": "Desodorante Colônia Luna Coragem Feminino 75 ml",
+"loja": "Shopee",
+"preco": 111.54,
+"pagina": "https://kiachados.com.br/?q=SHP-2828"
 },
 {
 "codigo": "SMP-114",
