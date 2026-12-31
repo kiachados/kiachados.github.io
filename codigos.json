@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 00:07",
+"gerado_em": "31/12/2026 00:40",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -466,6 +466,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-181"
 },
 {
+"codigo": "AMZ-182",
+"id": "",
+"titulo": "Meu primeiro caderno de atividades",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-182"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -496,6 +504,14 @@
 "loja": "Arno",
 "preco": 239.99,
 "pagina": "https://kiachados.com.br/?q=ARN-011"
+},
+{
+"codigo": "ARN-013",
+"id": "awin:40352632385",
+"titulo": "Liquidificador Arno Power Max Autolock 1400 Chumbo LN82",
+"loja": "Arno",
+"preco": 271.99,
+"pagina": "https://kiachados.com.br/?q=ARN-013"
 },
 {
 "codigo": "BRA-001",
@@ -1238,7 +1254,7 @@
 "id": "",
 "titulo": "Perfume masculino Banderas The Golden Secret EDT 200ml",
 "loja": "Mercado Livre",
-"preco": 196.64,
+"preco": 196.41,
 "pagina": "https://kiachados.com.br/?q=MLV-062"
 },
 {
