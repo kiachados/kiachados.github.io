@@ -1,5 +1,5 @@
 {
-"gerado_em": "30/12/2026 21:02",
+"gerado_em": "30/12/2026 21:33",
 "produtos": [
 {
 "codigo": "ADD-064",
@@ -458,6 +458,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-178"
 },
 {
+"codigo": "AMZ-179",
+"id": "",
+"titulo": "Creme em Gel para Área dos Olhos Tocobo Collagen Brightening, 30ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-179"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -624,6 +632,14 @@
 "loja": "C&A",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=CEA-572"
+},
+{
+"codigo": "CEA-579",
+"id": "awin:cea:f41d7f58300ffd",
+"titulo": "Calça balloon feminina de sarja cintura média bordada off white",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-579"
 },
 {
 "codigo": "CEA-618",
@@ -1274,6 +1290,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-067"
 },
 {
+"codigo": "MLV-068",
+"id": "",
+"titulo": "Kit Tippi mochila escolar feminina com bolsa térmica e estojo preto",
+"loja": "Mercado Livre",
+"preco": 163.44,
+"pagina": "https://kiachados.com.br/?q=MLV-068"
+},
+{
 "codigo": "MRN-564",
 "id": "",
 "titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Midi Marrom (PP ao G)",
@@ -1626,6 +1650,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-029"
 },
 {
+"codigo": "OSK-033",
+"id": "rak:53785:79503",
+"titulo": "Vestido plissado curto - branco",
+"loja": "Osklen",
+"preco": 447.0,
+"pagina": "https://kiachados.com.br/?q=OSK-033"
+},
+{
 "codigo": "OSK-034",
 "id": "rak:53785:87577",
 "titulo": "Vestido curto gola cristais - off white",
@@ -1688,22 +1720,6 @@
 "loja": "Polishop",
 "preco": 55.98,
 "pagina": "https://kiachados.com.br/?q=PLS-196"
-},
-{
-"codigo": "RCH-014",
-"id": "",
-"titulo": "Kit Calcinha Biquíni Feminina Corte a Laser 10 Peças Riachuelo (P ao GG)",
-"loja": "Riachuelo",
-"preco": 109.99,
-"pagina": "https://kiachados.com.br/?q=RCH-014"
-},
-{
-"codigo": "RCH-015",
-"id": "",
-"titulo": "Camisa Feminina Oversized Xadrez Multicor Riachuelo (P, M, G)",
-"loja": "Riachuelo",
-"preco": 109.99,
-"pagina": "https://kiachados.com.br/?q=RCH-015"
 },
 {
 "codigo": "RCH-016",
@@ -1938,22 +1954,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2682"
 },
 {
-"codigo": "SHP-2708",
-"id": "shopee:56162006031",
-"titulo": "Body Splash Desodorante Colônia Tododia Cereja e Avelã 200ml",
-"loja": "Shopee",
-"preco": 67.83,
-"pagina": "https://kiachados.com.br/?q=SHP-2708"
-},
-{
-"codigo": "SHP-2709",
-"id": "shopee:49867998177",
-"titulo": "LIP OIL RUBY ROSE FRESH LIPS GL03 HIDRATANTE LABIAL",
-"loja": "Shopee",
-"preco": 16.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2709"
-},
-{
 "codigo": "SHP-2710",
 "id": "shopee:58270029815",
 "titulo": "Camiseta Básica Masculina Manga Curta Slim",
@@ -2080,6 +2080,14 @@
 "loja": "Shopee",
 "preco": 111.54,
 "pagina": "https://kiachados.com.br/?q=SHP-2828"
+},
+{
+"codigo": "SHP-2832",
+"id": "shopee:22194978724",
+"titulo": "Deo Parfum Natura Una Blush 75ml",
+"loja": "Shopee",
+"preco": 244.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2832"
 },
 {
 "codigo": "SMP-114",
