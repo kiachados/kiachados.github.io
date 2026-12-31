@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 13:38",
+"gerado_em": "31/12/2026 14:18",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -138,6 +138,14 @@
 "pagina": "https://kiachados.com.br/?q=AMK-014"
 },
 {
+"codigo": "AMK-017",
+"id": "lomadee:2e12febc:421",
+"titulo": "Body Splash GD 100ml - Insp. Good Girl",
+"loja": "Amakha Paris",
+"preco": 34.05,
+"pagina": "https://kiachados.com.br/?q=AMK-017"
+},
+{
 "codigo": "AMK-021",
 "id": "lomadee:2e12febc:473",
 "titulo": "Body Splash Masculino Imortal 100ml - Insp. Invictus",
@@ -184,14 +192,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-153",
-"id": "",
-"titulo": "Açúcar Cristal Orgânico Native 50 Sachês de 5 gramas",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-153"
 },
 {
 "codigo": "AMZ-154",
@@ -432,14 +432,6 @@
 "loja": "Arno",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=ARN-001"
-},
-{
-"codigo": "ARN-003",
-"id": "awin:40352632439",
-"titulo": "Mixer Portátil Turbomix Arno Duo 200W com Copo Medidor MX21",
-"loja": "Arno",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=ARN-003"
 },
 {
 "codigo": "ARN-008",
@@ -826,12 +818,12 @@
 "pagina": "https://kiachados.com.br/?q=CNT-034"
 },
 {
-"codigo": "CTT-212",
-"id": "rak:47675:2061515-01",
+"codigo": "CTT-031",
+"id": "rak:47675:2061515-03",
 "titulo": "Calça - Luca Ponte Tailored Pant",
 "loja": "Cotton On",
 "preco": 100.0,
-"pagina": "https://kiachados.com.br/?q=CTT-212"
+"pagina": "https://kiachados.com.br/?q=CTT-031"
 },
 {
 "codigo": "FOM-130",
@@ -904,6 +896,14 @@
 "loja": "Insider",
 "preco": 99.0,
 "pagina": "https://kiachados.com.br/?q=INS-281"
+},
+{
+"codigo": "INS-303",
+"id": "rak:50056:timeless-rise-undie",
+"titulo": "Calcinha de Biquíni Timeless Rise",
+"loja": "Insider",
+"preco": 69.0,
+"pagina": "https://kiachados.com.br/?q=INS-303"
 },
 {
 "codigo": "INS-415",
@@ -1530,22 +1530,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-026"
 },
 {
-"codigo": "OSK-027",
-"id": "rak:53785:84479",
-"titulo": "Camisa capuz layers tela - branco",
-"loja": "Osklen",
-"preco": 297.0,
-"pagina": "https://kiachados.com.br/?q=OSK-027"
-},
-{
-"codigo": "OSK-028",
-"id": "rak:53785:12742",
-"titulo": "Short sunflower light - off white",
-"loja": "Osklen",
-"preco": 147.0,
-"pagina": "https://kiachados.com.br/?q=OSK-028"
-},
-{
 "codigo": "OSK-029",
 "id": "rak:53785:70788",
 "titulo": "Vestido midi tricot sobreposicão - off white",
@@ -1728,6 +1712,14 @@
 "loja": "Shopee",
 "preco": 29.9,
 "pagina": "https://kiachados.com.br/?q=SHP-015"
+},
+{
+"codigo": "SHP-023",
+"id": "shopee:26734497572",
+"titulo": "Coqueteleira Fuse com Rede 700ml Preta - Dark Lab",
+"loja": "Shopee",
+"preco": 19.9,
+"pagina": "https://kiachados.com.br/?q=SHP-023"
 },
 {
 "codigo": "SHP-027",
@@ -2120,14 +2112,6 @@
 "loja": "Toymania",
 "preco": 39.99,
 "pagina": "https://kiachados.com.br/?q=TYM-645"
-},
-{
-"codigo": "UVL-306",
-"id": "catalogo:www.uvline.com.br:8072045101131",
-"titulo": "Shorts UVLINE Acqua Infantil",
-"loja": "UVLine",
-"preco": 100.0,
-"pagina": "https://kiachados.com.br/?q=UVL-306"
 },
 {
 "codigo": "UVL-310",
