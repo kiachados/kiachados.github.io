@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 18:40",
+"gerado_em": "31/12/2026 19:22",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -194,14 +194,6 @@
 "pagina": "https://kiachados.com.br/?q=AMK-025"
 },
 {
-"codigo": "AMK-026",
-"id": "lomadee:2e12febc:481",
-"titulo": "Body Splash Zaya 100ml - Insp. Yara",
-"loja": "Amakha Paris",
-"preco": 34.05,
-"pagina": "https://kiachados.com.br/?q=AMK-026"
-},
-{
 "codigo": "AMZ-028",
 "id": "manual:f1aef4b79c1f6296",
 "titulo": "Protetor Solar Beauty of Joseon Matte Sun Stick FPS50+ 18g",
@@ -216,14 +208,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-159",
-"id": "",
-"titulo": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Bebê 60cmx60cm 30 unid.",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-159"
 },
 {
 "codigo": "AMZ-160",
@@ -898,6 +882,14 @@
 "pagina": "https://kiachados.com.br/?q=FNK-322"
 },
 {
+"codigo": "FNK-323",
+"id": "catalogo:www.funko.com.br:737",
+"titulo": "Boneco Funko Pop! Beavis e Butt-Head Detonam - Beavis",
+"loja": "FUNKO",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=FNK-323"
+},
+{
 "codigo": "INS-279",
 "id": "rak:50056:timeless-string-undie",
 "titulo": "Calcinha de Biquíni Timeless String",
@@ -1262,7 +1254,7 @@
 "id": "",
 "titulo": "Esterilizador de Mamadeiras para Micro-ondas Buba",
 "loja": "Mercado Livre",
-"preco": 65.06,
+"preco": 64.3,
 "pagina": "https://kiachados.com.br/?q=MLV-075"
 },
 {
@@ -1410,6 +1402,14 @@
 "pagina": "https://kiachados.com.br/?q=MRN-661"
 },
 {
+"codigo": "MRN-662",
+"id": "catalogo:www.morenarosa.com.br:5868",
+"titulo": "Saia Morena Rosa Curta Reta Tricô Azul Claro",
+"loja": "Morena Rosa",
+"preco": 459.95,
+"pagina": "https://kiachados.com.br/?q=MRN-662"
+},
+{
 "codigo": "NKE-011",
 "id": "awin:nike:IQ9757001",
 "titulo": "Tênis Nike Court Vision Low Suede Feminino - branco",
@@ -1538,6 +1538,14 @@
 "pagina": "https://kiachados.com.br/?q=OCN-369"
 },
 {
+"codigo": "OSK-012",
+"id": "rak:53785:79508",
+"titulo": "Vestido plissado curto - vermelho",
+"loja": "Osklen",
+"preco": 447.0,
+"pagina": "https://kiachados.com.br/?q=OSK-012"
+},
+{
 "codigo": "OSK-014",
 "id": "rak:53785:89577",
 "titulo": "Short knot blue - azul",
@@ -1600,14 +1608,6 @@
 "loja": "Osklen",
 "preco": 497.0,
 "pagina": "https://kiachados.com.br/?q=OSK-1149"
-},
-{
-"codigo": "PLS-092",
-"id": "awin:46850904207",
-"titulo": "Chapa e Grill Elétrica ichef Smart Touch | 127V",
-"loja": "Polishop",
-"preco": 1199.0,
-"pagina": "https://kiachados.com.br/?q=PLS-092"
 },
 {
 "codigo": "PLS-194",
@@ -1720,6 +1720,14 @@
 "loja": "Shopee",
 "preco": 29.9,
 "pagina": "https://kiachados.com.br/?q=SHP-015"
+},
+{
+"codigo": "SHP-016",
+"id": "shopee:21699552487",
+"titulo": "05 Potes de Vidro Hermético Transparente Tampa Bambu Porta Alimentos",
+"loja": "Shopee",
+"preco": 79.9,
+"pagina": "https://kiachados.com.br/?q=SHP-016"
 },
 {
 "codigo": "SHP-023",
