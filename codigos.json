@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 11:16",
+"gerado_em": "01/01/2027 11:55",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -98,14 +98,6 @@
 "pagina": "https://kiachados.com.br/?q=ADD-3878"
 },
 {
-"codigo": "ADD-3879",
-"id": "awin:adidas:JC5724",
-"titulo": "Camiseta Essentials de Algodão com Logotipo Grande Mulher adidas",
-"loja": "Adidas",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3879"
-},
-{
 "codigo": "ADD-4114",
 "id": "awin:adidas:IH1849",
 "titulo": "Tênis Campus Bold Mulher adidas",
@@ -144,14 +136,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-165",
-"id": "",
-"titulo": "KIT PERFECT SERUM ORIGINAL SHAMPOO E CONDICIONADOR 200ML – MISE EN SCENE",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-165"
 },
 {
 "codigo": "AMZ-166",
@@ -432,6 +416,14 @@
 "loja": "Braé",
 "preco": 49.9,
 "pagina": "https://kiachados.com.br/?q=BRA-007"
+},
+{
+"codigo": "BRA-008",
+"id": "rak:54095:218",
+"titulo": "Defense - Shampoo Antiqueda 250ml",
+"loja": "Braé",
+"preco": 49.9,
+"pagina": "https://kiachados.com.br/?q=BRA-008"
 },
 {
 "codigo": "BRA-009",
@@ -776,6 +768,14 @@
 "loja": "Continental",
 "preco": 1399.0,
 "pagina": "https://kiachados.com.br/?q=CNT-034"
+},
+{
+"codigo": "CNT-035",
+"id": "catalogo:www.continentalbrasil.com.br:2010314",
+"titulo": "Torre de Cocção com Micro-ondas de Embutir 27L Preto (MC2EP) + Forno de Embutir Elétrico 50L (OC4EM) Continental",
+"loja": "Continental",
+"preco": 1699.0,
+"pagina": "https://kiachados.com.br/?q=CNT-035"
 },
 {
 "codigo": "CTT-031",
@@ -1210,14 +1210,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-075"
 },
 {
-"codigo": "MRN-594",
-"id": "catalogo:www.morenarosa.com.br:11944",
-"titulo": "Blusa Morena Rosa Decote V Manga Curta Detalhe Barra Amarelo",
-"loja": "Morena Rosa",
-"preco": 459.95,
-"pagina": "https://kiachados.com.br/?q=MRN-594"
-},
-{
 "codigo": "MRN-595",
 "id": "catalogo:www.morenarosa.com.br:10736",
 "titulo": "Jaqueta Morena Rosa Cropped Detalhe Botões Roxo",
@@ -1298,12 +1290,12 @@
 "pagina": "https://kiachados.com.br/?q=NKE-449"
 },
 {
-"codigo": "OCN-097",
-"id": "catalogo:www.oceane.com.br:142100",
-"titulo": "Caneta Delineadora Amarela - Flash Color Pen Neon Yellow 4you 1,2ml",
-"loja": "Océane",
-"preco": 29.9,
-"pagina": "https://kiachados.com.br/?q=OCN-097"
+"codigo": "NKE-4711",
+"id": "awin:nike:DQ6013010",
+"titulo": "Legging Nike Zenvy Feminina - preto",
+"loja": "Nike",
+"preco": 404.99,
+"pagina": "https://kiachados.com.br/?q=NKE-4711"
 },
 {
 "codigo": "OCN-142",
@@ -1818,6 +1810,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2918"
 },
 {
+"codigo": "SHP-2920",
+"id": "shopee:23898574979",
+"titulo": "Sabonete Granado Enxofre 90G",
+"loja": "Shopee",
+"preco": 11.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2920"
+},
+{
 "codigo": "SMP-115",
 "id": "catalogo:simpleorganic.com.br:10434502590626",
 "titulo": "Duo Pele Glow Antioxidante",
@@ -1872,6 +1872,22 @@
 "loja": "Sofá na Caixa",
 "preco": 2900.13,
 "pagina": "https://kiachados.com.br/?q=SFN-237"
+},
+{
+"codigo": "SFN-238",
+"id": "catalogo:sofanacaixa.com.br:14623058985326",
+"titulo": "Sofá Cama Bloom Tecido Boucle Linho - Sofá na Caixa",
+"loja": "Sofá na Caixa",
+"preco": 2900.13,
+"pagina": "https://kiachados.com.br/?q=SFN-238"
+},
+{
+"codigo": "TYM-645",
+"id": "catalogo:www.toymania.com.br:74856",
+"titulo": "Super Wings Change em Up Dizzy - Fun Divirta-se",
+"loja": "Toymania",
+"preco": 39.99,
+"pagina": "https://kiachados.com.br/?q=TYM-645"
 },
 {
 "codigo": "TYM-668",
