@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 10:36",
+"gerado_em": "01/01/2027 11:16",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -42,6 +42,14 @@
 "pagina": "https://kiachados.com.br/?q=ADD-838"
 },
 {
+"codigo": "ADD-843",
+"id": "awin:adidas:KJ6212",
+"titulo": "Tênis Japan Decon Mulher adidas",
+"loja": "Adidas",
+"preco": 499.99,
+"pagina": "https://kiachados.com.br/?q=ADD-843"
+},
+{
 "codigo": "ADD-3610",
 "id": "awin:adidas:KH9247",
 "titulo": "Tênis Adistar Control 5 Mulher adidas",
@@ -74,14 +82,6 @@
 "pagina": "https://kiachados.com.br/?q=ADD-3870"
 },
 {
-"codigo": "ADD-3875",
-"id": "awin:adidas:KA6364",
-"titulo": "Shorts de Malha Racer Pacer Mulher adidas",
-"loja": "Adidas",
-"preco": 139.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3875"
-},
-{
 "codigo": "ADD-3877",
 "id": "awin:adidas:KI6687",
 "titulo": "Tênis Japan Mulher adidas",
@@ -112,14 +112,6 @@
 "loja": "Adidas",
 "preco": 499.99,
 "pagina": "https://kiachados.com.br/?q=ADD-4114"
-},
-{
-"codigo": "ADD-4239",
-"id": "awin:adidas:JP8120",
-"titulo": "Tênis Megaride O1 Mulher adidas",
-"loja": "Adidas",
-"preco": 529.99,
-"pagina": "https://kiachados.com.br/?q=ADD-4239"
 },
 {
 "codigo": "ADD-4414",
@@ -762,14 +754,6 @@
 "pagina": "https://kiachados.com.br/?q=CND-004"
 },
 {
-"codigo": "CND-494",
-"id": "catalogo:www.candide.com.br:998",
-"titulo": "Magic Mixies - Refil",
-"loja": "Candide",
-"preco": 69.99,
-"pagina": "https://kiachados.com.br/?q=CND-494"
-},
-{
 "codigo": "CND-495",
 "id": "catalogo:www.candide.com.br:558",
 "titulo": "Kit 3 Bonecos LOL Surprise! Boys Série 2",
@@ -952,6 +936,14 @@
 "loja": "Insider",
 "preco": 29.0,
 "pagina": "https://kiachados.com.br/?q=INS-350"
+},
+{
+"codigo": "INS-355",
+"id": "rak:50056:sutia-flex",
+"titulo": "Sutiã Sem Bojo Triângulo Sustentação Leve Flex",
+"loja": "Insider",
+"preco": 99.0,
+"pagina": "https://kiachados.com.br/?q=INS-355"
 },
 {
 "codigo": "KDY-654",
@@ -1306,14 +1298,6 @@
 "pagina": "https://kiachados.com.br/?q=NKE-449"
 },
 {
-"codigo": "OCN-051",
-"id": "catalogo:www.oceane.com.br:182392",
-"titulo": "Espuma de Limpeza Facial com Ácido Salicílico - Foaming Cleanser 4you 100ml",
-"loja": "Océane",
-"preco": 32.9,
-"pagina": "https://kiachados.com.br/?q=OCN-051"
-},
-{
 "codigo": "OCN-097",
 "id": "catalogo:www.oceane.com.br:142100",
 "titulo": "Caneta Delineadora Amarela - Flash Color Pen Neon Yellow 4you 1,2ml",
@@ -1448,6 +1432,14 @@
 "loja": "Osklen",
 "preco": 747.0,
 "pagina": "https://kiachados.com.br/?q=OSK-026"
+},
+{
+"codigo": "OSK-063",
+"id": "rak:53785:85955",
+"titulo": "Camisa garden tile mc - amarelo",
+"loja": "Osklen",
+"preco": 327.0,
+"pagina": "https://kiachados.com.br/?q=OSK-063"
 },
 {
 "codigo": "OSK-103",
@@ -1816,6 +1808,14 @@
 "loja": "Shopee",
 "preco": 20.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2897"
+},
+{
+"codigo": "SHP-2918",
+"id": "shopee:43074814424",
+"titulo": "Magnésio Inositol 300g - Dark Lab",
+"loja": "Shopee",
+"preco": 69.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2918"
 },
 {
 "codigo": "SMP-115",
