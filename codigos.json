@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 13:06",
+"gerado_em": "01/01/2027 13:50",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -136,22 +136,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-167",
-"id": "",
-"titulo": "EUCERIN Dermopure Clinical Gel de Limpeza Gentil 200ml, Redução da oleosidade e acne, Desobstrui os poros",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-167"
-},
-{
-"codigo": "AMZ-168",
-"id": "",
-"titulo": "Aventuras Bíblicas em Quebra-Cabeça: A Arca de Noé",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-168"
 },
 {
 "codigo": "AMZ-169",
@@ -506,14 +490,6 @@
 "pagina": "https://kiachados.com.br/?q=BRA-261"
 },
 {
-"codigo": "BRA-262",
-"id": "rak:54095:488",
-"titulo": "KIT Shampoo + Condicionador 250ml + Máscara Intense Repair 200g Braé by Ana Paula Siebert",
-"loja": "Braé",
-"preco": 199.9,
-"pagina": "https://kiachados.com.br/?q=BRA-262"
-},
-{
 "codigo": "BRN-002",
 "id": "lomadee:24e709ab:994242225",
 "titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
@@ -552,14 +528,6 @@
 "loja": "C&A",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=CEA-558"
-},
-{
-"codigo": "CEA-572",
-"id": "awin:cea:e852c734588691",
-"titulo": "Vestido curto feminino acetinado alça com strass e fenda off white",
-"loja": "C&A",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=CEA-572"
 },
 {
 "codigo": "CEA-579",
@@ -1002,14 +970,6 @@
 "pagina": "https://kiachados.com.br/?q=MLW-272"
 },
 {
-"codigo": "MLV-034",
-"id": "manual:b1f3e6bc8cdbdace",
-"titulo": "Hidratante labial Nivea Torta de Amora Bridgerton 4,8g",
-"loja": "Mercado Livre",
-"preco": 15.41,
-"pagina": "https://kiachados.com.br/?q=MLV-034"
-},
-{
 "codigo": "MLV-035",
 "id": "manual:5a8137e785b9680f",
 "titulo": "Esfoliante facial Nivea Acne Control 75ml",
@@ -1242,6 +1202,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-079"
 },
 {
+"codigo": "MLV-080",
+"id": "",
+"titulo": "Kit 3 Máscaras Ultra Cachos + Turbinada + Bio-reconstrução (Salon Line)",
+"loja": "Mercado Livre",
+"preco": 60.62,
+"pagina": "https://kiachados.com.br/?q=MLV-080"
+},
+{
 "codigo": "MRN-623",
 "id": "catalogo:www.morenarosa.com.br:10492",
 "titulo": "Camisa Morena Rosa Manga Longa Composê De Tecidos Preto",
@@ -1320,14 +1288,6 @@
 "loja": "Nike",
 "preco": 404.99,
 "pagina": "https://kiachados.com.br/?q=NKE-4711"
-},
-{
-"codigo": "OCN-270",
-"id": "catalogo:www.oceane.com.br:142177",
-"titulo": "Blush Cremoso Pêssego - Fluffy Blush Brink Peach 4you 7g",
-"loja": "Océane",
-"preco": 39.9,
-"pagina": "https://kiachados.com.br/?q=OCN-270"
 },
 {
 "codigo": "OCN-364",
@@ -1522,6 +1482,22 @@
 "pagina": "https://kiachados.com.br/?q=PUM-039"
 },
 {
+"codigo": "PUM-040",
+"id": "",
+"titulo": "Jaqueta RUN ULTRAWEAVE Feminino",
+"loja": "Puma",
+"preco": 299.99,
+"pagina": "https://kiachados.com.br/?q=PUM-040"
+},
+{
+"codigo": "PUM-041",
+"id": "",
+"titulo": "Saia Canelada Classics",
+"loja": "Puma",
+"preco": 119.99,
+"pagina": "https://kiachados.com.br/?q=PUM-041"
+},
+{
 "codigo": "SHP-015",
 "id": "shopee:23098766321",
 "titulo": "Conjunto Moletom Bebe Menina Escolha Seu Modelo, com Estampas Fofas e Conforto Infantil Bebê Feminino Frio Inverno. l16",
@@ -1600,6 +1576,14 @@
 "loja": "Shopee",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=SHP-434"
+},
+{
+"codigo": "SHP-541",
+"id": "shopee:19999048089",
+"titulo": "Escova Secadora Mondial By Juliette 1300w Es-ju-03 Bivolt",
+"loja": "Shopee",
+"preco": 131.99,
+"pagina": "https://kiachados.com.br/?q=SHP-541"
 },
 {
 "codigo": "SHP-583",
