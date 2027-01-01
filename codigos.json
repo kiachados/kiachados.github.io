@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 20:10",
+"gerado_em": "01/01/2027 20:49",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -24,6 +24,14 @@
 "loja": "Adidas",
 "preco": 249.99,
 "pagina": "https://kiachados.com.br/?q=ADD-631"
+},
+{
+"codigo": "ADD-733",
+"id": "awin:adidas:KU9205",
+"titulo": "Shorts Originals GFX Track Mulher adidas",
+"loja": "Adidas",
+"preco": 279.99,
+"pagina": "https://kiachados.com.br/?q=ADD-733"
 },
 {
 "codigo": "ADD-806",
@@ -152,14 +160,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-178",
-"id": "",
-"titulo": "Argila Branca Dermare, Clareadora, 500g",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-178"
 },
 {
 "codigo": "AMZ-179",
@@ -546,14 +546,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-727"
 },
 {
-"codigo": "CEA-813",
-"id": "awin:cea:89d931f21e3104",
-"titulo": "Saia midi feminina com pregas vermelha",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-813"
-},
-{
 "codigo": "CEA-15912",
 "id": "",
 "titulo": "Pijama Short Doll Feminino Listrado Verde C&A (PP ao GG)",
@@ -810,6 +802,14 @@
 "pagina": "https://kiachados.com.br/?q=FNK-331"
 },
 {
+"codigo": "FNK-332",
+"id": "catalogo:www.funko.com.br:1216",
+"titulo": "Boneco Funko Pop! Super Disney Dumbo - Sra. Jumbo e Dumbo",
+"loja": "FUNKO",
+"preco": 199.99,
+"pagina": "https://kiachados.com.br/?q=FNK-332"
+},
+{
 "codigo": "INS-279",
 "id": "rak:50056:timeless-string-undie",
 "titulo": "Calcinha de Biquíni Timeless String",
@@ -898,6 +898,14 @@
 "pagina": "https://kiachados.com.br/?q=INS-381"
 },
 {
+"codigo": "INS-383",
+"id": "rak:50056:regata-feminina-intech-cores-selecionadas",
+"titulo": "Regata Feminina Intech - Cores Selecionadas",
+"loja": "Insider",
+"preco": 99.0,
+"pagina": "https://kiachados.com.br/?q=INS-383"
+},
+{
 "codigo": "KDY-655",
 "id": "catalogo:www.kidy.com.br:9310876795109",
 "titulo": "Kit Sandália Infantil Menina Kidy Fly Nude + Livro Bob Goods",
@@ -968,6 +976,14 @@
 "loja": "Malwee",
 "preco": 59.9,
 "pagina": "https://kiachados.com.br/?q=MLW-272"
+},
+{
+"codigo": "MLW-289",
+"id": "lomadee:c364d4e3:69634",
+"titulo": "Calça Legging Infantil Estampada Em Algodão Malwee Kids",
+"loja": "Malwee",
+"preco": 42.0,
+"pagina": "https://kiachados.com.br/?q=MLW-289"
 },
 {
 "codigo": "MLV-049",
@@ -1194,6 +1210,22 @@
 "pagina": "https://kiachados.com.br/?q=MLV-084"
 },
 {
+"codigo": "MLV-085",
+"id": "",
+"titulo": "Kit 3 Máscaras Salon Line Meu Liso Desmaia 300g Cada",
+"loja": "Mercado Livre",
+"preco": 60.62,
+"pagina": "https://kiachados.com.br/?q=MLV-085"
+},
+{
+"codigo": "MLV-086",
+"id": "",
+"titulo": "Natura Chronos Derma- Multiprotetor Clareador Fps 70 - Cor 1",
+"loja": "Mercado Livre",
+"preco": 75.0,
+"pagina": "https://kiachados.com.br/?q=MLV-086"
+},
+{
 "codigo": "MRN-623",
 "id": "catalogo:www.morenarosa.com.br:10492",
 "titulo": "Camisa Morena Rosa Manga Longa Composê De Tecidos Preto",
@@ -1386,14 +1418,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-063"
 },
 {
-"codigo": "OSK-067",
-"id": "rak:53785:86042",
-"titulo": "Camisa daisy mc - amarelo",
-"loja": "Osklen",
-"preco": 327.0,
-"pagina": "https://kiachados.com.br/?q=OSK-067"
-},
-{
 "codigo": "OSK-088",
 "id": "rak:53785:85951",
 "titulo": "Camisa double palmeira mc - marrom",
@@ -1408,6 +1432,14 @@
 "loja": "Osklen",
 "preco": 347.0,
 "pagina": "https://kiachados.com.br/?q=OSK-103"
+},
+{
+"codigo": "OSK-105",
+"id": "rak:53785:85967",
+"titulo": "Camisa garden dark mc - preto",
+"loja": "Osklen",
+"preco": 347.0,
+"pagina": "https://kiachados.com.br/?q=OSK-105"
 },
 {
 "codigo": "OSK-1124",
@@ -1440,62 +1472,6 @@
 "loja": "Polishop",
 "preco": 1199.0,
 "pagina": "https://kiachados.com.br/?q=PLS-093"
-},
-{
-"codigo": "PLS-196",
-"id": "awin:47328160153",
-"titulo": "Aplique de Cabelo - Secret Extensions - Polishop - Outlet | Castanho Escuro",
-"loja": "Polishop",
-"preco": 55.98,
-"pagina": "https://kiachados.com.br/?q=PLS-196"
-},
-{
-"codigo": "PUM-037",
-"id": "",
-"titulo": "Camiseta Manga Longa PUMA x ROSÉ Feminina",
-"loja": "Puma",
-"preco": 149.99,
-"pagina": "https://kiachados.com.br/?q=PUM-037"
-},
-{
-"codigo": "PUM-038",
-"id": "",
-"titulo": "Shorts Red Bull Bragantino THIRD 2025 Feminino",
-"loja": "Puma",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=PUM-038"
-},
-{
-"codigo": "PUM-039",
-"id": "",
-"titulo": "Blusa Half-Zip PUMA RUN Grid Fleece Feminino",
-"loja": "Puma",
-"preco": 249.99,
-"pagina": "https://kiachados.com.br/?q=PUM-039"
-},
-{
-"codigo": "PUM-040",
-"id": "",
-"titulo": "Jaqueta RUN ULTRAWEAVE Feminino",
-"loja": "Puma",
-"preco": 299.99,
-"pagina": "https://kiachados.com.br/?q=PUM-040"
-},
-{
-"codigo": "PUM-041",
-"id": "",
-"titulo": "Saia Canelada Classics",
-"loja": "Puma",
-"preco": 119.99,
-"pagina": "https://kiachados.com.br/?q=PUM-041"
-},
-{
-"codigo": "PUM-042",
-"id": "",
-"titulo": "Tênis Jada Feminino",
-"loja": "Puma",
-"preco": 279.99,
-"pagina": "https://kiachados.com.br/?q=PUM-042"
 },
 {
 "codigo": "SHP-015",
