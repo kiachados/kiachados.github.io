@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 00:01",
+"gerado_em": "01/01/2027 00:38",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -168,22 +168,6 @@
 "loja": "Amakha Paris",
 "preco": 34.05,
 "pagina": "https://kiachados.com.br/?q=AMK-015"
-},
-{
-"codigo": "AMK-017",
-"id": "lomadee:2e12febc:421",
-"titulo": "Body Splash GD 100ml - Insp. Good Girl",
-"loja": "Amakha Paris",
-"preco": 34.05,
-"pagina": "https://kiachados.com.br/?q=AMK-017"
-},
-{
-"codigo": "AMK-021",
-"id": "lomadee:2e12febc:473",
-"titulo": "Body Splash Masculino Imortal 100ml - Insp. Invictus",
-"loja": "Amakha Paris",
-"preco": 34.05,
-"pagina": "https://kiachados.com.br/?q=AMK-021"
 },
 {
 "codigo": "AMK-022",
@@ -426,12 +410,12 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-190"
 },
 {
-"codigo": "ARN-001",
-"id": "awin:40352632332",
-"titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
-"loja": "Arno",
-"preco": 119.99,
-"pagina": "https://kiachados.com.br/?q=ARN-001"
+"codigo": "AMZ-191",
+"id": "",
+"titulo": "NIVEA Creme Facial Noturno Ultraleve 7 em 1 100g, Renovação da Pele, Hidratação 48h, Pró-Vitamina B5, Cuidado",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-191"
 },
 {
 "codigo": "ARN-013",
@@ -592,6 +576,14 @@
 "loja": "Braé",
 "preco": 199.9,
 "pagina": "https://kiachados.com.br/?q=BRA-261"
+},
+{
+"codigo": "BRA-262",
+"id": "rak:54095:488",
+"titulo": "KIT Shampoo + Condicionador 250ml + Máscara Intense Repair 200g Braé by Ana Paula Siebert",
+"loja": "Braé",
+"preco": 199.9,
+"pagina": "https://kiachados.com.br/?q=BRA-262"
 },
 {
 "codigo": "BRN-002",
@@ -1074,14 +1066,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-035"
 },
 {
-"codigo": "MLV-036",
-"id": "",
-"titulo": "Creatina monohidratada Max Titanium sem sabor 100g",
-"loja": "Mercado Livre",
-"preco": 21.9,
-"pagina": "https://kiachados.com.br/?q=MLV-036"
-},
-{
 "codigo": "MLV-037",
 "id": "manual:6c4f794e3bfc8a79",
 "titulo": "Hidratante labial Nivea Melancia Ariel Disney 4,8g",
@@ -1338,14 +1322,6 @@
 "pagina": "https://kiachados.com.br/?q=MRN-601"
 },
 {
-"codigo": "MRN-603",
-"id": "catalogo:www.morenarosa.com.br:16068",
-"titulo": "Vestido Morena Rosa Solto Gola Alta Sem Manga Curto Verde",
-"loja": "Morena Rosa",
-"preco": 499.95,
-"pagina": "https://kiachados.com.br/?q=MRN-603"
-},
-{
 "codigo": "MRN-623",
 "id": "catalogo:www.morenarosa.com.br:10492",
 "titulo": "Camisa Morena Rosa Manga Longa Composê De Tecidos Preto",
@@ -1360,14 +1336,6 @@
 "loja": "Morena Rosa",
 "preco": 549.95,
 "pagina": "https://kiachados.com.br/?q=MRN-624"
-},
-{
-"codigo": "MRN-625",
-"id": "catalogo:www.morenarosa.com.br:15987",
-"titulo": "Vestido Morena Rosa Ajustado Decote Canoa Manga Longa Longo Marrom",
-"loja": "Morena Rosa",
-"preco": 449.95,
-"pagina": "https://kiachados.com.br/?q=MRN-625"
 },
 {
 "codigo": "MRN-627",
@@ -1410,14 +1378,6 @@
 "pagina": "https://kiachados.com.br/?q=MRN-657"
 },
 {
-"codigo": "MRN-658",
-"id": "catalogo:www.morenarosa.com.br:15079",
-"titulo": "Calça Morena Rosa Boot Cut Alta Off White",
-"loja": "Morena Rosa",
-"preco": 449.95,
-"pagina": "https://kiachados.com.br/?q=MRN-658"
-},
-{
 "codigo": "MRN-661",
 "id": "catalogo:www.morenarosa.com.br:15971",
 "titulo": "Calça Morena Rosa Cenoura Alta Azul Claro",
@@ -1434,20 +1394,20 @@
 "pagina": "https://kiachados.com.br/?q=MRN-662"
 },
 {
-"codigo": "MRN-663",
-"id": "catalogo:www.morenarosa.com.br:15655",
-"titulo": "Calça Morena Rosa Boot Cut Média Marrom",
-"loja": "Morena Rosa",
-"preco": 499.95,
-"pagina": "https://kiachados.com.br/?q=MRN-663"
-},
-{
 "codigo": "MRN-664",
 "id": "catalogo:www.morenarosa.com.br:15722",
 "titulo": "Vestido Morena Rosa Solto Gola Alta Manga Longa Curto Preto",
 "loja": "Morena Rosa",
 "preco": 449.95,
 "pagina": "https://kiachados.com.br/?q=MRN-664"
+},
+{
+"codigo": "MRN-665",
+"id": "catalogo:www.morenarosa.com.br:15651",
+"titulo": "Blusa Morena Rosa Ajustada Gola Alta Manga Longa Cropped Verde",
+"loja": "Morena Rosa",
+"preco": 899.9,
+"pagina": "https://kiachados.com.br/?q=MRN-665"
 },
 {
 "codigo": "NKE-011",
@@ -1464,6 +1424,14 @@
 "loja": "Nike",
 "preco": 460.51,
 "pagina": "https://kiachados.com.br/?q=NKE-371"
+},
+{
+"codigo": "NKE-449",
+"id": "awin:nike:FD1062011",
+"titulo": "Top Nike Indy Feminino - preto",
+"loja": "Nike",
+"preco": 136.83,
+"pagina": "https://kiachados.com.br/?q=NKE-449"
 },
 {
 "codigo": "OCN-001",
@@ -1710,7 +1678,7 @@
 "id": "shopee:21699552487",
 "titulo": "05 Potes de Vidro Hermético Transparente Tampa Bambu Porta Alimentos",
 "loja": "Shopee",
-"preco": 79.9,
+"preco": 78.9,
 "pagina": "https://kiachados.com.br/?q=SHP-016"
 },
 {
@@ -1778,22 +1746,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-247"
 },
 {
-"codigo": "SHP-266",
-"id": "shopee:43611447434",
-"titulo": "Laneige Bouncy & Firm sleeping Mask 3ml / Serum 5ml",
-"loja": "Shopee",
-"preco": 17.98,
-"pagina": "https://kiachados.com.br/?q=SHP-266"
-},
-{
-"codigo": "SHP-300",
-"id": "shopee:50066175703",
-"titulo": "Kit Com 6 Calcinhas DelRio Biquíni Microfibra Confortável Feminina Original",
-"loja": "Shopee",
-"preco": 66.99,
-"pagina": "https://kiachados.com.br/?q=SHP-300"
-},
-{
 "codigo": "SHP-427",
 "id": "shopee:57214519785",
 "titulo": "Medicube PDRN Collagen Gua Sha Neck Wrinkle Cream 90g",
@@ -1846,16 +1798,8 @@
 "id": "shopee:22691297138",
 "titulo": "[OFFICIAL] SKIN1004 madagascar centella ampoule 30ml,55ml,100ml,120ml",
 "loja": "Shopee",
-"preco": 47.99,
+"preco": 47.98,
 "pagina": "https://kiachados.com.br/?q=SHP-2101"
-},
-{
-"codigo": "SHP-2495",
-"id": "shopee:46407347628",
-"titulo": "Cadeira De Praia Dobrável Aço Cores Sortidas Resistente Estrutura Reforçada Leve Praia Piscina Camping Lazer Luvinco",
-"loja": "Shopee",
-"preco": 69.9,
-"pagina": "https://kiachados.com.br/?q=SHP-2495"
 },
 {
 "codigo": "SHP-2511",
@@ -1926,7 +1870,7 @@
 "id": "shopee:54267636101",
 "titulo": "Bermuda Trifil Feminina Fitness Sem Costura Secagem Rápida Sem Transparência",
 "loja": "Shopee",
-"preco": 48.99,
+"preco": 46.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2804"
 },
 {
@@ -2040,14 +1984,6 @@
 "loja": "Shopee",
 "preco": 20.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2897"
-},
-{
-"codigo": "SMP-114",
-"id": "catalogo:simpleorganic.com.br:10434502426786",
-"titulo": "Duo Pele Madura Limpeza Suave + Retinol",
-"loja": "Simple Organic",
-"preco": 69.0,
-"pagina": "https://kiachados.com.br/?q=SMP-114"
 },
 {
 "codigo": "SMP-115",
