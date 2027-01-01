@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 18:09",
+"gerado_em": "01/01/2027 18:50",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -152,14 +152,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-177",
-"id": "",
-"titulo": "Darrow Actine Oil Control Gel de Limpeza Dermatológico Facial 300g, Refil",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-177"
 },
 {
 "codigo": "AMZ-178",
@@ -498,14 +490,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-427"
 },
 {
-"codigo": "CEA-472",
-"id": "awin:cea:38496438ea68d5",
-"titulo": "Blusa feminina sem alças de algodão com detalhe central off white",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-472"
-},
-{
 "codigo": "CEA-558",
 "id": "awin:cea:6c6c226b384056",
 "titulo": "Colete peplum feminino de alfaiataria frente única vermelho",
@@ -834,6 +818,14 @@
 "pagina": "https://kiachados.com.br/?q=FNK-330"
 },
 {
+"codigo": "FNK-331",
+"id": "catalogo:www.funko.com.br:1779",
+"titulo": "Boneco Funko Pop! Edição Limitada Tartarugas Ninja - Michelangelo com Casaco",
+"loja": "FUNKO",
+"preco": 199.99,
+"pagina": "https://kiachados.com.br/?q=FNK-331"
+},
+{
 "codigo": "INS-279",
 "id": "rak:50056:timeless-string-undie",
 "titulo": "Calcinha de Biquíni Timeless String",
@@ -888,6 +880,14 @@
 "loja": "Insider",
 "preco": 99.0,
 "pagina": "https://kiachados.com.br/?q=INS-355"
+},
+{
+"codigo": "INS-376",
+"id": "rak:50056:perfect-body-decote-u-feminino",
+"titulo": "Perfect Body Decote U",
+"loja": "Insider",
+"preco": 104.0,
+"pagina": "https://kiachados.com.br/?q=INS-376"
 },
 {
 "codigo": "INS-377",
@@ -1166,7 +1166,7 @@
 "id": "",
 "titulo": "Garnier Hidratante Facial Antissinais Com Colágeno, Niacinamida E Vitamina C, 48h De Hidratação, 85g",
 "loja": "Mercado Livre",
-"preco": 29.53,
+"preco": 29.11,
 "pagina": "https://kiachados.com.br/?q=MLV-078"
 },
 {
@@ -1256,6 +1256,14 @@
 "loja": "Nike",
 "preco": 368.41,
 "pagina": "https://kiachados.com.br/?q=NKE-409"
+},
+{
+"codigo": "NKE-414",
+"id": "awin:nike:FN8455001",
+"titulo": "Tênis Nike Zoom Fly 6 Feminino - preto",
+"loja": "Nike",
+"preco": 1021.04,
+"pagina": "https://kiachados.com.br/?q=NKE-414"
 },
 {
 "codigo": "NKE-428",
@@ -1410,14 +1418,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-1125"
 },
 {
-"codigo": "OSK-1128",
-"id": "rak:53785:88663",
-"titulo": "Vestido transpasse concha duo - off white",
-"loja": "Osklen",
-"preco": 697.0,
-"pagina": "https://kiachados.com.br/?q=OSK-1128"
-},
-{
 "codigo": "OSK-1149",
 "id": "rak:53785:82998",
 "titulo": "Vestido washed touch - preto",
@@ -1520,6 +1520,14 @@
 "loja": "Shopee",
 "preco": 37.38,
 "pagina": "https://kiachados.com.br/?q=SHP-067"
+},
+{
+"codigo": "SHP-180",
+"id": "shopee:22793083250",
+"titulo": "Shampoo Para Cães Antipulgas e Carrapatos Dugs 500ml World",
+"loja": "Shopee",
+"preco": 11.67,
+"pagina": "https://kiachados.com.br/?q=SHP-180"
 },
 {
 "codigo": "SHP-226",
