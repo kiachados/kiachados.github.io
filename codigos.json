@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 22:21",
+"gerado_em": "01/01/2027 00:01",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -402,20 +402,36 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-187"
 },
 {
+"codigo": "AMZ-188",
+"id": "",
+"titulo": "Aromatizador Bom Ar Click Spray Campos de Lavanda Aparelho + Refil 12ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-188"
+},
+{
+"codigo": "AMZ-189",
+"id": "",
+"titulo": "NUK Mamadeira My1St S2 Boy - Azul 300 Ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-189"
+},
+{
+"codigo": "AMZ-190",
+"id": "",
+"titulo": "Ou Organizador de Geladeira com Cesto 5L Natural Linha Clear Fresh",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-190"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
 "loja": "Arno",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=ARN-001"
-},
-{
-"codigo": "ARN-011",
-"id": "awin:40352632391",
-"titulo": "Grill Arno Dual Inox com abertura de 180° GNOX",
-"loja": "Arno",
-"preco": 239.99,
-"pagina": "https://kiachados.com.br/?q=ARN-011"
 },
 {
 "codigo": "ARN-013",
@@ -842,14 +858,6 @@
 "pagina": "https://kiachados.com.br/?q=CTT-153"
 },
 {
-"codigo": "FOM-130",
-"id": "catalogo:www.fom.com.br:2926",
-"titulo": "Frasqueira FOM Preto",
-"loja": "FOM",
-"preco": 103.99,
-"pagina": "https://kiachados.com.br/?q=FOM-130"
-},
-{
 "codigo": "FOM-131",
 "id": "catalogo:www.fom.com.br:115",
 "titulo": "Bolinha Anti Stress Cores Variadas",
@@ -922,6 +930,14 @@
 "pagina": "https://kiachados.com.br/?q=FNK-324"
 },
 {
+"codigo": "FNK-326",
+"id": "catalogo:www.funko.com.br:290",
+"titulo": "Boneco Funko Pop! NFL Jets - Aaron Rodgers",
+"loja": "FUNKO",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=FNK-326"
+},
+{
 "codigo": "INS-279",
 "id": "rak:50056:timeless-string-undie",
 "titulo": "Calcinha de Biquíni Timeless String",
@@ -976,14 +992,6 @@
 "loja": "Insider",
 "preco": 29.0,
 "pagina": "https://kiachados.com.br/?q=INS-350"
-},
-{
-"codigo": "INS-415",
-"id": "rak:50056:regata-cropped-in-form-seamless-feminino",
-"titulo": "Regata Cropped IN-FORM Seamless Feminino",
-"loja": "Insider",
-"preco": 79.0,
-"pagina": "https://kiachados.com.br/?q=INS-415"
 },
 {
 "codigo": "KDY-654",
@@ -1286,7 +1294,7 @@
 "id": "",
 "titulo": "Esterilizador de Mamadeiras para Micro-ondas Buba",
 "loja": "Mercado Livre",
-"preco": 65.06,
+"preco": 64.3,
 "pagina": "https://kiachados.com.br/?q=MLV-075"
 },
 {
@@ -1432,6 +1440,14 @@
 "loja": "Morena Rosa",
 "preco": 499.95,
 "pagina": "https://kiachados.com.br/?q=MRN-663"
+},
+{
+"codigo": "MRN-664",
+"id": "catalogo:www.morenarosa.com.br:15722",
+"titulo": "Vestido Morena Rosa Solto Gola Alta Manga Longa Curto Preto",
+"loja": "Morena Rosa",
+"preco": 449.95,
+"pagina": "https://kiachados.com.br/?q=MRN-664"
 },
 {
 "codigo": "NKE-011",
@@ -1608,14 +1624,6 @@
 "loja": "Osklen",
 "preco": 347.0,
 "pagina": "https://kiachados.com.br/?q=OSK-103"
-},
-{
-"codigo": "OSK-933",
-"id": "rak:53785:83001",
-"titulo": "Vestido washed touch - vinho",
-"loja": "Osklen",
-"preco": 497.0,
-"pagina": "https://kiachados.com.br/?q=OSK-933"
 },
 {
 "codigo": "OSK-1124",
@@ -1834,14 +1842,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2094"
 },
 {
-"codigo": "SHP-2099",
-"id": "shopee:14430617338",
-"titulo": "[OFFICIAL] SKIN1004 madagascar Ampola Espuma 125ml",
-"loja": "Shopee",
-"preco": 97.0,
-"pagina": "https://kiachados.com.br/?q=SHP-2099"
-},
-{
 "codigo": "SHP-2101",
 "id": "shopee:22691297138",
 "titulo": "[OFFICIAL] SKIN1004 madagascar centella ampoule 30ml,55ml,100ml,120ml",
@@ -2024,6 +2024,22 @@
 "loja": "Shopee",
 "preco": 27.69,
 "pagina": "https://kiachados.com.br/?q=SHP-2895"
+},
+{
+"codigo": "SHP-2896",
+"id": "shopee:23197485445",
+"titulo": "Blend Protein Isolate Fuse 900g Dark Lab",
+"loja": "Shopee",
+"preco": 78.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2896"
+},
+{
+"codigo": "SHP-2897",
+"id": "shopee:58057435868",
+"titulo": "Balança Digital De Cozinha Multiuso Capacidade 10Kg Branco",
+"loja": "Shopee",
+"preco": 20.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2897"
 },
 {
 "codigo": "SMP-114",
