@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 13:50",
+"gerado_em": "01/01/2027 14:28",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -16,6 +16,14 @@
 "loja": "Adidas",
 "preco": 249.99,
 "pagina": "https://kiachados.com.br/?q=ADD-631"
+},
+{
+"codigo": "ADD-806",
+"id": "awin:adidas:KE0655",
+"titulo": "Camiseta Host City Copa do Mundo da Fifa™ 26 Miami Mulher adidas",
+"loja": "Adidas",
+"preco": 139.99,
+"pagina": "https://kiachados.com.br/?q=ADD-806"
 },
 {
 "codigo": "ADD-834",
@@ -136,14 +144,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-169",
-"id": "",
-"titulo": "Luva Látex Natural Descartável Com Pó Inoven Tamanho P - Cartucho com 100 Unidades",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-169"
 },
 {
 "codigo": "AMZ-170",
@@ -970,14 +970,6 @@
 "pagina": "https://kiachados.com.br/?q=MLW-272"
 },
 {
-"codigo": "MLV-035",
-"id": "manual:5a8137e785b9680f",
-"titulo": "Esfoliante facial Nivea Acne Control 75ml",
-"loja": "Mercado Livre",
-"preco": 25.06,
-"pagina": "https://kiachados.com.br/?q=MLV-035"
-},
-{
 "codigo": "MLV-037",
 "id": "manual:6c4f794e3bfc8a79",
 "titulo": "Hidratante labial Nivea Melancia Ariel Disney 4,8g",
@@ -992,14 +984,6 @@
 "loja": "Mercado Livre",
 "preco": 299.0,
 "pagina": "https://kiachados.com.br/?q=MLV-040"
-},
-{
-"codigo": "MLV-042",
-"id": "",
-"titulo": "Perfume feminino Elegance Blue Amakha Paris 15ml",
-"loja": "Mercado Livre",
-"preco": 27.64,
-"pagina": "https://kiachados.com.br/?q=MLV-042"
 },
 {
 "codigo": "MLV-045",
@@ -1208,6 +1192,14 @@
 "loja": "Mercado Livre",
 "preco": 60.62,
 "pagina": "https://kiachados.com.br/?q=MLV-080"
+},
+{
+"codigo": "MLV-081",
+"id": "",
+"titulo": "Gel de Limpeza Facial Antibacteriano Vitamina C Uniform Mat Garnier 150ml",
+"loja": "Mercado Livre",
+"preco": 24.22,
+"pagina": "https://kiachados.com.br/?q=MLV-081"
 },
 {
 "codigo": "MRN-623",
@@ -1496,6 +1488,14 @@
 "loja": "Puma",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=PUM-041"
+},
+{
+"codigo": "PUM-042",
+"id": "",
+"titulo": "Tênis Jada Feminino",
+"loja": "Puma",
+"preco": 279.99,
+"pagina": "https://kiachados.com.br/?q=PUM-042"
 },
 {
 "codigo": "SHP-015",
