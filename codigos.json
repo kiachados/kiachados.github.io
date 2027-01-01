@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 18:50",
+"gerado_em": "01/01/2027 19:29",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -386,22 +386,6 @@
 "pagina": "https://kiachados.com.br/?q=BRA-010"
 },
 {
-"codigo": "BRA-011",
-"id": "rak:54095:260",
-"titulo": "Blonde Repair - Leave In de Tratamento para Loiras 200ml",
-"loja": "Braé",
-"preco": 49.9,
-"pagina": "https://kiachados.com.br/?q=BRA-011"
-},
-{
-"codigo": "BRA-012",
-"id": "rak:54095:45",
-"titulo": "Kit Revival Trio completo",
-"loja": "Braé",
-"preco": 139.9,
-"pagina": "https://kiachados.com.br/?q=BRA-012"
-},
-{
 "codigo": "BRA-013",
 "id": "rak:54095:198",
 "titulo": "Kit Essential Shampoo + Condicionador + Máscara",
@@ -432,6 +416,14 @@
 "loja": "Braé",
 "preco": 119.9,
 "pagina": "https://kiachados.com.br/?q=BRA-016"
+},
+{
+"codigo": "BRA-259",
+"id": "rak:54095:193",
+"titulo": "Essential - Máscara de Hidratação e Reparação 500g",
+"loja": "Braé",
+"preco": 119.9,
+"pagina": "https://kiachados.com.br/?q=BRA-259"
 },
 {
 "codigo": "BRA-260",
@@ -978,14 +970,6 @@
 "pagina": "https://kiachados.com.br/?q=MLW-272"
 },
 {
-"codigo": "MLV-045",
-"id": "",
-"titulo": "Cesto de roupa suja de bambu Kontuz com tampa e alças 50L",
-"loja": "Mercado Livre",
-"preco": 59.9,
-"pagina": "https://kiachados.com.br/?q=MLV-045"
-},
-{
 "codigo": "MLV-046",
 "id": "",
 "titulo": "Blush líquido Natura Una Cushion 10ml",
@@ -1194,6 +1178,22 @@
 "pagina": "https://kiachados.com.br/?q=MLV-081"
 },
 {
+"codigo": "MLV-082",
+"id": "",
+"titulo": "Creme Hidratante Corporal Perfumado Luna Rosé 300ml",
+"loja": "Mercado Livre",
+"preco": 62.24,
+"pagina": "https://kiachados.com.br/?q=MLV-082"
+},
+{
+"codigo": "MLV-083",
+"id": "",
+"titulo": "Refil Máscara Lumina Reparação Instantânea 250ml",
+"loja": "Mercado Livre",
+"preco": 37.13,
+"pagina": "https://kiachados.com.br/?q=MLV-083"
+},
+{
 "codigo": "MRN-623",
 "id": "catalogo:www.morenarosa.com.br:10492",
 "titulo": "Camisa Morena Rosa Manga Longa Composê De Tecidos Preto",
@@ -1344,6 +1344,14 @@
 "loja": "Océane",
 "preco": 39.9,
 "pagina": "https://kiachados.com.br/?q=OCN-369"
+},
+{
+"codigo": "OCN-395",
+"id": "catalogo:www.oceane.com.br:1958397697",
+"titulo": "Kit Presente Minis Edition -Blush + Iluminador em Bastão 6g (2 Produtos)",
+"loja": "Océane",
+"preco": 69.9,
+"pagina": "https://kiachados.com.br/?q=OCN-395"
 },
 {
 "codigo": "OSK-009",
@@ -1816,6 +1824,14 @@
 "loja": "Shopee",
 "preco": 48.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2925"
+},
+{
+"codigo": "SHP-2926",
+"id": "shopee:22294710689",
+"titulo": "KIT NIVEA Hidratante Desodorante Beleza Radiante Cuidado Intenso 400ml - 2 Unidades",
+"loja": "Shopee",
+"preco": 42.8,
+"pagina": "https://kiachados.com.br/?q=SHP-2926"
 },
 {
 "codigo": "SHP-2927",
