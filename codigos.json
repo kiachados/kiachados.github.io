@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 08:25",
+"gerado_em": "01/01/2027 09:05",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -56,14 +56,6 @@
 "loja": "Adidas",
 "preco": 549.99,
 "pagina": "https://kiachados.com.br/?q=ADD-3610"
-},
-{
-"codigo": "ADD-3628",
-"id": "awin:adidas:JG3941",
-"titulo": "Legging Train Essentials Big Logo Full-length Mulher adidas",
-"loja": "Adidas",
-"preco": 99.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3628"
 },
 {
 "codigo": "ADD-3639",
@@ -514,14 +506,6 @@
 "pagina": "https://kiachados.com.br/?q=BRA-016"
 },
 {
-"codigo": "BRA-259",
-"id": "rak:54095:193",
-"titulo": "Essential - Máscara de Hidratação e Reparação 500g",
-"loja": "Braé",
-"preco": 119.9,
-"pagina": "https://kiachados.com.br/?q=BRA-259"
-},
-{
 "codigo": "BRA-260",
 "id": "rak:54095:494",
 "titulo": "KIT Máscara + Ampola Blonde Oil Braé by Ana Paula Siebert",
@@ -640,6 +624,14 @@
 "loja": "C&A",
 "preco": 129.99,
 "pagina": "https://kiachados.com.br/?q=CEA-714"
+},
+{
+"codigo": "CEA-727",
+"id": "awin:cea:ce02aebdb7eff0",
+"titulo": "Vestido midi feminino sem alça mindset off white",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-727"
 },
 {
 "codigo": "CEA-813",
@@ -808,14 +800,6 @@
 "loja": "Cotton On",
 "preco": 15.0,
 "pagina": "https://kiachados.com.br/?q=CTT-153"
-},
-{
-"codigo": "FOM-131",
-"id": "catalogo:www.fom.com.br:115",
-"titulo": "Bolinha Anti Stress Cores Variadas",
-"loja": "FOM",
-"preco": 22.99,
-"pagina": "https://kiachados.com.br/?q=FOM-131"
 },
 {
 "codigo": "FOM-146",
@@ -1442,14 +1426,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-026"
 },
 {
-"codigo": "OSK-029",
-"id": "rak:53785:70788",
-"titulo": "Vestido midi tricot sobreposicão - off white",
-"loja": "Osklen",
-"preco": 497.0,
-"pagina": "https://kiachados.com.br/?q=OSK-029"
-},
-{
 "codigo": "OSK-103",
 "id": "rak:53785:90066",
 "titulo": "Camisa daisy light mc - off white",
@@ -1602,6 +1578,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-434"
 },
 {
+"codigo": "SHP-583",
+"id": "shopee:58257250172",
+"titulo": "Principia Kit Hidratação Corporal Dupla c/ Loção Hidratante LH-02 500ml + Creme Hidratante CH-02 454g",
+"loja": "Shopee",
+"preco": 69.99,
+"pagina": "https://kiachados.com.br/?q=SHP-583"
+},
+{
 "codigo": "SHP-1800",
 "id": "shopee:19697676039",
 "titulo": "Creatina Monohidratada 100% Pura 120 Cápsulas Dark Lab - Creatina Pura em Cápsula",
@@ -1634,6 +1618,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2101"
 },
 {
+"codigo": "SHP-2103",
+"id": "shopee:25961956163",
+"titulo": "Skin1004 madagascar centella probio-cica (toner 210ml/ampoule 50ml/cream 50ml/eye cream 50ml)",
+"loja": "Shopee",
+"preco": 82.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2103"
+},
+{
 "codigo": "SHP-2511",
 "id": "shopee:42781855570",
 "titulo": "Batom Avon Power Stay Preciso Matte 10h",
@@ -1664,14 +1656,6 @@
 "loja": "Shopee",
 "preco": 32.88,
 "pagina": "https://kiachados.com.br/?q=SHP-2620"
-},
-{
-"codigo": "SHP-2758",
-"id": "shopee:9312570220",
-"titulo": "L-Glutamina Suplemento Nutricional 100% Pura e Importada - Soldiers Nutrition Aminoácido Recuperação Muscular",
-"loja": "Shopee",
-"preco": 45.9,
-"pagina": "https://kiachados.com.br/?q=SHP-2758"
 },
 {
 "codigo": "SHP-2782",
@@ -1840,6 +1824,14 @@
 "loja": "Sofá na Caixa",
 "preco": 2900.13,
 "pagina": "https://kiachados.com.br/?q=SFN-235"
+},
+{
+"codigo": "SFN-236",
+"id": "catalogo:sofanacaixa.com.br:9596041920829",
+"titulo": "Sofá Cama Bloom Tecido Boucle Marrom - Sofá na Caixa",
+"loja": "Sofá na Caixa",
+"preco": 2900.13,
+"pagina": "https://kiachados.com.br/?q=SFN-236"
 },
 {
 "codigo": "UVL-310",
