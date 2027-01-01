@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 14:28",
+"gerado_em": "01/01/2027 15:06",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -144,22 +144,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-170",
-"id": "",
-"titulo": "Bebida Láctea UHT de Coco com Batata-Doce YoPRO, 250ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-170"
-},
-{
-"codigo": "AMZ-171",
-"id": "",
-"titulo": "LYOR - Travessa de Cristal Dragon 34cm x 15cm x 2,5cm",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-171"
 },
 {
 "codigo": "AMZ-172",
@@ -490,6 +474,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-261"
 },
 {
+"codigo": "BRA-262",
+"id": "rak:54095:488",
+"titulo": "KIT Shampoo + Condicionador 250ml + Máscara Intense Repair 200g Braé by Ana Paula Siebert",
+"loja": "Braé",
+"preco": 199.9,
+"pagina": "https://kiachados.com.br/?q=BRA-262"
+},
+{
 "codigo": "BRN-002",
 "id": "lomadee:24e709ab:994242225",
 "titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
@@ -698,6 +690,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16258"
 },
 {
+"codigo": "CND-002",
+"id": "lomadee:de93faa0:1498",
+"titulo": "Carrinho de Fricção Hot Wheels Formula Turismo - Branco",
+"loja": "Candide",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CND-002"
+},
+{
 "codigo": "CND-003",
 "id": "lomadee:de93faa0:1499",
 "titulo": "Carrinho de Fricção Hot Wheels Formula Turismo - Preto",
@@ -712,14 +712,6 @@
 "loja": "Candide",
 "preco": 59.99,
 "pagina": "https://kiachados.com.br/?q=CND-004"
-},
-{
-"codigo": "CND-495",
-"id": "catalogo:www.candide.com.br:558",
-"titulo": "Kit 3 Bonecos LOL Surprise! Boys Série 2",
-"loja": "Candide",
-"preco": 129.99,
-"pagina": "https://kiachados.com.br/?q=CND-495"
 },
 {
 "codigo": "CND-501",
@@ -768,6 +760,14 @@
 "loja": "FOM",
 "preco": 271.99,
 "pagina": "https://kiachados.com.br/?q=FOM-146"
+},
+{
+"codigo": "FOM-147",
+"id": "catalogo:www.fom.com.br:3166",
+"titulo": "Puff Hygge Desenhado Preto",
+"loja": "FOM",
+"preco": 1299.9,
+"pagina": "https://kiachados.com.br/?q=FOM-147"
 },
 {
 "codigo": "FNK-311",
@@ -866,14 +866,6 @@
 "pagina": "https://kiachados.com.br/?q=INS-281"
 },
 {
-"codigo": "INS-286",
-"id": "rak:50056:camiseta-esportiva-uv50-sportee-pp-xgg",
-"titulo": "Camiseta Esportiva UV50+ Sportee",
-"loja": "Insider",
-"preco": 85.0,
-"pagina": "https://kiachados.com.br/?q=INS-286"
-},
-{
 "codigo": "INS-303",
 "id": "rak:50056:timeless-rise-undie",
 "titulo": "Calcinha de Biquíni Timeless Rise",
@@ -912,6 +904,14 @@
 "loja": "Insider",
 "preco": 99.0,
 "pagina": "https://kiachados.com.br/?q=INS-355"
+},
+{
+"codigo": "INS-377",
+"id": "rak:50056:calcinha-safe",
+"titulo": "Calcinha Hot Pant Safe",
+"loja": "Insider",
+"preco": 59.0,
+"pagina": "https://kiachados.com.br/?q=INS-377"
 },
 {
 "codigo": "KDY-655",
@@ -1362,20 +1362,20 @@
 "pagina": "https://kiachados.com.br/?q=OSK-014"
 },
 {
-"codigo": "OSK-026",
-"id": "rak:53785:87574",
-"titulo": "Vestido curto gola cristais - preto",
-"loja": "Osklen",
-"preco": 747.0,
-"pagina": "https://kiachados.com.br/?q=OSK-026"
-},
-{
 "codigo": "OSK-063",
 "id": "rak:53785:85955",
 "titulo": "Camisa garden tile mc - amarelo",
 "loja": "Osklen",
 "preco": 327.0,
 "pagina": "https://kiachados.com.br/?q=OSK-063"
+},
+{
+"codigo": "OSK-067",
+"id": "rak:53785:86042",
+"titulo": "Camisa daisy mc - amarelo",
+"loja": "Osklen",
+"preco": 327.0,
+"pagina": "https://kiachados.com.br/?q=OSK-067"
 },
 {
 "codigo": "OSK-103",
@@ -1522,14 +1522,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-023"
 },
 {
-"codigo": "SHP-027",
-"id": "shopee:24688533489",
-"titulo": "[NEW] Laneige Lip Glowy Balm 10g 9 Tipos Envio Da Coreia",
-"loja": "Shopee",
-"preco": 84.98,
-"pagina": "https://kiachados.com.br/?q=SHP-027"
-},
-{
 "codigo": "SHP-067",
 "id": "shopee:25659127695",
 "titulo": "[OFFICIAL] COSRX The 6 Peptide Skin Booster Serum 30ml, 50ml, 150ml",
@@ -1592,6 +1584,14 @@
 "loja": "Shopee",
 "preco": 69.99,
 "pagina": "https://kiachados.com.br/?q=SHP-583"
+},
+{
+"codigo": "SHP-1660",
+"id": "shopee:21297420129",
+"titulo": "Shampoo Pantene Bambu 200ml",
+"loja": "Shopee",
+"preco": 17.98,
+"pagina": "https://kiachados.com.br/?q=SHP-1660"
 },
 {
 "codigo": "SHP-1800",
