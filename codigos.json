@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 09:05",
+"gerado_em": "01/01/2027 09:35",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -112,6 +112,14 @@
 "loja": "Adidas",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=ADD-3879"
+},
+{
+"codigo": "ADD-4114",
+"id": "awin:adidas:IH1849",
+"titulo": "Tênis Campus Bold Mulher adidas",
+"loja": "Adidas",
+"preco": 499.99,
+"pagina": "https://kiachados.com.br/?q=ADD-4114"
 },
 {
 "codigo": "ADD-4239",
@@ -538,6 +546,14 @@
 "pagina": "https://kiachados.com.br/?q=BRN-002"
 },
 {
+"codigo": "BRN-420",
+"id": "lomadee:24e709ab:994242254",
+"titulo": "Frigideira Brinox Naturalle 800ml Ø20cm Champagne",
+"loja": "Brinox",
+"preco": 28.41,
+"pagina": "https://kiachados.com.br/?q=BRN-420"
+},
+{
 "codigo": "CEA-412",
 "id": "awin:cea:5172a9ae3162c6",
 "titulo": "Regata feminina alça fina acetinada com renda floral mindset amarela",
@@ -642,14 +658,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-813"
 },
 {
-"codigo": "CEA-16099",
-"id": "",
-"titulo": "Camisetão de Pijama Feminino Sardinha Amarelo C&A (PP ao G)",
-"loja": "C&A",
-"preco": 49.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16099"
-},
-{
 "codigo": "CEA-16100",
 "id": "",
 "titulo": "Vestido Midi Feminino Franzido Decote Quadrado Mindset Off White C&A (PP, P, G, GG)",
@@ -744,6 +752,14 @@
 "loja": "C&A",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16247"
+},
+{
+"codigo": "CEA-16258",
+"id": "",
+"titulo": "Vestido Curto Feminino em Laise de Algodão com Alças Finas Off White C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 119.99,
+"pagina": "https://kiachados.com.br/?q=CEA-16258"
 },
 {
 "codigo": "CND-004",
@@ -872,6 +888,14 @@
 "loja": "FUNKO",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=FNK-326"
+},
+{
+"codigo": "FNK-328",
+"id": "catalogo:www.funko.com.br:665",
+"titulo": "Boneco Funko Pop! Um Sonho de Liberdade - Ellis 'Red' Boyd Redding",
+"loja": "FUNKO",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=FNK-328"
 },
 {
 "codigo": "INS-279",
