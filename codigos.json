@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 04:10",
+"gerado_em": "01/01/2027 05:20",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -1208,14 +1208,6 @@
 "loja": "Mercado Livre",
 "preco": 64.3,
 "pagina": "https://kiachados.com.br/?q=MLV-075"
-},
-{
-"codigo": "MRN-593",
-"id": "catalogo:www.morenarosa.com.br:16041",
-"titulo": "Vestido Morena Rosa Ajustado Decote V Manga Longa Midi Marrom",
-"loja": "Morena Rosa",
-"preco": 549.95,
-"pagina": "https://kiachados.com.br/?q=MRN-593"
 },
 {
 "codigo": "MRN-594",
