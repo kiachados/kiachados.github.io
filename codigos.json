@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 00:38",
+"gerado_em": "01/01/2027 01:08",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -144,14 +144,6 @@
 "loja": "Adidas",
 "preco": 199.99,
 "pagina": "https://kiachados.com.br/?q=ADD-4483"
-},
-{
-"codigo": "AMK-008",
-"id": "lomadee:2e12febc:429",
-"titulo": "Body Splash Al Sabah 100ml - Insp Sabah Al Ward",
-"loja": "Amakha Paris",
-"preco": 34.05,
-"pagina": "https://kiachados.com.br/?q=AMK-008"
 },
 {
 "codigo": "AMK-014",
@@ -1378,14 +1370,6 @@
 "pagina": "https://kiachados.com.br/?q=MRN-657"
 },
 {
-"codigo": "MRN-661",
-"id": "catalogo:www.morenarosa.com.br:15971",
-"titulo": "Calça Morena Rosa Cenoura Alta Azul Claro",
-"loja": "Morena Rosa",
-"preco": 499.95,
-"pagina": "https://kiachados.com.br/?q=MRN-661"
-},
-{
 "codigo": "MRN-662",
 "id": "catalogo:www.morenarosa.com.br:5868",
 "titulo": "Saia Morena Rosa Curta Reta Tricô Azul Claro",
@@ -1400,14 +1384,6 @@
 "loja": "Morena Rosa",
 "preco": 449.95,
 "pagina": "https://kiachados.com.br/?q=MRN-664"
-},
-{
-"codigo": "MRN-665",
-"id": "catalogo:www.morenarosa.com.br:15651",
-"titulo": "Blusa Morena Rosa Ajustada Gola Alta Manga Longa Cropped Verde",
-"loja": "Morena Rosa",
-"preco": 899.9,
-"pagina": "https://kiachados.com.br/?q=MRN-665"
 },
 {
 "codigo": "NKE-011",
@@ -1714,14 +1690,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-104"
 },
 {
-"codigo": "SHP-195",
-"id": "shopee:20216811538",
-"titulo": "Kit De 2 Cuecas Originais Lupo Basic Boxer Box Microfibra Sem Costura",
-"loja": "Shopee",
-"preco": 48.99,
-"pagina": "https://kiachados.com.br/?q=SHP-195"
-},
-{
 "codigo": "SHP-226",
 "id": "shopee:58209719846",
 "titulo": "Refil Desodorante Corporal Natura Luna 100ml",
@@ -1830,7 +1798,7 @@
 "id": "shopee:22498771408",
 "titulo": "Pijama Infantil Bebe Menina Manga Longa Escolha Seu Modelo, Estampas Fofas e Conforto Infantil Feminino Frio Inverno l15",
 "loja": "Shopee",
-"preco": 32.9,
+"preco": 32.88,
 "pagina": "https://kiachados.com.br/?q=SHP-2620"
 },
 {
@@ -1958,7 +1926,7 @@
 "id": "shopee:53364113596",
 "titulo": "Tênis Mormaii Urban Pulse Masculino Casual Urbano Confortável Para Dia a Dia",
 "loja": "Shopee",
-"preco": 147.99,
+"preco": 146.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2890"
 },
 {
