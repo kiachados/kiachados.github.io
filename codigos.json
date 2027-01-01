@@ -1,6 +1,14 @@
 {
-"gerado_em": "01/01/2027 12:27",
+"gerado_em": "01/01/2027 13:06",
 "produtos": [
+{
+"codigo": "ADD-349",
+"id": "awin:adidas:HZ1005",
+"titulo": "Regata Sunset Rhythms - Sparkling Mulher adidas",
+"loja": "Adidas",
+"preco": 249.99,
+"pagina": "https://kiachados.com.br/?q=ADD-349"
+},
 {
 "codigo": "ADD-631",
 "id": "awin:adidas:KD2966",
@@ -128,14 +136,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-166",
-"id": "manual:59f6780138bb164c",
-"titulo": "MEDICUBE JELLY BRUSH Pincel Aplicador de Gel em Silicone para Máscaras Faciais",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-166"
 },
 {
 "codigo": "AMZ-167",
@@ -946,14 +946,6 @@
 "pagina": "https://kiachados.com.br/?q=INS-355"
 },
 {
-"codigo": "KDY-654",
-"id": "catalogo:www.kidy.com.br:9310876762341",
-"titulo": "Kit Sandália Fly Preto e Livro Bob goods",
-"loja": "Kidy Calçados",
-"preco": 71.99,
-"pagina": "https://kiachados.com.br/?q=KDY-654"
-},
-{
 "codigo": "KDY-655",
 "id": "catalogo:www.kidy.com.br:9310876795109",
 "titulo": "Kit Sandália Infantil Menina Kidy Fly Nude + Livro Bob Goods",
@@ -1226,20 +1218,28 @@
 "pagina": "https://kiachados.com.br/?q=MLV-076"
 },
 {
-"codigo": "MRN-595",
-"id": "catalogo:www.morenarosa.com.br:10736",
-"titulo": "Jaqueta Morena Rosa Cropped Detalhe Botões Roxo",
-"loja": "Morena Rosa",
-"preco": 499.95,
-"pagina": "https://kiachados.com.br/?q=MRN-595"
+"codigo": "MLV-077",
+"id": "",
+"titulo": "Natura Una Batom Cc Fps 25 3,8g Nude 10c",
+"loja": "Mercado Livre",
+"preco": 42.18,
+"pagina": "https://kiachados.com.br/?q=MLV-077"
 },
 {
-"codigo": "MRN-596",
-"id": "catalogo:www.morenarosa.com.br:11788",
-"titulo": "Blusa Morena Rosa Decote V Manga Longa Com Ombreira Rose",
-"loja": "Morena Rosa",
-"preco": 449.95,
-"pagina": "https://kiachados.com.br/?q=MRN-596"
+"codigo": "MLV-078",
+"id": "",
+"titulo": "Garnier Hidratante Facial Antissinais Com Colágeno, Niacinamida E Vitamina C, 48h De Hidratação, 85g",
+"loja": "Mercado Livre",
+"preco": 29.53,
+"pagina": "https://kiachados.com.br/?q=MLV-078"
+},
+{
+"codigo": "MLV-079",
+"id": "",
+"titulo": "Brilho Labial Maybelline Lifter Gloss com Ácido Hialurônico Cor Silk para Lábios Volumosos",
+"loja": "Mercado Livre",
+"preco": 64.42,
+"pagina": "https://kiachados.com.br/?q=MLV-079"
 },
 {
 "codigo": "MRN-623",
@@ -1282,6 +1282,14 @@
 "pagina": "https://kiachados.com.br/?q=NKE-011"
 },
 {
+"codigo": "NKE-089",
+"id": "awin:nike:IQ9757600",
+"titulo": "Tênis Nike Court Vision Low Suede Feminino - rosa",
+"loja": "Nike",
+"preco": 452.62,
+"pagina": "https://kiachados.com.br/?q=NKE-089"
+},
+{
 "codigo": "NKE-371",
 "id": "awin:nike:FB7679100",
 "titulo": "Colete Nike Sportswear Classic Puffer Feminino - branco",
@@ -1312,22 +1320,6 @@
 "loja": "Nike",
 "preco": 404.99,
 "pagina": "https://kiachados.com.br/?q=NKE-4711"
-},
-{
-"codigo": "OCN-228",
-"id": "catalogo:www.oceane.com.br:682",
-"titulo": "Máscara facial com ácido hialurônico | Serum face mask",
-"loja": "Océane",
-"preco": 15.9,
-"pagina": "https://kiachados.com.br/?q=OCN-228"
-},
-{
-"codigo": "OCN-230",
-"id": "catalogo:www.oceane.com.br:142317",
-"titulo": "Caneta Delineadora Laranja - Flash Color Pen Neon Orange 4you 1,2ml",
-"loja": "Océane",
-"preco": 29.9,
-"pagina": "https://kiachados.com.br/?q=OCN-230"
 },
 {
 "codigo": "OCN-270",
@@ -1512,6 +1504,22 @@
 "loja": "Puma",
 "preco": 149.99,
 "pagina": "https://kiachados.com.br/?q=PUM-037"
+},
+{
+"codigo": "PUM-038",
+"id": "",
+"titulo": "Shorts Red Bull Bragantino THIRD 2025 Feminino",
+"loja": "Puma",
+"preco": 89.99,
+"pagina": "https://kiachados.com.br/?q=PUM-038"
+},
+{
+"codigo": "PUM-039",
+"id": "",
+"titulo": "Blusa Half-Zip PUMA RUN Grid Fleece Feminino",
+"loja": "Puma",
+"preco": 249.99,
+"pagina": "https://kiachados.com.br/?q=PUM-039"
 },
 {
 "codigo": "SHP-015",
@@ -1826,12 +1834,12 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2920"
 },
 {
-"codigo": "SMP-115",
-"id": "catalogo:simpleorganic.com.br:10434502590626",
-"titulo": "Duo Pele Glow Antioxidante",
-"loja": "Simple Organic",
-"preco": 69.0,
-"pagina": "https://kiachados.com.br/?q=SMP-115"
+"codigo": "SHP-2925",
+"id": "shopee:21499884309",
+"titulo": "FERRO DE PASSAR A VAPOR E SECO ANTIADERENTE JUPITER MAXX 1200W 127V",
+"loja": "Shopee",
+"preco": 48.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2925"
 },
 {
 "codigo": "SMP-116",
