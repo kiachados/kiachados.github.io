@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 02:59",
+"gerado_em": "01/01/2027 03:39",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -1274,14 +1274,6 @@
 "pagina": "https://kiachados.com.br/?q=MRN-624"
 },
 {
-"codigo": "MRN-627",
-"id": "catalogo:www.morenarosa.com.br:15973",
-"titulo": "Saia Morena Rosa Reta Alta Midi Preto",
-"loja": "Morena Rosa",
-"preco": 499.95,
-"pagina": "https://kiachados.com.br/?q=MRN-627"
-},
-{
 "codigo": "MRN-628",
 "id": "catalogo:www.morenarosa.com.br:15630",
 "titulo": "Calça Morena Rosa Reta Alta Preto",
@@ -1642,14 +1634,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-434"
 },
 {
-"codigo": "SHP-586",
-"id": "shopee:21316811936",
-"titulo": "Kit De 4 Cuecas Originais Lupo Basic Boxer Box Microfibra Sem Costura",
-"loja": "Shopee",
-"preco": 95.99,
-"pagina": "https://kiachados.com.br/?q=SHP-586"
-},
-{
 "codigo": "SHP-1800",
 "id": "shopee:19697676039",
 "titulo": "Creatina Monohidratada 100% Pura 120 Cápsulas Dark Lab - Creatina Pura em Cápsula",
@@ -1720,14 +1704,6 @@
 "loja": "Shopee",
 "preco": 45.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2758"
-},
-{
-"codigo": "SHP-2763",
-"id": "shopee:58066932435",
-"titulo": "Top Trifil Feminino Fitness Respirável Leve Confortável Para Treino Academia",
-"loja": "Shopee",
-"preco": 38.4,
-"pagina": "https://kiachados.com.br/?q=SHP-2763"
 },
 {
 "codigo": "SHP-2782",
