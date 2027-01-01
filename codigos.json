@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 10:06",
+"gerado_em": "01/01/2027 10:36",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -16,14 +16,6 @@
 "loja": "Adidas",
 "preco": 329.99,
 "pagina": "https://kiachados.com.br/?q=ADD-677"
-},
-{
-"codigo": "ADD-812",
-"id": "awin:adidas:KQ6646",
-"titulo": "Body Três Listras Mulher adidas",
-"loja": "Adidas",
-"preco": 119.99,
-"pagina": "https://kiachados.com.br/?q=ADD-812"
 },
 {
 "codigo": "ADD-834",
@@ -160,14 +152,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-164",
-"id": "",
-"titulo": "Jogo Trinchante Inox 2pc Plenus Mar Tramontina Marron No Voltagev",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-164"
 },
 {
 "codigo": "AMZ-165",
@@ -386,6 +370,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-192"
 },
 {
+"codigo": "AMZ-193",
+"id": "",
+"titulo": "PDRN PINK CICA SOOTHING TONER 250ML MEDICUBE",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-193"
+},
+{
 "codigo": "ARN-013",
 "id": "awin:40352632385",
 "titulo": "Liquidificador Arno Power Max Autolock 1400 Chumbo LN82",
@@ -560,14 +552,6 @@
 "loja": "Brinox",
 "preco": 28.41,
 "pagina": "https://kiachados.com.br/?q=BRN-420"
-},
-{
-"codigo": "CEA-412",
-"id": "awin:cea:5172a9ae3162c6",
-"titulo": "Regata feminina alça fina acetinada com renda floral mindset amarela",
-"loja": "C&A",
-"preco": 89.99,
-"pagina": "https://kiachados.com.br/?q=CEA-412"
 },
 {
 "codigo": "CEA-427",
@@ -904,6 +888,14 @@
 "loja": "FUNKO",
 "preco": 79.99,
 "pagina": "https://kiachados.com.br/?q=FNK-328"
+},
+{
+"codigo": "FNK-329",
+"id": "catalogo:www.funko.com.br:1277",
+"titulo": "Boneco Funko Pop! John Wick 4 - Winston",
+"loja": "FUNKO",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=FNK-329"
 },
 {
 "codigo": "INS-279",
@@ -1314,14 +1306,6 @@
 "pagina": "https://kiachados.com.br/?q=NKE-449"
 },
 {
-"codigo": "OCN-001",
-"id": "catalogo:www.oceane.com.br:61754",
-"titulo": "Lip oil fuchsia Océane Edition",
-"loja": "Océane",
-"preco": 29.9,
-"pagina": "https://kiachados.com.br/?q=OCN-001"
-},
-{
 "codigo": "OCN-051",
 "id": "catalogo:www.oceane.com.br:182392",
 "titulo": "Espuma de Limpeza Facial com Ácido Salicílico - Foaming Cleanser 4you 100ml",
@@ -1648,6 +1632,14 @@
 "loja": "Shopee",
 "preco": 56.41,
 "pagina": "https://kiachados.com.br/?q=SHP-2094"
+},
+{
+"codigo": "SHP-2098",
+"id": "shopee:28610779293",
+"titulo": "Skin1004 madagascar centella travel kit(Hyaluronic Acid/Poreizing/even tone/Tea Tree/ centella)",
+"loja": "Shopee",
+"preco": 147.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2098"
 },
 {
 "codigo": "SHP-2101",
