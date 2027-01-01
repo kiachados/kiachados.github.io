@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 09:35",
+"gerado_em": "01/01/2027 10:06",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -514,6 +514,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-016"
 },
 {
+"codigo": "BRA-259",
+"id": "rak:54095:193",
+"titulo": "Essential - Máscara de Hidratação e Reparação 500g",
+"loja": "Braé",
+"preco": 119.9,
+"pagina": "https://kiachados.com.br/?q=BRA-259"
+},
+{
 "codigo": "BRA-260",
 "id": "rak:54095:494",
 "titulo": "KIT Máscara + Ampola Blonde Oil Braé by Ana Paula Siebert",
@@ -626,6 +634,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-643"
 },
 {
+"codigo": "CEA-682",
+"id": "awin:cea:3e4abd75bc2dff",
+"titulo": "Saia midi feminina de paetê com renda mindset prateada",
+"loja": "C&A",
+"preco": 129.99,
+"pagina": "https://kiachados.com.br/?q=CEA-682"
+},
+{
 "codigo": "CEA-694",
 "id": "awin:cea:eb15bc38646e5b",
 "titulo": "Vestido longo feminino sem alças mindset amarelo",
@@ -656,14 +672,6 @@
 "loja": "C&A",
 "preco": 89.99,
 "pagina": "https://kiachados.com.br/?q=CEA-813"
-},
-{
-"codigo": "CEA-16100",
-"id": "",
-"titulo": "Vestido Midi Feminino Franzido Decote Quadrado Mindset Off White C&A (PP, P, G, GG)",
-"loja": "C&A",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16100"
 },
 {
 "codigo": "CEA-16101",
@@ -1010,14 +1018,6 @@
 "pagina": "https://kiachados.com.br/?q=MLW-272"
 },
 {
-"codigo": "MLV-033",
-"id": "",
-"titulo": "Varal De Chão 3 Andares Retrátil Dobrável Grande Kontuz",
-"loja": "Mercado Livre",
-"preco": 69.9,
-"pagina": "https://kiachados.com.br/?q=MLV-033"
-},
-{
 "codigo": "MLV-034",
 "id": "manual:b1f3e6bc8cdbdace",
 "titulo": "Hidratante labial Nivea Torta de Amora Bridgerton 4,8g",
@@ -1298,6 +1298,14 @@
 "pagina": "https://kiachados.com.br/?q=NKE-371"
 },
 {
+"codigo": "NKE-409",
+"id": "awin:nike:FN2504010",
+"titulo": "Regata Nike Dri-Fit ADV AeroSwift Feminina - preto",
+"loja": "Nike",
+"preco": 368.41,
+"pagina": "https://kiachados.com.br/?q=NKE-409"
+},
+{
 "codigo": "NKE-449",
 "id": "awin:nike:FD1062011",
 "titulo": "Top Nike Indy Feminino - preto",
@@ -1416,6 +1424,14 @@
 "loja": "Océane",
 "preco": 39.9,
 "pagina": "https://kiachados.com.br/?q=OCN-369"
+},
+{
+"codigo": "OSK-009",
+"id": "rak:53785:87027",
+"titulo": "Camisa linen seahorse green mc - verde",
+"loja": "Osklen",
+"preco": 397.0,
+"pagina": "https://kiachados.com.br/?q=OSK-009"
 },
 {
 "codigo": "OSK-011",
@@ -1856,6 +1872,22 @@
 "loja": "Sofá na Caixa",
 "preco": 2900.13,
 "pagina": "https://kiachados.com.br/?q=SFN-236"
+},
+{
+"codigo": "SFN-237",
+"id": "catalogo:sofanacaixa.com.br:14778192429422",
+"titulo": "Sofá Cama Bloom Tecido Boucle Laranja - Sofá na Caixa",
+"loja": "Sofá na Caixa",
+"preco": 2900.13,
+"pagina": "https://kiachados.com.br/?q=SFN-237"
+},
+{
+"codigo": "TYM-668",
+"id": "catalogo:www.toymania.com.br:68286",
+"titulo": "Junior Megasaur Dino Comilao Amarelo - Fun Divirta-se",
+"loja": "Toymania",
+"preco": 16.99,
+"pagina": "https://kiachados.com.br/?q=TYM-668"
 },
 {
 "codigo": "UVL-310",
