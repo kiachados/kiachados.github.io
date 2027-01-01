@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 21:01",
+"gerado_em": "31/12/2026 21:40",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -216,14 +216,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-163",
-"id": "",
-"titulo": "EUDORA Niina Secrets Corretivo Perfect Match Cor 05 10Ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-163"
 },
 {
 "codigo": "AMZ-164",
@@ -658,6 +650,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-643"
 },
 {
+"codigo": "CEA-694",
+"id": "awin:cea:eb15bc38646e5b",
+"titulo": "Vestido longo feminino sem alças mindset amarelo",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-694"
+},
+{
 "codigo": "CEA-714",
 "id": "awin:cea:4c7e24f5d395c7",
 "titulo": "Macacão ombro único feminino com viscose vermelho",
@@ -1002,6 +1002,14 @@
 "pagina": "https://kiachados.com.br/?q=KDY-655"
 },
 {
+"codigo": "KDY-656",
+"id": "catalogo:www.kidy.com.br:9393438458085",
+"titulo": "Livro para Colorir Kidy Goods",
+"loja": "Kidy Calçados",
+"preco": 14.99,
+"pagina": "https://kiachados.com.br/?q=KDY-656"
+},
+{
 "codigo": "LRS-009",
 "id": "awin:lauri:0cefeacdec0491",
 "titulo": "Tênis Asics Gel-Nimbus 28 Feminino Roxo 35",
@@ -1024,14 +1032,6 @@
 "loja": "Malwee",
 "preco": 59.9,
 "pagina": "https://kiachados.com.br/?q=MLW-272"
-},
-{
-"codigo": "MLV-032",
-"id": "",
-"titulo": "Tapete Passadeira Antiderrapante Macarrão Bolinha 1m X 40cm (F.V Enxovais)",
-"loja": "Mercado Livre",
-"preco": 43.9,
-"pagina": "https://kiachados.com.br/?q=MLV-032"
 },
 {
 "codigo": "MLV-033",
@@ -1280,14 +1280,6 @@
 "loja": "Mercado Livre",
 "preco": 65.06,
 "pagina": "https://kiachados.com.br/?q=MLV-075"
-},
-{
-"codigo": "MRN-572",
-"id": "catalogo:www.morenarosa.com.br:15078",
-"titulo": "Vestido Morena Rosa Ajustado Decote Reto Sem Manga Curto Verde",
-"loja": "Morena Rosa",
-"preco": 529.95,
-"pagina": "https://kiachados.com.br/?q=MRN-572"
 },
 {
 "codigo": "MRN-593",
@@ -1554,6 +1546,14 @@
 "pagina": "https://kiachados.com.br/?q=OCN-369"
 },
 {
+"codigo": "OSK-011",
+"id": "rak:53785:84475",
+"titulo": "Camisa tela degrade - azul",
+"loja": "Osklen",
+"preco": 297.0,
+"pagina": "https://kiachados.com.br/?q=OSK-011"
+},
+{
 "codigo": "OSK-012",
 "id": "rak:53785:79508",
 "titulo": "Vestido plissado curto - vermelho",
@@ -1626,6 +1626,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-1125"
 },
 {
+"codigo": "OSK-1128",
+"id": "rak:53785:88663",
+"titulo": "Vestido transpasse concha duo - off white",
+"loja": "Osklen",
+"preco": 697.0,
+"pagina": "https://kiachados.com.br/?q=OSK-1128"
+},
+{
 "codigo": "OSK-1149",
 "id": "rak:53785:82998",
 "titulo": "Vestido washed touch - preto",
@@ -1664,14 +1672,6 @@
 "loja": "Polishop",
 "preco": 55.98,
 "pagina": "https://kiachados.com.br/?q=PLS-196"
-},
-{
-"codigo": "RCH-017",
-"id": "",
-"titulo": "Blusa Feminina Ombro a Ombro em Chiffon Marrom Escuro Riachuelo (PP, P, M)",
-"loja": "Riachuelo",
-"preco": 75.99,
-"pagina": "https://kiachados.com.br/?q=RCH-017"
 },
 {
 "codigo": "SHP-008",
@@ -1826,12 +1826,12 @@
 "pagina": "https://kiachados.com.br/?q=SHP-1801"
 },
 {
-"codigo": "SHP-2091",
-"id": "shopee:23524387565",
-"titulo": "[OFFICIAL] SKIN1004 madagascar tone brightening capsule ampoule 30ml,50ml,100ml",
+"codigo": "SHP-2094",
+"id": "shopee:22591584429",
+"titulo": "[OFFICIAL] SKIN1004 Madagascar Centella Probio-Cica Intensive Ampoule 30ml,50ml,95ml",
 "loja": "Shopee",
-"preco": 49.97,
-"pagina": "https://kiachados.com.br/?q=SHP-2091"
+"preco": 56.41,
+"pagina": "https://kiachados.com.br/?q=SHP-2094"
 },
 {
 "codigo": "SHP-2099",
@@ -1880,14 +1880,6 @@
 "loja": "Shopee",
 "preco": 38.61,
 "pagina": "https://kiachados.com.br/?q=SHP-2529"
-},
-{
-"codigo": "SHP-2618",
-"id": "shopee:27043867803",
-"titulo": "Pijama Infantil Bebê Menina Manga Curta com Estampas Fofas e Conforto Roupa para dormir Bebê Feminino Verão Calor L06",
-"loja": "Shopee",
-"preco": 19.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2618"
 },
 {
 "codigo": "SHP-2620",
