@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 01:08",
+"gerado_em": "01/01/2027 01:49",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -152,30 +152,6 @@
 "loja": "Amakha Paris",
 "preco": 57.85,
 "pagina": "https://kiachados.com.br/?q=AMK-014"
-},
-{
-"codigo": "AMK-015",
-"id": "lomadee:2e12febc:428",
-"titulo": "Body Splash Hasan Rose 100ml - Insp. Fakhar Rose",
-"loja": "Amakha Paris",
-"preco": 34.05,
-"pagina": "https://kiachados.com.br/?q=AMK-015"
-},
-{
-"codigo": "AMK-022",
-"id": "lomadee:2e12febc:468",
-"titulo": "Body Splash Escandalosa 100ml - Insp Scandal",
-"loja": "Amakha Paris",
-"preco": 34.05,
-"pagina": "https://kiachados.com.br/?q=AMK-022"
-},
-{
-"codigo": "AMK-025",
-"id": "lomadee:2e12febc:420",
-"titulo": "Body Splash 521 Vip Rosé 100ml - Insp. 212 Vip Rosé",
-"loja": "Amakha Paris",
-"preco": 34.05,
-"pagina": "https://kiachados.com.br/?q=AMK-025"
 },
 {
 "codigo": "AMZ-028",
@@ -1066,14 +1042,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-037"
 },
 {
-"codigo": "MLV-039",
-"id": "",
-"titulo": "Basic Whey Growth Supplements sabor chocolate 1kg",
-"loja": "Mercado Livre",
-"preco": 69.99,
-"pagina": "https://kiachados.com.br/?q=MLV-039"
-},
-{
 "codigo": "MLV-040",
 "id": "",
 "titulo": "Cafeteira Arno New Element CFNE",
@@ -1104,14 +1072,6 @@
 "loja": "Mercado Livre",
 "preco": 39.95,
 "pagina": "https://kiachados.com.br/?q=MLV-046"
-},
-{
-"codigo": "MLV-048",
-"id": "manual:08ba361546030d8e",
-"titulo": "Kit de tratamento capilar Novex Terapia Coreana Embelleze",
-"loja": "Mercado Livre",
-"preco": 37.29,
-"pagina": "https://kiachados.com.br/?q=MLV-048"
 },
 {
 "codigo": "MLV-049",
@@ -1376,14 +1336,6 @@
 "loja": "Morena Rosa",
 "preco": 459.95,
 "pagina": "https://kiachados.com.br/?q=MRN-662"
-},
-{
-"codigo": "MRN-664",
-"id": "catalogo:www.morenarosa.com.br:15722",
-"titulo": "Vestido Morena Rosa Solto Gola Alta Manga Longa Curto Preto",
-"loja": "Morena Rosa",
-"preco": 449.95,
-"pagina": "https://kiachados.com.br/?q=MRN-664"
 },
 {
 "codigo": "NKE-011",
@@ -1680,14 +1632,6 @@
 "loja": "Shopee",
 "preco": 37.38,
 "pagina": "https://kiachados.com.br/?q=SHP-067"
-},
-{
-"codigo": "SHP-104",
-"id": "shopee:23199035279",
-"titulo": "GOKOCO Secador de Cabelo de Alta Velocidade Secador de Cabelo Profissional 1500W Alta Velocida de 2Minutos Secagem Rápid",
-"loja": "Shopee",
-"preco": 199.0,
-"pagina": "https://kiachados.com.br/?q=SHP-104"
 },
 {
 "codigo": "SHP-226",
