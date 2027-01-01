@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 02:19",
+"gerado_em": "01/01/2027 02:59",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -1186,14 +1186,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-069"
 },
 {
-"codigo": "MLV-070",
-"id": "",
-"titulo": "Kit 4 cuecas boxer Lupo algodão",
-"loja": "Mercado Livre",
-"preco": 78.99,
-"pagina": "https://kiachados.com.br/?q=MLV-070"
-},
-{
 "codigo": "MLV-071",
 "id": "",
 "titulo": "Desodorante Corporal Natura Essencial Floral Feminino 100ml",
@@ -1570,19 +1562,11 @@
 "pagina": "https://kiachados.com.br/?q=PLS-196"
 },
 {
-"codigo": "SHP-008",
-"id": "shopee:43333994403",
-"titulo": "Kit 10 Calcinhas DelRio Biquíni Cotton Algodão Cintura Média Confortável Feminina",
-"loja": "Shopee",
-"preco": 120.99,
-"pagina": "https://kiachados.com.br/?q=SHP-008"
-},
-{
 "codigo": "SHP-015",
 "id": "shopee:23098766321",
 "titulo": "Conjunto Moletom Bebe Menina Escolha Seu Modelo, com Estampas Fofas e Conforto Infantil Bebê Feminino Frio Inverno. l16",
 "loja": "Shopee",
-"preco": 29.9,
+"preco": 29.88,
 "pagina": "https://kiachados.com.br/?q=SHP-015"
 },
 {
@@ -1734,7 +1718,7 @@
 "id": "shopee:9312570220",
 "titulo": "L-Glutamina Suplemento Nutricional 100% Pura e Importada - Soldiers Nutrition Aminoácido Recuperação Muscular",
 "loja": "Shopee",
-"preco": 49.9,
+"preco": 45.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2758"
 },
 {
