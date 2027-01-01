@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 16:18",
+"gerado_em": "01/01/2027 16:58",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -144,14 +144,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-175",
-"id": "",
-"titulo": "Tapete para Banho Buba, Fundo do Mar",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-175"
 },
 {
 "codigo": "AMZ-177",
@@ -586,6 +578,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-813"
 },
 {
+"codigo": "CEA-15912",
+"id": "",
+"titulo": "Pijama Short Doll Feminino Listrado Verde C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=CEA-15912"
+},
+{
 "codigo": "CEA-16101",
 "id": "",
 "titulo": "Camisola Feminina Alça Fina com Renda Preta C&A (PP ao GG)",
@@ -904,6 +904,14 @@
 "loja": "Insider",
 "preco": 59.0,
 "pagina": "https://kiachados.com.br/?q=INS-377"
+},
+{
+"codigo": "INS-380",
+"id": "rak:50056:calcinha-minimal",
+"titulo": "Calcinha Fio Minimal",
+"loja": "Insider",
+"preco": 49.0,
+"pagina": "https://kiachados.com.br/?q=INS-380"
 },
 {
 "codigo": "INS-381",
@@ -1530,14 +1538,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-226"
 },
 {
-"codigo": "SHP-228",
-"id": "shopee:58259714025",
-"titulo": "Corretivo Natura Una Cobertura Extrema 24h",
-"loja": "Shopee",
-"preco": 40.26,
-"pagina": "https://kiachados.com.br/?q=SHP-228"
-},
-{
 "codigo": "SHP-247",
 "id": "shopee:20698330242",
 "titulo": "BATOM LABIAL LIQUIDO OBSIDIAN OCL03 - RUBY ROSE HB7100",
@@ -1630,7 +1630,7 @@
 "id": "shopee:22691297138",
 "titulo": "[OFFICIAL] SKIN1004 madagascar centella ampoule 30ml,55ml,100ml,120ml",
 "loja": "Shopee",
-"preco": 47.98,
+"preco": 47.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2101"
 },
 {
@@ -1816,6 +1816,14 @@
 "loja": "Shopee",
 "preco": 48.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2925"
+},
+{
+"codigo": "SHP-2927",
+"id": "shopee:45414966651",
+"titulo": "Body Splash Avon Aquavibe Abacaxi e Jasmin 300ml",
+"loja": "Shopee",
+"preco": 27.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2927"
 },
 {
 "codigo": "SMP-117",
