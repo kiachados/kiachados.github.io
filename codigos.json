@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 21:40",
+"gerado_em": "31/12/2026 22:21",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -570,6 +570,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-260"
 },
 {
+"codigo": "BRA-261",
+"id": "rak:54095:487",
+"titulo": "KIT Shampoo + Condicionador + Máscara Blonde Oil Braé by Ana Paula Siebert",
+"loja": "Braé",
+"preco": 199.9,
+"pagina": "https://kiachados.com.br/?q=BRA-261"
+},
+{
 "codigo": "BRN-002",
 "id": "lomadee:24e709ab:994242225",
 "titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
@@ -784,14 +792,6 @@
 "loja": "Candide",
 "preco": 59.99,
 "pagina": "https://kiachados.com.br/?q=CND-004"
-},
-{
-"codigo": "CND-493",
-"id": "catalogo:www.candide.com.br:1369",
-"titulo": "Treasure X - Dino Gold Mp",
-"loja": "Candide",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=CND-493"
 },
 {
 "codigo": "CND-494",
@@ -1024,6 +1024,14 @@
 "loja": "Malwee",
 "preco": 85.0,
 "pagina": "https://kiachados.com.br/?q=MLW-003"
+},
+{
+"codigo": "MLW-011",
+"id": "lomadee:c364d4e3:69951",
+"titulo": "Pijama Curto Infantil Menino Camiseta Malha Botonê Malwee Kids",
+"loja": "Malwee",
+"preco": 55.9,
+"pagina": "https://kiachados.com.br/?q=MLW-011"
 },
 {
 "codigo": "MLW-272",
@@ -1418,6 +1426,14 @@
 "pagina": "https://kiachados.com.br/?q=MRN-662"
 },
 {
+"codigo": "MRN-663",
+"id": "catalogo:www.morenarosa.com.br:15655",
+"titulo": "Calça Morena Rosa Boot Cut Média Marrom",
+"loja": "Morena Rosa",
+"preco": 499.95,
+"pagina": "https://kiachados.com.br/?q=MRN-663"
+},
+{
 "codigo": "NKE-011",
 "id": "awin:nike:IQ9757001",
 "titulo": "Tênis Nike Court Vision Low Suede Feminino - branco",
@@ -1568,14 +1584,6 @@
 "loja": "Osklen",
 "preco": 267.0,
 "pagina": "https://kiachados.com.br/?q=OSK-014"
-},
-{
-"codigo": "OSK-019",
-"id": "rak:53785:88612",
-"titulo": "Regata mixed fabrics - azul",
-"loja": "Osklen",
-"preco": 267.0,
-"pagina": "https://kiachados.com.br/?q=OSK-019"
 },
 {
 "codigo": "OSK-026",
@@ -1802,14 +1810,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-586"
 },
 {
-"codigo": "SHP-672",
-"id": "shopee:23498896392",
-"titulo": "Chinelo Havaianas Slim Square Glitter Contour",
-"loja": "Shopee",
-"preco": 59.5,
-"pagina": "https://kiachados.com.br/?q=SHP-672"
-},
-{
 "codigo": "SHP-1800",
 "id": "shopee:19697676039",
 "titulo": "Creatina Monohidratada 100% Pura 120 Cápsulas Dark Lab - Creatina Pura em Cápsula",
@@ -2016,6 +2016,14 @@
 "loja": "Shopee",
 "preco": 147.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2890"
+},
+{
+"codigo": "SHP-2895",
+"id": "shopee:23192980932",
+"titulo": "Kit Sabonete Barra Dove Karite E Baunilha 90g Com 6 Unidades",
+"loja": "Shopee",
+"preco": 27.69,
+"pagina": "https://kiachados.com.br/?q=SHP-2895"
 },
 {
 "codigo": "SMP-114",
