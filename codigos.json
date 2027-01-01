@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 07:51",
+"gerado_em": "01/01/2027 08:25",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -378,6 +378,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-191"
 },
 {
+"codigo": "AMZ-192",
+"id": "",
+"titulo": "Beeps Shampoo 2 em 1 500ml para Cães e Gatos",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-192"
+},
+{
 "codigo": "ARN-013",
 "id": "awin:40352632385",
 "titulo": "Liquidificador Arno Power Max Autolock 1400 Chumbo LN82",
@@ -488,6 +496,14 @@
 "loja": "Braé",
 "preco": 269.9,
 "pagina": "https://kiachados.com.br/?q=BRA-014"
+},
+{
+"codigo": "BRA-015",
+"id": "rak:54095:482",
+"titulo": "KIT Completo Intense Repair Braé by Ana Paula Siebert",
+"loja": "Braé",
+"preco": 299.9,
+"pagina": "https://kiachados.com.br/?q=BRA-015"
 },
 {
 "codigo": "BRA-016",
@@ -970,12 +986,12 @@
 "pagina": "https://kiachados.com.br/?q=MLW-003"
 },
 {
-"codigo": "MLW-011",
-"id": "lomadee:c364d4e3:69951",
+"codigo": "MLW-260",
+"id": "lomadee:c364d4e3:69947",
 "titulo": "Pijama Curto Infantil Menino Camiseta Malha Botonê Malwee Kids",
 "loja": "Malwee",
 "preco": 55.9,
-"pagina": "https://kiachados.com.br/?q=MLW-011"
+"pagina": "https://kiachados.com.br/?q=MLW-260"
 },
 {
 "codigo": "MLW-272",
