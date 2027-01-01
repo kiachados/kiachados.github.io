@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 05:20",
+"gerado_em": "01/01/2027 07:11",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -1234,14 +1234,6 @@
 "pagina": "https://kiachados.com.br/?q=MRN-596"
 },
 {
-"codigo": "MRN-601",
-"id": "catalogo:www.morenarosa.com.br:16079",
-"titulo": "Saia Morena Rosa Reta Alta Curta Bordo",
-"loja": "Morena Rosa",
-"preco": 549.95,
-"pagina": "https://kiachados.com.br/?q=MRN-601"
-},
-{
 "codigo": "MRN-623",
 "id": "catalogo:www.morenarosa.com.br:10492",
 "titulo": "Camisa Morena Rosa Manga Longa Composê De Tecidos Preto",
@@ -1768,14 +1760,6 @@
 "loja": "Shopee",
 "preco": 73.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2881"
-},
-{
-"codigo": "SHP-2887",
-"id": "shopee:19256369292",
-"titulo": "Creme para Pentear SOS Cachos Coco Tratamento Profundo Salon Line 1kg",
-"loja": "Shopee",
-"preco": 27.93,
-"pagina": "https://kiachados.com.br/?q=SHP-2887"
 },
 {
 "codigo": "SHP-2888",
