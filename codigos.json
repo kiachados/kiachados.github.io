@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 03:39",
+"gerado_em": "01/01/2027 04:10",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -408,14 +408,6 @@
 "loja": "Braé",
 "preco": 69.9,
 "pagina": "https://kiachados.com.br/?q=BRA-002"
-},
-{
-"codigo": "BRA-003",
-"id": "rak:54095:212",
-"titulo": "Kit Cachos Brilho Intenso - Go Curly Shampoo, Condicionador, Gelatina e Creme",
-"loja": "Braé",
-"preco": 169.9,
-"pagina": "https://kiachados.com.br/?q=BRA-003"
 },
 {
 "codigo": "BRA-004",
@@ -1272,14 +1264,6 @@
 "loja": "Morena Rosa",
 "preco": 549.95,
 "pagina": "https://kiachados.com.br/?q=MRN-624"
-},
-{
-"codigo": "MRN-628",
-"id": "catalogo:www.morenarosa.com.br:15630",
-"titulo": "Calça Morena Rosa Reta Alta Preto",
-"loja": "Morena Rosa",
-"preco": 434.95,
-"pagina": "https://kiachados.com.br/?q=MRN-628"
 },
 {
 "codigo": "MRN-649",
