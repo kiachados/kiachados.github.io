@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 15:38",
+"gerado_em": "01/01/2027 16:18",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -8,6 +8,14 @@
 "loja": "Adidas",
 "preco": 249.99,
 "pagina": "https://kiachados.com.br/?q=ADD-349"
+},
+{
+"codigo": "ADD-412",
+"id": "awin:adidas:KB9606",
+"titulo": "Camiseta Terrex Mountain Estampada Mulher adidas",
+"loja": "Adidas",
+"preco": 139.99,
+"pagina": "https://kiachados.com.br/?q=ADD-412"
 },
 {
 "codigo": "ADD-631",
@@ -74,14 +82,6 @@
 "pagina": "https://kiachados.com.br/?q=ADD-3639"
 },
 {
-"codigo": "ADD-3649",
-"id": "awin:adidas:KE0073",
-"titulo": "Shorts Firebird Loose Mulher adidas",
-"loja": "Adidas",
-"preco": 299.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3649"
-},
-{
 "codigo": "ADD-3870",
 "id": "awin:adidas:JQ4775",
 "titulo": "Tênis Taekwondo Mulher adidas",
@@ -144,14 +144,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-174",
-"id": "",
-"titulo": "Bloco Espiralado XL A5 300g/m², Canson, Aquarelle, 20 Folhas",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-174"
 },
 {
 "codigo": "AMZ-175",
@@ -304,6 +296,14 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-194"
+},
+{
+"codigo": "AMZ-195",
+"id": "",
+"titulo": "Mise en Scène - Perfect Serum Tratamento Máscara 330ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-195"
 },
 {
 "codigo": "ARN-013",
@@ -634,14 +634,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-16202"
 },
 {
-"codigo": "CEA-16203",
-"id": "awin:cea:315d1ec2815ec6",
-"titulo": "Macacão feminino de sarja halterneck off white",
-"loja": "C&A",
-"preco": 99.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16203"
-},
-{
 "codigo": "CEA-16218",
 "id": "",
 "titulo": "Vestido Midi Corset Vermelho C&A",
@@ -730,6 +722,14 @@
 "pagina": "https://kiachados.com.br/?q=CNT-035"
 },
 {
+"codigo": "CNT-036",
+"id": "catalogo:www.continentalbrasil.com.br:2010316",
+"titulo": "Torre de Cocção com Micro-ondas de Embutir 27L Preto (MC2EP) + Forno de Embutir Elétrico 80L (OC8EM) Continental",
+"loja": "Continental",
+"preco": 2149.0,
+"pagina": "https://kiachados.com.br/?q=CNT-036"
+},
+{
 "codigo": "CTT-031",
 "id": "rak:47675:2061515-03",
 "titulo": "Calça - Luca Ponte Tailored Pant",
@@ -762,12 +762,12 @@
 "pagina": "https://kiachados.com.br/?q=FOM-147"
 },
 {
-"codigo": "FNK-311",
-"id": "catalogo:www.funko.com.br:1517",
-"titulo": "Boneco Funko Pop! Gasparzinho 30 anos - Gasparzinho Chef",
-"loja": "FUNKO",
-"preco": 99.99,
-"pagina": "https://kiachados.com.br/?q=FNK-311"
+"codigo": "FOM-148",
+"id": "catalogo:www.fom.com.br:94",
+"titulo": "Bichinho Gata Bisteca Rosa Jubilee",
+"loja": "FOM",
+"preco": 168.0,
+"pagina": "https://kiachados.com.br/?q=FOM-148"
 },
 {
 "codigo": "FNK-314",
@@ -906,6 +906,14 @@
 "pagina": "https://kiachados.com.br/?q=INS-377"
 },
 {
+"codigo": "INS-381",
+"id": "rak:50056:tech-t-shirt®-camiseta-gola-v-cores-selecionadas",
+"titulo": "Tech T-Shirt Camiseta Gola V - Cores Selecionadas",
+"loja": "Insider",
+"preco": 99.0,
+"pagina": "https://kiachados.com.br/?q=INS-381"
+},
+{
 "codigo": "KDY-655",
 "id": "catalogo:www.kidy.com.br:9310876795109",
 "titulo": "Kit Sandália Infantil Menina Kidy Fly Nude + Livro Bob Goods",
@@ -968,14 +976,6 @@
 "loja": "Malwee",
 "preco": 59.9,
 "pagina": "https://kiachados.com.br/?q=MLW-272"
-},
-{
-"codigo": "MLV-040",
-"id": "",
-"titulo": "Cafeteira Arno New Element CFNE",
-"loja": "Mercado Livre",
-"preco": 299.0,
-"pagina": "https://kiachados.com.br/?q=MLV-040"
 },
 {
 "codigo": "MLV-045",
@@ -1282,6 +1282,14 @@
 "pagina": "https://kiachados.com.br/?q=NKE-4711"
 },
 {
+"codigo": "NKE-4712",
+"id": "awin:nike:IV5531100",
+"titulo": "Tênis Nike Court Vision Low Feminino - branco",
+"loja": "Nike",
+"preco": 452.62,
+"pagina": "https://kiachados.com.br/?q=NKE-4712"
+},
+{
 "codigo": "OCN-364",
 "id": "catalogo:www.oceane.com.br:162301",
 "titulo": "Caneta Delineadora Rosa - Flash Color Pen Neon Pink 4you 1,2ml",
@@ -1354,14 +1362,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-012"
 },
 {
-"codigo": "OSK-014",
-"id": "rak:53785:89577",
-"titulo": "Short knot blue - azul",
-"loja": "Osklen",
-"preco": 267.0,
-"pagina": "https://kiachados.com.br/?q=OSK-014"
-},
-{
 "codigo": "OSK-063",
 "id": "rak:53785:85955",
 "titulo": "Camisa garden tile mc - amarelo",
@@ -1376,6 +1376,14 @@
 "loja": "Osklen",
 "preco": 327.0,
 "pagina": "https://kiachados.com.br/?q=OSK-067"
+},
+{
+"codigo": "OSK-088",
+"id": "rak:53785:85951",
+"titulo": "Camisa double palmeira mc - marrom",
+"loja": "Osklen",
+"preco": 647.0,
+"pagina": "https://kiachados.com.br/?q=OSK-088"
 },
 {
 "codigo": "OSK-103",
@@ -1424,22 +1432,6 @@
 "loja": "Polishop",
 "preco": 1199.0,
 "pagina": "https://kiachados.com.br/?q=PLS-093"
-},
-{
-"codigo": "PLS-194",
-"id": "awin:47328160151",
-"titulo": "Modelador Corporal Feminino - Regata Fitnow Polishop - T-Shirt - Outlet | Preto - G",
-"loja": "Polishop",
-"preco": 71.88,
-"pagina": "https://kiachados.com.br/?q=PLS-194"
-},
-{
-"codigo": "PLS-195",
-"id": "awin:47328160152",
-"titulo": "Aplique de Cabelo - Secret Extensions - Polishop - Outlet | Castanho Médio",
-"loja": "Polishop",
-"preco": 55.98,
-"pagina": "https://kiachados.com.br/?q=PLS-195"
 },
 {
 "codigo": "PLS-196",
@@ -1656,14 +1648,6 @@
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2511"
-},
-{
-"codigo": "SHP-2528",
-"id": "shopee:25834703616",
-"titulo": "Missha Blush Algodão 8 Cores/Contorno 5 4g",
-"loja": "Shopee",
-"preco": 26.98,
-"pagina": "https://kiachados.com.br/?q=SHP-2528"
 },
 {
 "codigo": "SHP-2529",
@@ -1896,6 +1880,14 @@
 "loja": "Toymania",
 "preco": 16.99,
 "pagina": "https://kiachados.com.br/?q=TYM-668"
+},
+{
+"codigo": "TYM-669",
+"id": "catalogo:www.toymania.com.br:75582",
+"titulo": "Disney Lilo & Stitch Pelúcia Stitch Baby 25 cm - Fun Divirta-se",
+"loja": "Toymania",
+"preco": 69.99,
+"pagina": "https://kiachados.com.br/?q=TYM-669"
 },
 {
 "codigo": "UVL-310",
