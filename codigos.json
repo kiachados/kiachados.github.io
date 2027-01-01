@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 01:49",
+"gerado_em": "01/01/2027 02:19",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -144,14 +144,6 @@
 "loja": "Adidas",
 "preco": 199.99,
 "pagina": "https://kiachados.com.br/?q=ADD-4483"
-},
-{
-"codigo": "AMK-014",
-"id": "lomadee:2e12febc:492",
-"titulo": "Duo Fragrâncias Affection - Insp. Love Speel",
-"loja": "Amakha Paris",
-"preco": 57.85,
-"pagina": "https://kiachados.com.br/?q=AMK-014"
 },
 {
 "codigo": "AMZ-028",
@@ -1312,14 +1304,6 @@
 "loja": "Morena Rosa",
 "preco": 499.95,
 "pagina": "https://kiachados.com.br/?q=MRN-649"
-},
-{
-"codigo": "MRN-656",
-"id": "catalogo:www.morenarosa.com.br:15626",
-"titulo": "Vestido Morena Rosa Solto Decote Careca Manga Longa Midi Preto",
-"loja": "Morena Rosa",
-"preco": 499.95,
-"pagina": "https://kiachados.com.br/?q=MRN-656"
 },
 {
 "codigo": "MRN-657",
