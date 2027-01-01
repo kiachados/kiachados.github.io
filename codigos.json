@@ -1,5 +1,5 @@
 {
-"gerado_em": "31/12/2026 20:30",
+"gerado_em": "31/12/2026 21:01",
 "produtos": [
 {
 "codigo": "ADD-631",
@@ -218,22 +218,6 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
 },
 {
-"codigo": "AMZ-161",
-"id": "",
-"titulo": "Limpador Facial Round Lab 1025 Dokdo, pH Baixo, 5,07 fl oz",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-161"
-},
-{
-"codigo": "AMZ-162",
-"id": "",
-"titulo": "Leite Pó Instantâneo Integral Ninho Lata 380g",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-162"
-},
-{
 "codigo": "AMZ-163",
 "id": "",
 "titulo": "EUDORA Niina Secrets Corretivo Perfect Match Cor 05 10Ml",
@@ -418,6 +402,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-186"
 },
 {
+"codigo": "AMZ-187",
+"id": "",
+"titulo": "Tapete para Banho Buba, Dino, Colorido",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-187"
+},
+{
 "codigo": "ARN-001",
 "id": "awin:40352632332",
 "titulo": "Sanduicheira Arno Compacta com Placas Antiaderentes SACB",
@@ -456,6 +448,14 @@
 "loja": "Braé",
 "preco": 209.9,
 "pagina": "https://kiachados.com.br/?q=BRA-001"
+},
+{
+"codigo": "BRA-002",
+"id": "rak:54095:10",
+"titulo": "Divine - Ten in One Leave in Anti-frizz 200g",
+"loja": "Braé",
+"preco": 69.9,
+"pagina": "https://kiachados.com.br/?q=BRA-002"
 },
 {
 "codigo": "BRA-003",
@@ -570,6 +570,14 @@
 "pagina": "https://kiachados.com.br/?q=BRA-259"
 },
 {
+"codigo": "BRA-260",
+"id": "rak:54095:494",
+"titulo": "KIT Máscara + Ampola Blonde Oil Braé by Ana Paula Siebert",
+"loja": "Braé",
+"preco": 109.9,
+"pagina": "https://kiachados.com.br/?q=BRA-260"
+},
+{
 "codigo": "BRN-002",
 "id": "lomadee:24e709ab:994242225",
 "titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
@@ -624,6 +632,14 @@
 "loja": "C&A",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=CEA-579"
+},
+{
+"codigo": "CEA-591",
+"id": "awin:cea:dae7bb1f01437c",
+"titulo": "Blusa halterneck feminina com babados texturizada azul",
+"loja": "C&A",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=CEA-591"
 },
 {
 "codigo": "CEA-618",
@@ -896,6 +912,14 @@
 "loja": "FUNKO",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=FNK-323"
+},
+{
+"codigo": "FNK-324",
+"id": "catalogo:www.funko.com.br:736",
+"titulo": "Boneco Funko Pop! Beavis e Butt-Head Detonam - Butt-Head",
+"loja": "FUNKO",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=FNK-324"
 },
 {
 "codigo": "INS-279",
@@ -1578,6 +1602,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-103"
 },
 {
+"codigo": "OSK-933",
+"id": "rak:53785:83001",
+"titulo": "Vestido washed touch - vinho",
+"loja": "Osklen",
+"preco": 497.0,
+"pagina": "https://kiachados.com.br/?q=OSK-933"
+},
+{
 "codigo": "OSK-1124",
 "id": "rak:53785:85644",
 "titulo": "Camisa cotton linen lace ml - natural",
@@ -1602,19 +1634,19 @@
 "pagina": "https://kiachados.com.br/?q=OSK-1149"
 },
 {
-"codigo": "OSK-1157",
-"id": "rak:53785:88367",
-"titulo": "Short tela coqueiro - off white",
-"loja": "Osklen",
-"preco": 267.0,
-"pagina": "https://kiachados.com.br/?q=OSK-1157"
+"codigo": "PLS-093",
+"id": "awin:46850904208",
+"titulo": "Chapa e Grill Elétrica ichef Smart Touch | 220V",
+"loja": "Polishop",
+"preco": 1199.0,
+"pagina": "https://kiachados.com.br/?q=PLS-093"
 },
 {
 "codigo": "PLS-194",
 "id": "awin:47328160151",
 "titulo": "Modelador Corporal Feminino - Regata Fitnow Polishop - T-Shirt - Outlet | Preto - G",
 "loja": "Polishop",
-"preco": 59.9,
+"preco": 71.88,
 "pagina": "https://kiachados.com.br/?q=PLS-194"
 },
 {
@@ -1866,14 +1898,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2620"
 },
 {
-"codigo": "SHP-2739",
-"id": "shopee:58209720137",
-"titulo": "Body Splash Natura Tododia Acerola e Hibisco 200ml",
-"loja": "Shopee",
-"preco": 49.9,
-"pagina": "https://kiachados.com.br/?q=SHP-2739"
-},
-{
 "codigo": "SHP-2758",
 "id": "shopee:9312570220",
 "titulo": "L-Glutamina Suplemento Nutricional 100% Pura e Importada - Soldiers Nutrition Aminoácido Recuperação Muscular",
@@ -1992,6 +2016,14 @@
 "loja": "Shopee",
 "preco": 18.9,
 "pagina": "https://kiachados.com.br/?q=SHP-2888"
+},
+{
+"codigo": "SHP-2890",
+"id": "shopee:53364113596",
+"titulo": "Tênis Mormaii Urban Pulse Masculino Casual Urbano Confortável Para Dia a Dia",
+"loja": "Shopee",
+"preco": 147.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2890"
 },
 {
 "codigo": "SMP-114",
