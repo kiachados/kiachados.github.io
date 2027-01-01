@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 16:58",
+"gerado_em": "01/01/2027 17:38",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -72,6 +72,14 @@
 "loja": "Adidas",
 "preco": 549.99,
 "pagina": "https://kiachados.com.br/?q=ADD-3610"
+},
+{
+"codigo": "ADD-3633",
+"id": "awin:adidas:JX7340",
+"titulo": "Calça Designed For Training Warm-up Mulher adidas",
+"loja": "Adidas",
+"preco": 279.99,
+"pagina": "https://kiachados.com.br/?q=ADD-3633"
 },
 {
 "codigo": "ADD-3639",
@@ -482,6 +490,14 @@
 "pagina": "https://kiachados.com.br/?q=BRN-420"
 },
 {
+"codigo": "CEA-054",
+"id": "awin:cea:37257b6cad83eb",
+"titulo": "Vestido curto de laise plus size - vermelho",
+"loja": "C&A",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=CEA-054"
+},
+{
 "codigo": "CEA-427",
 "id": "awin:cea:4d590e67c70446",
 "titulo": "Blazer feminino com linho decote redondo bege",
@@ -586,14 +602,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-15912"
 },
 {
-"codigo": "CEA-16101",
-"id": "",
-"titulo": "Camisola Feminina Alça Fina com Renda Preta C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 59.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16101"
-},
-{
 "codigo": "CEA-16118",
 "id": "",
 "titulo": "Vestido Midi Feminino de Cetim com Alças Finas Off White C&A (PP ao GG)",
@@ -616,14 +624,6 @@
 "loja": "C&A",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16149"
-},
-{
-"codigo": "CEA-16201",
-"id": "",
-"titulo": "Camisola Feminina Alça Fina com Renda Rosa C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 49.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16201"
 },
 {
 "codigo": "CEA-16202",
@@ -760,14 +760,6 @@
 "loja": "FOM",
 "preco": 1299.9,
 "pagina": "https://kiachados.com.br/?q=FOM-147"
-},
-{
-"codigo": "FOM-148",
-"id": "catalogo:www.fom.com.br:94",
-"titulo": "Bichinho Gata Bisteca Rosa Jubilee",
-"loja": "FOM",
-"preco": 168.0,
-"pagina": "https://kiachados.com.br/?q=FOM-148"
 },
 {
 "codigo": "FNK-314",
