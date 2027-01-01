@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 19:29",
+"gerado_em": "01/01/2027 20:10",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -506,14 +506,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-591"
 },
 {
-"codigo": "CEA-618",
-"id": "awin:cea:f2f94ecc627739",
-"titulo": "Vestido curto feminino acetinado alça com strass e fenda preto",
-"loja": "C&A",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=CEA-618"
-},
-{
 "codigo": "CEA-643",
 "id": "awin:cea:404cff54b60575",
 "titulo": "Vestido longo feminino com decote v e amarração azul",
@@ -930,6 +922,14 @@
 "pagina": "https://kiachados.com.br/?q=LRS-009"
 },
 {
+"codigo": "LRS-010",
+"id": "awin:lauri:7105298937c3ca",
+"titulo": "Tênis Asics Gel-Nimbus 28 Feminino Preto 37",
+"loja": "Lauri Esportes",
+"preco": 999.0,
+"pagina": "https://kiachados.com.br/?q=LRS-010"
+},
+{
 "codigo": "MLW-003",
 "id": "lomadee:c364d4e3:70016",
 "titulo": "Pijama Curto Feminino Blusa Estampada Em Viscose Stretch",
@@ -968,14 +968,6 @@
 "loja": "Malwee",
 "preco": 59.9,
 "pagina": "https://kiachados.com.br/?q=MLW-272"
-},
-{
-"codigo": "MLV-046",
-"id": "",
-"titulo": "Blush líquido Natura Una Cushion 10ml",
-"loja": "Mercado Livre",
-"preco": 39.95,
-"pagina": "https://kiachados.com.br/?q=MLV-046"
 },
 {
 "codigo": "MLV-049",
@@ -1192,6 +1184,14 @@
 "loja": "Mercado Livre",
 "preco": 37.13,
 "pagina": "https://kiachados.com.br/?q=MLV-083"
+},
+{
+"codigo": "MLV-084",
+"id": "",
+"titulo": "Garnier Hidratante Facial Antissinais Com Colágeno, Niacinamida E Vitamina C, Aumenta A Firmeza E Elasticidade Da Pele, 48h De Hidratação Garnier 85g",
+"loja": "Mercado Livre",
+"preco": 29.11,
+"pagina": "https://kiachados.com.br/?q=MLV-084"
 },
 {
 "codigo": "MRN-623",
@@ -1512,6 +1512,14 @@
 "loja": "Shopee",
 "preco": 78.9,
 "pagina": "https://kiachados.com.br/?q=SHP-016"
+},
+{
+"codigo": "SHP-021",
+"id": "shopee:58266186263",
+"titulo": "CeraVe Facial Loção Hidratante 52ml",
+"loja": "Shopee",
+"preco": 81.99,
+"pagina": "https://kiachados.com.br/?q=SHP-021"
 },
 {
 "codigo": "SHP-023",
@@ -1864,6 +1872,14 @@
 "loja": "Simple Organic",
 "preco": 59.0,
 "pagina": "https://kiachados.com.br/?q=SMP-119"
+},
+{
+"codigo": "SMP-120",
+"id": "catalogo:simpleorganic.com.br:10434502164642",
+"titulo": "Duo Pele Oleosa Gel de Limpeza + Hidratante",
+"loja": "Simple Organic",
+"preco": 59.0,
+"pagina": "https://kiachados.com.br/?q=SMP-120"
 },
 {
 "codigo": "SFN-235",
