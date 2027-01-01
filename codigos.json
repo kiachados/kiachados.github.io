@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 17:38",
+"gerado_em": "01/01/2027 18:09",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -442,14 +442,6 @@
 "pagina": "https://kiachados.com.br/?q=BRA-016"
 },
 {
-"codigo": "BRA-259",
-"id": "rak:54095:193",
-"titulo": "Essential - Máscara de Hidratação e Reparação 500g",
-"loja": "Braé",
-"preco": 119.9,
-"pagina": "https://kiachados.com.br/?q=BRA-259"
-},
-{
 "codigo": "BRA-260",
 "id": "rak:54095:494",
 "titulo": "KIT Máscara + Ampola Blonde Oil Braé by Ana Paula Siebert",
@@ -600,6 +592,14 @@
 "loja": "C&A",
 "preco": 59.99,
 "pagina": "https://kiachados.com.br/?q=CEA-15912"
+},
+{
+"codigo": "CEA-15961",
+"id": "",
+"titulo": "Camisola Feminina Alça Fina com Renda Azul C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=CEA-15961"
 },
 {
 "codigo": "CEA-16118",
@@ -1834,6 +1834,14 @@
 "pagina": "https://kiachados.com.br/?q=SMP-118"
 },
 {
+"codigo": "SMP-119",
+"id": "catalogo:simpleorganic.com.br:10434502262946",
+"titulo": "Duo Pele Sensível Limpeza Suave + Hidratante Multirreparador",
+"loja": "Simple Organic",
+"preco": 59.0,
+"pagina": "https://kiachados.com.br/?q=SMP-119"
+},
+{
 "codigo": "SFN-235",
 "id": "catalogo:sofanacaixa.com.br:15860112851310",
 "titulo": "Sofá Cama Bloom Tecido Boucle Azul Claro - Sofá na Caixa",
@@ -1904,6 +1912,14 @@
 "loja": "UVLine",
 "preco": 294.9,
 "pagina": "https://kiachados.com.br/?q=UVL-311"
+},
+{
+"codigo": "UVL-312",
+"id": "catalogo:www.uvline.com.br:8064317194315",
+"titulo": "Jaqueta UVLINE New Corta Vento Bag ML Masculino",
+"loja": "UVLine",
+"preco": 339.9,
+"pagina": "https://kiachados.com.br/?q=UVL-312"
 }
 ]
 }
