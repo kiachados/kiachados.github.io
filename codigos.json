@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 23:50",
+"gerado_em": "02/01/2027 00:27",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -154,6 +154,14 @@
 "pagina": "https://kiachados.com.br/?q=ADD-4483"
 },
 {
+"codigo": "AMK-024",
+"id": "lomadee:2e12febc:459",
+"titulo": "Duo Fragrâncias 521 Vip Rose - Insp 212 Vip Rosé",
+"loja": "Amakha Paris",
+"preco": 64.94,
+"pagina": "https://kiachados.com.br/?q=AMK-024"
+},
+{
 "codigo": "AMZ-028",
 "id": "manual:f1aef4b79c1f6296",
 "titulo": "Protetor Solar Beauty of Joseon Matte Sun Stick FPS50+ 18g",
@@ -168,14 +176,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-182",
-"id": "",
-"titulo": "Meu primeiro caderno de atividades",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-182"
 },
 {
 "codigo": "AMZ-183",
@@ -922,6 +922,14 @@
 "pagina": "https://kiachados.com.br/?q=KDY-656"
 },
 {
+"codigo": "KDY-657",
+"id": "catalogo:www.kidy.com.br:9310419615973",
+"titulo": "Tênis RK 70 Kidy Preto",
+"loja": "Kidy Calçados",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=KDY-657"
+},
+{
 "codigo": "LRS-009",
 "id": "awin:lauri:0cefeacdec0491",
 "titulo": "Tênis Asics Gel-Nimbus 28 Feminino Roxo 35",
@@ -992,14 +1000,6 @@
 "loja": "Malwee",
 "preco": 42.0,
 "pagina": "https://kiachados.com.br/?q=MLW-289"
-},
-{
-"codigo": "MLV-054",
-"id": "",
-"titulo": "Kit 10 potes herméticos Ponte Lar transparentes 1 litro",
-"loja": "Mercado Livre",
-"preco": 29.9,
-"pagina": "https://kiachados.com.br/?q=MLV-054"
 },
 {
 "codigo": "MLV-055",
@@ -1142,7 +1142,7 @@
 "id": "",
 "titulo": "Brilho Labial Maybelline Lifter Gloss com Ácido Hialurônico Cor Silk para Lábios Volumosos",
 "loja": "Mercado Livre",
-"preco": 64.42,
+"preco": 64.9,
 "pagina": "https://kiachados.com.br/?q=MLV-079"
 },
 {
@@ -1182,7 +1182,7 @@
 "id": "",
 "titulo": "Garnier Hidratante Facial Antissinais Com Colágeno, Niacinamida E Vitamina C, Aumenta A Firmeza E Elasticidade Da Pele, 48h De Hidratação Garnier 85g",
 "loja": "Mercado Livre",
-"preco": 29.11,
+"preco": 29.53,
 "pagina": "https://kiachados.com.br/?q=MLV-084"
 },
 {
@@ -1554,22 +1554,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-434"
 },
 {
-"codigo": "SHP-541",
-"id": "shopee:19999048089",
-"titulo": "Escova Secadora Mondial By Juliette 1300w Es-ju-03 Bivolt",
-"loja": "Shopee",
-"preco": 131.99,
-"pagina": "https://kiachados.com.br/?q=SHP-541"
-},
-{
-"codigo": "SHP-583",
-"id": "shopee:58257250172",
-"titulo": "Principia Kit Hidratação Corporal Dupla c/ Loção Hidratante LH-02 500ml + Creme Hidratante CH-02 454g",
-"loja": "Shopee",
-"preco": 69.99,
-"pagina": "https://kiachados.com.br/?q=SHP-583"
-},
-{
 "codigo": "SHP-1660",
 "id": "shopee:21297420129",
 "titulo": "Shampoo Pantene Bambu 200ml",
@@ -1616,14 +1600,6 @@
 "loja": "Shopee",
 "preco": 28.9,
 "pagina": "https://kiachados.com.br/?q=SHP-1904"
-},
-{
-"codigo": "SHP-2060",
-"id": "shopee:23097899234",
-"titulo": "Tapete Higiênico Slim Pees Para Cães 30 Unidades 50x60cm",
-"loja": "Shopee",
-"preco": 30.9,
-"pagina": "https://kiachados.com.br/?q=SHP-2060"
 },
 {
 "codigo": "SHP-2094",
