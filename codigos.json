@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 09:03",
+"gerado_em": "02/01/2027 09:34",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -546,6 +546,22 @@
 "pagina": "https://kiachados.com.br/?q=CEA-15912"
 },
 {
+"codigo": "CEA-15921",
+"id": "",
+"titulo": "Pijama Short Doll Feminino Xadrez Azul C&A (PP ao GG)",
+"loja": "C&A",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=CEA-15921"
+},
+{
+"codigo": "CEA-15960",
+"id": "",
+"titulo": "Pijama Short Doll Feminino Xadrez Off White C&A (P ao GG)",
+"loja": "C&A",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=CEA-15960"
+},
+{
 "codigo": "CEA-15961",
 "id": "",
 "titulo": "Camisola Feminina Alça Fina com Renda Azul C&A (PP ao GG)",
@@ -1018,6 +1034,14 @@
 "pagina": "https://kiachados.com.br/?q=MLW-289"
 },
 {
+"codigo": "MLW-407",
+"id": "lomadee:c364d4e3:54057",
+"titulo": "Vestido Infantil Evasê Listrado Em Malha Algodão Malwee Kids",
+"loja": "Malwee",
+"preco": 47.9,
+"pagina": "https://kiachados.com.br/?q=MLW-407"
+},
+{
 "codigo": "MLV-055",
 "id": "",
 "titulo": "Carteira mini BellVOLPE couro legítimo marrom",
@@ -1314,6 +1338,14 @@
 "pagina": "https://kiachados.com.br/?q=NKE-449"
 },
 {
+"codigo": "NKE-483",
+"id": "awin:nike:FN3074010",
+"titulo": "Regata Nike One Feminina - preto",
+"loja": "Nike",
+"preco": 206.99,
+"pagina": "https://kiachados.com.br/?q=NKE-483"
+},
+{
 "codigo": "NKE-4711",
 "id": "awin:nike:DQ6013010",
 "titulo": "Legging Nike Zenvy Feminina - preto",
@@ -1568,14 +1600,6 @@
 "loja": "Shopee",
 "preco": 17.98,
 "pagina": "https://kiachados.com.br/?q=SHP-1660"
-},
-{
-"codigo": "SHP-1800",
-"id": "shopee:19697676039",
-"titulo": "Creatina Monohidratada 100% Pura 120 Cápsulas Dark Lab - Creatina Pura em Cápsula",
-"loja": "Shopee",
-"preco": 32.9,
-"pagina": "https://kiachados.com.br/?q=SHP-1800"
 },
 {
 "codigo": "SHP-1801",
