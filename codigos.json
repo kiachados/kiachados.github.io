@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 14:18",
+"gerado_em": "02/01/2027 14:55",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -434,14 +434,6 @@
 "pagina": "https://kiachados.com.br/?q=BRA-262"
 },
 {
-"codigo": "BRN-002",
-"id": "lomadee:24e709ab:994242225",
-"titulo": "Frigideira Brinox Antiaderente Ceramic Life Rainbow Ø22cm 1,2 Litros Grafite",
-"loja": "Brinox",
-"preco": 36.83,
-"pagina": "https://kiachados.com.br/?q=BRN-002"
-},
-{
 "codigo": "BRN-420",
 "id": "lomadee:24e709ab:994242254",
 "titulo": "Frigideira Brinox Naturalle 800ml Ø20cm Champagne",
@@ -664,6 +656,14 @@
 "loja": "Continental",
 "preco": 2149.0,
 "pagina": "https://kiachados.com.br/?q=CNT-036"
+},
+{
+"codigo": "CNT-037",
+"id": "catalogo:www.continentalbrasil.com.br:2003450",
+"titulo": "Forno de Embutir a Gás Continental 80L com TOPLimpaFácil (OC8GM)",
+"loja": "Continental",
+"preco": 1549.0,
+"pagina": "https://kiachados.com.br/?q=CNT-037"
 },
 {
 "codigo": "CTT-031",
@@ -906,22 +906,6 @@
 "pagina": "https://kiachados.com.br/?q=INS-380"
 },
 {
-"codigo": "INS-381",
-"id": "rak:50056:tech-t-shirt®-camiseta-gola-v-cores-selecionadas",
-"titulo": "Tech T-Shirt Camiseta Gola V - Cores Selecionadas",
-"loja": "Insider",
-"preco": 99.0,
-"pagina": "https://kiachados.com.br/?q=INS-381"
-},
-{
-"codigo": "INS-383",
-"id": "rak:50056:regata-feminina-intech-cores-selecionadas",
-"titulo": "Regata Feminina Intech - Cores Selecionadas",
-"loja": "Insider",
-"preco": 99.0,
-"pagina": "https://kiachados.com.br/?q=INS-383"
-},
-{
 "codigo": "INS-384",
 "id": "rak:50056:perfect-body-manga-longa-feminino",
 "titulo": "Perfect Body Manga Longa",
@@ -936,6 +920,14 @@
 "loja": "Insider",
 "preco": 76.0,
 "pagina": "https://kiachados.com.br/?q=INS-392"
+},
+{
+"codigo": "INS-393",
+"id": "rak:50056:tech-t-shirt®-camiseta-manga-longa-masculina-cores-selecionadas",
+"titulo": "Tech T-Shirt Camiseta Manga Longa Masculina - Cores Selecionadas",
+"loja": "Insider",
+"preco": 143.0,
+"pagina": "https://kiachados.com.br/?q=INS-393"
 },
 {
 "codigo": "KBM-1458",
@@ -1002,6 +994,14 @@
 "pagina": "https://kiachados.com.br/?q=MLW-005"
 },
 {
+"codigo": "MLW-015",
+"id": "lomadee:c364d4e3:69973",
+"titulo": "Calça Bebê Unissex Estampa Corrida Em Algodão Malwee Kids",
+"loja": "Malwee",
+"preco": 30.0,
+"pagina": "https://kiachados.com.br/?q=MLW-015"
+},
+{
 "codigo": "MLW-110",
 "id": "lomadee:c364d4e3:59078",
 "titulo": "Vestido Infantil Midi Acinturado Em Viscose Malwee Kids",
@@ -1048,14 +1048,6 @@
 "loja": "Malwee",
 "preco": 47.9,
 "pagina": "https://kiachados.com.br/?q=MLW-407"
-},
-{
-"codigo": "MLV-059",
-"id": "",
-"titulo": "Perfume Yara Tous feminino EDP 100ml",
-"loja": "Mercado Livre",
-"preco": 174.9,
-"pagina": "https://kiachados.com.br/?q=MLV-059"
 },
 {
 "codigo": "MLV-060",
@@ -1474,6 +1466,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-1125"
 },
 {
+"codigo": "OSK-1128",
+"id": "rak:53785:88663",
+"titulo": "Vestido transpasse concha duo - off white",
+"loja": "Osklen",
+"preco": 697.0,
+"pagina": "https://kiachados.com.br/?q=OSK-1128"
+},
+{
 "codigo": "OSK-1149",
 "id": "rak:53785:82998",
 "titulo": "Vestido washed touch - preto",
@@ -1488,6 +1488,14 @@
 "loja": "Polishop",
 "preco": 1199.0,
 "pagina": "https://kiachados.com.br/?q=PLS-093"
+},
+{
+"codigo": "PUM-029",
+"id": "",
+"titulo": "Camiseta Graphic DOWNTOWN Feminina",
+"loja": "Puma",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=PUM-029"
 },
 {
 "codigo": "PUM-043",
@@ -1544,14 +1552,6 @@
 "loja": "Puma",
 "preco": 269.99,
 "pagina": "https://kiachados.com.br/?q=PUM-049"
-},
-{
-"codigo": "SHP-015",
-"id": "shopee:23098766321",
-"titulo": "Conjunto Moletom Bebe Menina Escolha Seu Modelo, com Estampas Fofas e Conforto Infantil Bebê Feminino Frio Inverno. l16",
-"loja": "Shopee",
-"preco": 29.88,
-"pagina": "https://kiachados.com.br/?q=SHP-015"
 },
 {
 "codigo": "SHP-016",
@@ -1992,6 +1992,14 @@
 "loja": "Toymania",
 "preco": 59.99,
 "pagina": "https://kiachados.com.br/?q=TYM-701"
+},
+{
+"codigo": "TYM-702",
+"id": "catalogo:www.toymania.com.br:117797",
+"titulo": "Carro de Controle Remoto Laranja - Brinkzania",
+"loja": "Toymania",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=TYM-702"
 },
 {
 "codigo": "UVL-311",
