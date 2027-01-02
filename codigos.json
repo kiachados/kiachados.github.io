@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 10:34",
+"gerado_em": "02/01/2027 11:04",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -162,6 +162,14 @@
 "pagina": "https://kiachados.com.br/?q=ADD-4483"
 },
 {
+"codigo": "AMK-006",
+"id": "lomadee:2e12febc:419",
+"titulo": "Body Splash D 100ml - Insp. La Vie Est Belle",
+"loja": "Amakha Paris",
+"preco": 34.05,
+"pagina": "https://kiachados.com.br/?q=AMK-006"
+},
+{
 "codigo": "AMK-024",
 "id": "lomadee:2e12febc:459",
 "titulo": "Duo Fragrâncias 521 Vip Rose - Insp 212 Vip Rosé",
@@ -306,6 +314,22 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-197"
 },
 {
+"codigo": "AMZ-198",
+"id": "",
+"titulo": "Risqué Esmalte Cremoso Doce Orgulho 8 Ml",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-198"
+},
+{
+"codigo": "AMZ-199",
+"id": "",
+"titulo": "Limpador Especialista Cif Banheiro Sem Cloro 450 ml Refil Econômico (Embalagem com 3)",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-199"
+},
+{
 "codigo": "ARN-013",
 "id": "awin:40352632385",
 "titulo": "Liquidificador Arno Power Max Autolock 1400 Chumbo LN82",
@@ -344,14 +368,6 @@
 "loja": "Braé",
 "preco": 169.9,
 "pagina": "https://kiachados.com.br/?q=BRA-003"
-},
-{
-"codigo": "BRA-008",
-"id": "rak:54095:218",
-"titulo": "Defense - Shampoo Antiqueda 250ml",
-"loja": "Braé",
-"preco": 49.9,
-"pagina": "https://kiachados.com.br/?q=BRA-008"
 },
 {
 "codigo": "BRA-012",
@@ -1370,14 +1386,6 @@
 "pagina": "https://kiachados.com.br/?q=NKE-4712"
 },
 {
-"codigo": "OCN-364",
-"id": "catalogo:www.oceane.com.br:162301",
-"titulo": "Caneta Delineadora Rosa - Flash Color Pen Neon Pink 4you 1,2ml",
-"loja": "Océane",
-"preco": 29.9,
-"pagina": "https://kiachados.com.br/?q=OCN-364"
-},
-{
 "codigo": "OCN-365",
 "id": "catalogo:www.oceane.com.br:202908",
 "titulo": "Kit Spray Bucal de Menta com Refil Travel (2 Produtos)",
@@ -1578,14 +1586,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-180"
 },
 {
-"codigo": "SHP-226",
-"id": "shopee:58209719846",
-"titulo": "Refil Desodorante Corporal Natura Luna 100ml",
-"loja": "Shopee",
-"preco": 24.9,
-"pagina": "https://kiachados.com.br/?q=SHP-226"
-},
-{
 "codigo": "SHP-250",
 "id": "shopee:21999190719",
 "titulo": "Mixer Britânia Lâminas Pro Maxx 2 em 1 350W BMX360",
@@ -1672,6 +1672,14 @@
 "loja": "Shopee",
 "preco": 82.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2103"
+},
+{
+"codigo": "SHP-2106",
+"id": "shopee:29467661698",
+"titulo": "[OFFICIAL] SKIN1004 Madagascar Centella Poremizing Quick Clay Stick Mask 27g",
+"loja": "Shopee",
+"preco": 98.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2106"
 },
 {
 "codigo": "SHP-2511",
@@ -1944,14 +1952,6 @@
 "loja": "Toymania",
 "preco": 16.99,
 "pagina": "https://kiachados.com.br/?q=TYM-668"
-},
-{
-"codigo": "TYM-669",
-"id": "catalogo:www.toymania.com.br:75582",
-"titulo": "Disney Lilo & Stitch Pelúcia Stitch Baby 25 cm - Fun Divirta-se",
-"loja": "Toymania",
-"preco": 69.99,
-"pagina": "https://kiachados.com.br/?q=TYM-669"
 },
 {
 "codigo": "TYM-700",
