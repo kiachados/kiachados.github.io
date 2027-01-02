@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 02:48",
+"gerado_em": "02/01/2027 03:57",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -352,14 +352,6 @@
 "loja": "Braé",
 "preco": 49.9,
 "pagina": "https://kiachados.com.br/?q=BRA-008"
-},
-{
-"codigo": "BRA-012",
-"id": "rak:54095:45",
-"titulo": "Kit Revival Trio completo",
-"loja": "Braé",
-"preco": 139.9,
-"pagina": "https://kiachados.com.br/?q=BRA-012"
 },
 {
 "codigo": "BRA-013",
@@ -1872,6 +1864,14 @@
 "loja": "Toymania",
 "preco": 39.99,
 "pagina": "https://kiachados.com.br/?q=TYM-645"
+},
+{
+"codigo": "TYM-668",
+"id": "catalogo:www.toymania.com.br:68286",
+"titulo": "Junior Megasaur Dino Comilao Amarelo - Fun Divirta-se",
+"loja": "Toymania",
+"preco": 16.99,
+"pagina": "https://kiachados.com.br/?q=TYM-668"
 },
 {
 "codigo": "TYM-669",
