@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 22:00",
+"gerado_em": "01/01/2027 22:40",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -362,14 +362,6 @@
 "pagina": "https://kiachados.com.br/?q=BRA-009"
 },
 {
-"codigo": "BRA-010",
-"id": "rak:54095:227",
-"titulo": "Glow Shine - Condicionador Brilho Radiante 250ml",
-"loja": "Braé",
-"preco": 39.9,
-"pagina": "https://kiachados.com.br/?q=BRA-010"
-},
-{
 "codigo": "BRA-013",
 "id": "rak:54095:198",
 "titulo": "Kit Essential Shampoo + Condicionador + Máscara",
@@ -392,14 +384,6 @@
 "loja": "Braé",
 "preco": 299.9,
 "pagina": "https://kiachados.com.br/?q=BRA-015"
-},
-{
-"codigo": "BRA-016",
-"id": "rak:54095:13",
-"titulo": "Divine - Máscara Capilar Anti-Frizz 500g",
-"loja": "Braé",
-"preco": 119.9,
-"pagina": "https://kiachados.com.br/?q=BRA-016"
 },
 {
 "codigo": "BRA-259",
@@ -802,6 +786,14 @@
 "pagina": "https://kiachados.com.br/?q=FNK-332"
 },
 {
+"codigo": "FNK-333",
+"id": "catalogo:www.funko.com.br:595",
+"titulo": "Boneco Funko Pop! Premium A Família Addams - Morticia na Cadeira",
+"loja": "FUNKO",
+"preco": 199.99,
+"pagina": "https://kiachados.com.br/?q=FNK-333"
+},
+{
 "codigo": "INS-279",
 "id": "rak:50056:timeless-string-undie",
 "titulo": "Calcinha de Biquíni Timeless String",
@@ -962,12 +954,12 @@
 "pagina": "https://kiachados.com.br/?q=MLW-110"
 },
 {
-"codigo": "MLW-260",
-"id": "lomadee:c364d4e3:69947",
+"codigo": "MLW-258",
+"id": "lomadee:c364d4e3:70001",
 "titulo": "Pijama Curto Infantil Menino Camiseta Malha Botonê Malwee Kids",
 "loja": "Malwee",
 "preco": 55.9,
-"pagina": "https://kiachados.com.br/?q=MLW-260"
+"pagina": "https://kiachados.com.br/?q=MLW-258"
 },
 {
 "codigo": "MLW-264",
@@ -1394,6 +1386,14 @@
 "pagina": "https://kiachados.com.br/?q=OCN-395"
 },
 {
+"codigo": "OSK-003",
+"id": "rak:53785:92575",
+"titulo": "Short pj garden tile - amarelo",
+"loja": "Osklen",
+"preco": 267.0,
+"pagina": "https://kiachados.com.br/?q=OSK-003"
+},
+{
 "codigo": "OSK-009",
 "id": "rak:53785:87027",
 "titulo": "Camisa linen seahorse green mc - verde",
@@ -1664,14 +1664,6 @@
 "loja": "Shopee",
 "preco": 32.88,
 "pagina": "https://kiachados.com.br/?q=SHP-2620"
-},
-{
-"codigo": "SHP-2782",
-"id": "shopee:58212710640",
-"titulo": "Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume, Cor Preto, The Colossal Volum' Express Maybelline NY, 8ml",
-"loja": "Shopee",
-"preco": 44.9,
-"pagina": "https://kiachados.com.br/?q=SHP-2782"
 },
 {
 "codigo": "SHP-2798",
@@ -1952,6 +1944,14 @@
 "loja": "UVLine",
 "preco": 94.9,
 "pagina": "https://kiachados.com.br/?q=UVL-313"
+},
+{
+"codigo": "UVL-314",
+"id": "catalogo:www.uvline.com.br:8079547990091",
+"titulo": "Calça UVLINE Chelsea Masculino",
+"loja": "UVLine",
+"preco": 324.9,
+"pagina": "https://kiachados.com.br/?q=UVL-314"
 }
 ]
 }
