@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 02:09",
+"gerado_em": "02/01/2027 02:48",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -384,6 +384,14 @@
 "loja": "Braé",
 "preco": 299.9,
 "pagina": "https://kiachados.com.br/?q=BRA-015"
+},
+{
+"codigo": "BRA-016",
+"id": "rak:54095:13",
+"titulo": "Divine - Máscara Capilar Anti-Frizz 500g",
+"loja": "Braé",
+"preco": 119.9,
+"pagina": "https://kiachados.com.br/?q=BRA-016"
 },
 {
 "codigo": "BRA-259",
@@ -1478,7 +1486,7 @@
 "id": "shopee:21699552487",
 "titulo": "05 Potes de Vidro Hermético Transparente Tampa Bambu Porta Alimentos",
 "loja": "Shopee",
-"preco": 78.9,
+"preco": 79.9,
 "pagina": "https://kiachados.com.br/?q=SHP-016"
 },
 {
@@ -1864,14 +1872,6 @@
 "loja": "Toymania",
 "preco": 39.99,
 "pagina": "https://kiachados.com.br/?q=TYM-645"
-},
-{
-"codigo": "TYM-668",
-"id": "catalogo:www.toymania.com.br:68286",
-"titulo": "Junior Megasaur Dino Comilao Amarelo - Fun Divirta-se",
-"loja": "Toymania",
-"preco": 16.99,
-"pagina": "https://kiachados.com.br/?q=TYM-668"
 },
 {
 "codigo": "TYM-669",
