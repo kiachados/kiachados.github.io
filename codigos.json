@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 22:40",
+"gerado_em": "01/01/2027 23:15",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -16,6 +16,14 @@
 "loja": "Adidas",
 "preco": 139.99,
 "pagina": "https://kiachados.com.br/?q=ADD-412"
+},
+{
+"codigo": "ADD-439",
+"id": "awin:adidas:KD2899",
+"titulo": "Saia Jeans Três Listras Mulher adidas",
+"loja": "Adidas",
+"preco": 279.99,
+"pagina": "https://kiachados.com.br/?q=ADD-439"
 },
 {
 "codigo": "ADD-631",
@@ -986,14 +994,6 @@
 "pagina": "https://kiachados.com.br/?q=MLW-289"
 },
 {
-"codigo": "MLV-052",
-"id": "",
-"titulo": "Kit gloss labial Fran By Franciny Ehlke Franboesa + Lip Bunny Triple Chocolate",
-"loja": "Mercado Livre",
-"preco": 38.0,
-"pagina": "https://kiachados.com.br/?q=MLV-052"
-},
-{
 "codigo": "MLV-053",
 "id": "",
 "titulo": "Cera depilatória Depil Bella confete mel 1kg",
@@ -1538,6 +1538,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-247"
 },
 {
+"codigo": "SHP-250",
+"id": "shopee:21999190719",
+"titulo": "Mixer Britânia Lâminas Pro Maxx 2 em 1 350W BMX360",
+"loja": "Shopee",
+"preco": 99.9,
+"pagina": "https://kiachados.com.br/?q=SHP-250"
+},
+{
 "codigo": "SHP-427",
 "id": "shopee:57214519785",
 "titulo": "Medicube PDRN Collagen Gua Sha Neck Wrinkle Cream 90g",
@@ -1858,6 +1866,14 @@
 "pagina": "https://kiachados.com.br/?q=SMP-120"
 },
 {
+"codigo": "SMP-121",
+"id": "catalogo:simpleorganic.com.br:10434502951074",
+"titulo": "Kit Tratamento Glass Skin PDRN + Niacinamida + GHK-CU",
+"loja": "Simple Organic",
+"preco": 340.9,
+"pagina": "https://kiachados.com.br/?q=SMP-121"
+},
+{
 "codigo": "SFN-235",
 "id": "catalogo:sofanacaixa.com.br:15860112851310",
 "titulo": "Sofá Cama Bloom Tecido Boucle Azul Claro - Sofá na Caixa",
@@ -1912,14 +1928,6 @@
 "loja": "Toymania",
 "preco": 69.99,
 "pagina": "https://kiachados.com.br/?q=TYM-669"
-},
-{
-"codigo": "UVL-310",
-"id": "catalogo:www.uvline.com.br:8072047394891",
-"titulo": "Camiseta UVLINE Uvlight MC Feminino",
-"loja": "UVLine",
-"preco": 100.0,
-"pagina": "https://kiachados.com.br/?q=UVL-310"
 },
 {
 "codigo": "UVL-311",
