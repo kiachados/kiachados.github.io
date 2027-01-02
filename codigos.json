@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 23:15",
+"gerado_em": "01/01/2027 23:50",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -170,22 +170,6 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
 },
 {
-"codigo": "AMZ-180",
-"id": "",
-"titulo": "Dove Baby Sabonete Líquido Hidratação Glicerinada da Cabeça aos Pés 400ml Refil",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-180"
-},
-{
-"codigo": "AMZ-181",
-"id": "",
-"titulo": "Motorola, Fone de Ouvido com Microfone, Intra Auricular, Preto",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-181"
-},
-{
 "codigo": "AMZ-182",
 "id": "",
 "titulo": "Meu primeiro caderno de atividades",
@@ -298,6 +282,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-195"
 },
 {
+"codigo": "AMZ-196",
+"id": "",
+"titulo": "Caneta Esferográfica BIC Cristal Dura Mais, A Clássica, Com 4 Unidades, 2 Azul + 1 Preta + 1 Vermelha, Ponta m",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-196"
+},
+{
 "codigo": "ARN-013",
 "id": "awin:40352632385",
 "titulo": "Liquidificador Arno Power Max Autolock 1400 Chumbo LN82",
@@ -362,12 +354,12 @@
 "pagina": "https://kiachados.com.br/?q=BRA-008"
 },
 {
-"codigo": "BRA-009",
-"id": "rak:54095:219",
-"titulo": "Defense - Condicionador Antiqueda 250ml",
+"codigo": "BRA-012",
+"id": "rak:54095:45",
+"titulo": "Kit Revival Trio completo",
 "loja": "Braé",
-"preco": 49.9,
-"pagina": "https://kiachados.com.br/?q=BRA-009"
+"preco": 139.9,
+"pagina": "https://kiachados.com.br/?q=BRA-012"
 },
 {
 "codigo": "BRA-013",
@@ -706,6 +698,14 @@
 "pagina": "https://kiachados.com.br/?q=FOM-149"
 },
 {
+"codigo": "FOM-150",
+"id": "catalogo:www.fom.com.br:3150",
+"titulo": "Capa Encosto Conforto Estampado Zebra",
+"loja": "FOM",
+"preco": 268.0,
+"pagina": "https://kiachados.com.br/?q=FOM-150"
+},
+{
 "codigo": "FNK-314",
 "id": "catalogo:www.funko.com.br:1498",
 "titulo": "Boneco Funko Pop! Exclusivo Disney Lilo & Stitch - Stitch de Abacaxi",
@@ -994,14 +994,6 @@
 "pagina": "https://kiachados.com.br/?q=MLW-289"
 },
 {
-"codigo": "MLV-053",
-"id": "",
-"titulo": "Cera depilatória Depil Bella confete mel 1kg",
-"loja": "Mercado Livre",
-"preco": 49.5,
-"pagina": "https://kiachados.com.br/?q=MLV-053"
-},
-{
 "codigo": "MLV-054",
 "id": "",
 "titulo": "Kit 10 potes herméticos Ponte Lar transparentes 1 litro",
@@ -1248,6 +1240,14 @@
 "loja": "Morena Rosa",
 "preco": 149.95,
 "pagina": "https://kiachados.com.br/?q=MRN-876"
+},
+{
+"codigo": "MRN-877",
+"id": "catalogo:www.morenarosa.com.br:17964",
+"titulo": "Blusa Solta Decote Reto Sem Manga Padrão Bege",
+"loja": "Morena Rosa",
+"preco": 207.95,
+"pagina": "https://kiachados.com.br/?q=MRN-877"
 },
 {
 "codigo": "NKE-011",
@@ -1530,14 +1530,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-226"
 },
 {
-"codigo": "SHP-247",
-"id": "shopee:20698330242",
-"titulo": "BATOM LABIAL LIQUIDO OBSIDIAN OCL03 - RUBY ROSE HB7100",
-"loja": "Shopee",
-"preco": 13.9,
-"pagina": "https://kiachados.com.br/?q=SHP-247"
-},
-{
 "codigo": "SHP-250",
 "id": "shopee:21999190719",
 "titulo": "Mixer Britânia Lâminas Pro Maxx 2 em 1 350W BMX360",
@@ -1626,6 +1618,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-1904"
 },
 {
+"codigo": "SHP-2060",
+"id": "shopee:23097899234",
+"titulo": "Tapete Higiênico Slim Pees Para Cães 30 Unidades 50x60cm",
+"loja": "Shopee",
+"preco": 30.9,
+"pagina": "https://kiachados.com.br/?q=SHP-2060"
+},
+{
 "codigo": "SHP-2094",
 "id": "shopee:22591584429",
 "titulo": "[OFFICIAL] SKIN1004 Madagascar Centella Probio-Cica Intensive Ampoule 30ml,50ml,95ml",
@@ -1640,14 +1640,6 @@
 "loja": "Shopee",
 "preco": 147.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2098"
-},
-{
-"codigo": "SHP-2101",
-"id": "shopee:22691297138",
-"titulo": "[OFFICIAL] SKIN1004 madagascar centella ampoule 30ml,55ml,100ml,120ml",
-"loja": "Shopee",
-"preco": 47.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2101"
 },
 {
 "codigo": "SHP-2103",
