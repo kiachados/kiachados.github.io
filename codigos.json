@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 14:55",
+"gerado_em": "02/01/2027 15:29",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -376,14 +376,6 @@
 "loja": "Braé",
 "preco": 139.9,
 "pagina": "https://kiachados.com.br/?q=BRA-013"
-},
-{
-"codigo": "BRA-014",
-"id": "rak:54095:431",
-"titulo": "KIT Revival Shampoo 1L + Condicionador 1L + Máscara 500g",
-"loja": "Braé",
-"preco": 269.9,
-"pagina": "https://kiachados.com.br/?q=BRA-014"
 },
 {
 "codigo": "BRA-015",
@@ -842,6 +834,14 @@
 "pagina": "https://kiachados.com.br/?q=INS-281"
 },
 {
+"codigo": "INS-286",
+"id": "rak:50056:camiseta-esportiva-uv50-sportee-pp-xgg",
+"titulo": "Camiseta Esportiva UV50+ Sportee",
+"loja": "Insider",
+"preco": 85.0,
+"pagina": "https://kiachados.com.br/?q=INS-286"
+},
+{
 "codigo": "INS-303",
 "id": "rak:50056:timeless-rise-undie",
 "titulo": "Calcinha de Biquíni Timeless Rise",
@@ -1002,6 +1002,14 @@
 "pagina": "https://kiachados.com.br/?q=MLW-015"
 },
 {
+"codigo": "MLW-049",
+"id": "lomadee:c364d4e3:69984",
+"titulo": "Pijama Infantil Menina Blusa E Shorts Estampado Malwee Kids",
+"loja": "Malwee",
+"preco": 59.9,
+"pagina": "https://kiachados.com.br/?q=MLW-049"
+},
+{
 "codigo": "MLW-110",
 "id": "lomadee:c364d4e3:59078",
 "titulo": "Vestido Infantil Midi Acinturado Em Viscose Malwee Kids",
@@ -1026,14 +1034,6 @@
 "pagina": "https://kiachados.com.br/?q=MLW-264"
 },
 {
-"codigo": "MLW-272",
-"id": "lomadee:c364d4e3:69980",
-"titulo": "Pijama Infantil Menina Blusa E Shorts Estampado Malwee Kids",
-"loja": "Malwee",
-"preco": 59.9,
-"pagina": "https://kiachados.com.br/?q=MLW-272"
-},
-{
 "codigo": "MLW-289",
 "id": "lomadee:c364d4e3:69634",
 "titulo": "Calça Legging Infantil Estampada Em Algodão Malwee Kids",
@@ -1048,14 +1048,6 @@
 "loja": "Malwee",
 "preco": 47.9,
 "pagina": "https://kiachados.com.br/?q=MLW-407"
-},
-{
-"codigo": "MLV-060",
-"id": "",
-"titulo": "Shampoo cabelo e corpo Natura Kaiak Pulso masculino 200ml",
-"loja": "Mercado Livre",
-"preco": 32.94,
-"pagina": "https://kiachados.com.br/?q=MLV-060"
 },
 {
 "codigo": "MLV-061",
@@ -1264,6 +1256,14 @@
 "loja": "Morena Rosa",
 "preco": 207.95,
 "pagina": "https://kiachados.com.br/?q=MRN-877"
+},
+{
+"codigo": "MRN-887",
+"id": "catalogo:www.morenarosa.com.br:11960",
+"titulo": "Vestido Morena Rosa Midi Decote Redondo Detalhe Decote Preto",
+"loja": "Morena Rosa",
+"preco": 634.95,
+"pagina": "https://kiachados.com.br/?q=MRN-887"
 },
 {
 "codigo": "NKE-011",
@@ -1584,6 +1584,14 @@
 "loja": "Shopee",
 "preco": 37.38,
 "pagina": "https://kiachados.com.br/?q=SHP-067"
+},
+{
+"codigo": "SHP-094",
+"id": "shopee:19897425032",
+"titulo": "Sutia Nayane Rodrigues Tomara que Caia com Bojo e Aro Liso de Alta Sustentacao Push Up Confortavel",
+"loja": "Shopee",
+"preco": 61.99,
+"pagina": "https://kiachados.com.br/?q=SHP-094"
 },
 {
 "codigo": "SHP-118",
@@ -1922,12 +1930,12 @@
 "pagina": "https://kiachados.com.br/?q=SMP-122"
 },
 {
-"codigo": "SFN-235",
-"id": "catalogo:sofanacaixa.com.br:15860112851310",
-"titulo": "Sofá Cama Bloom Tecido Boucle Azul Claro - Sofá na Caixa",
-"loja": "Sofá na Caixa",
-"preco": 2900.13,
-"pagina": "https://kiachados.com.br/?q=SFN-235"
+"codigo": "SMP-123",
+"id": "catalogo:simpleorganic.com.br:10434502131874",
+"titulo": "Kit Regenerador e Dermocalmante Para Peles Secas e Sensibilizadas",
+"loja": "Simple Organic",
+"preco": 207.9,
+"pagina": "https://kiachados.com.br/?q=SMP-123"
 },
 {
 "codigo": "SFN-236",
