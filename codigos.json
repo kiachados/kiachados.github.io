@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 00:27",
+"gerado_em": "02/01/2027 01:07",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -1022,7 +1022,7 @@
 "id": "",
 "titulo": "Perfume Yara Tous feminino EDP 100ml",
 "loja": "Mercado Livre",
-"preco": 176.36,
+"preco": 174.9,
 "pagina": "https://kiachados.com.br/?q=MLV-059"
 },
 {
@@ -1134,7 +1134,7 @@
 "id": "",
 "titulo": "Garnier Hidratante Facial Antissinais Com Colágeno, Niacinamida E Vitamina C, 48h De Hidratação, 85g",
 "loja": "Mercado Livre",
-"preco": 29.11,
+"preco": 29.53,
 "pagina": "https://kiachados.com.br/?q=MLV-078"
 },
 {
@@ -1592,14 +1592,6 @@
 "loja": "Shopee",
 "preco": 93.08,
 "pagina": "https://kiachados.com.br/?q=SHP-1852"
-},
-{
-"codigo": "SHP-1904",
-"id": "shopee:58269629179",
-"titulo": "Protetor Solar Facial Hidrabene FPS 60 Efeito Invisível Ácido Hialurônico Alistin Toque Seco 50g",
-"loja": "Shopee",
-"preco": 28.9,
-"pagina": "https://kiachados.com.br/?q=SHP-1904"
 },
 {
 "codigo": "SHP-2094",
