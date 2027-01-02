@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 16:05",
+"gerado_em": "02/01/2027 16:37",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -40,6 +40,14 @@
 "loja": "Adidas",
 "preco": 449.99,
 "pagina": "https://kiachados.com.br/?q=ADD-498"
+},
+{
+"codigo": "ADD-499",
+"id": "awin:adidas:JP9055",
+"titulo": "Tênis Forum2000 Mulher adidas",
+"loja": "Adidas",
+"preco": 449.99,
+"pagina": "https://kiachados.com.br/?q=ADD-499"
 },
 {
 "codigo": "ADD-631",
@@ -168,14 +176,6 @@
 "loja": "Amakha Paris",
 "preco": 29.85,
 "pagina": "https://kiachados.com.br/?q=AMK-184"
-},
-{
-"codigo": "AMZ-184",
-"id": "manual:b69208d29ac90722",
-"titulo": "Colgate Sensitive Pro Alívio Imediato Xtreme Creme Dental, 3 x 90 g",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-184"
 },
 {
 "codigo": "AMZ-185",
@@ -512,6 +512,14 @@
 "loja": "C&A",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=CEA-789"
+},
+{
+"codigo": "CEA-858",
+"id": "awin:cea:b307050d2947b8",
+"titulo": "Saia midi feminina de paetê com fenda prateada",
+"loja": "C&A",
+"preco": 119.99,
+"pagina": "https://kiachados.com.br/?q=CEA-858"
 },
 {
 "codigo": "CEA-4227",
@@ -1040,14 +1048,6 @@
 "loja": "Malwee",
 "preco": 47.9,
 "pagina": "https://kiachados.com.br/?q=MLW-407"
-},
-{
-"codigo": "MLV-061",
-"id": "manual:c8a5215abaddb5da",
-"titulo": "Kit Amend Seca Sem Frizz + acidificante O Queridinho",
-"loja": "Mercado Livre",
-"preco": 61.9,
-"pagina": "https://kiachados.com.br/?q=MLV-061"
 },
 {
 "codigo": "MLV-065",
