@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 08:00",
+"gerado_em": "02/01/2027 09:03",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -290,6 +290,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-196"
 },
 {
+"codigo": "AMZ-197",
+"id": "",
+"titulo": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-197"
+},
+{
 "codigo": "ARN-013",
 "id": "awin:40352632385",
 "titulo": "Liquidificador Arno Power Max Autolock 1400 Chumbo LN82",
@@ -442,14 +450,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-054"
 },
 {
-"codigo": "CEA-427",
-"id": "awin:cea:4d590e67c70446",
-"titulo": "Blazer feminino com linho decote redondo bege",
-"loja": "C&A",
-"preco": 99.99,
-"pagina": "https://kiachados.com.br/?q=CEA-427"
-},
-{
 "codigo": "CEA-558",
 "id": "awin:cea:6c6c226b384056",
 "titulo": "Colete peplum feminino de alfaiataria frente única vermelho",
@@ -520,6 +520,14 @@
 "loja": "C&A",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=CEA-774"
+},
+{
+"codigo": "CEA-789",
+"id": "awin:cea:f1feb5de4b4a54",
+"titulo": "Vestido midi feminino frente única de laise texturizado azul",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-789"
 },
 {
 "codigo": "CEA-4227",
@@ -664,6 +672,14 @@
 "loja": "Cotton On",
 "preco": 100.0,
 "pagina": "https://kiachados.com.br/?q=CTT-031"
+},
+{
+"codigo": "CTT-042",
+"id": "rak:47675:4594220-02",
+"titulo": "Meias - Star Crew Sock",
+"loja": "Cotton On",
+"preco": 30.0,
+"pagina": "https://kiachados.com.br/?q=CTT-042"
 },
 {
 "codigo": "CTT-153",
@@ -1040,14 +1056,6 @@
 "loja": "Mercado Livre",
 "preco": 61.9,
 "pagina": "https://kiachados.com.br/?q=MLV-061"
-},
-{
-"codigo": "MLV-064",
-"id": "manual:3f22a7a86da0d071",
-"titulo": "Porta-temperos giratório Indue com 9 potes de vidro e etiquetas",
-"loja": "Mercado Livre",
-"preco": 33.55,
-"pagina": "https://kiachados.com.br/?q=MLV-064"
 },
 {
 "codigo": "MLV-065",
@@ -1504,6 +1512,14 @@
 "loja": "Shopee",
 "preco": 37.38,
 "pagina": "https://kiachados.com.br/?q=SHP-067"
+},
+{
+"codigo": "SHP-118",
+"id": "shopee:22634022760",
+"titulo": "Missha protetor solar Totalmente Seguro 70ml 3 Tipos",
+"loja": "Shopee",
+"preco": 85.49,
+"pagina": "https://kiachados.com.br/?q=SHP-118"
 },
 {
 "codigo": "SHP-180",
