@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 11:04",
+"gerado_em": "02/01/2027 11:39",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -160,6 +160,14 @@
 "loja": "Adidas",
 "preco": 199.99,
 "pagina": "https://kiachados.com.br/?q=ADD-4483"
+},
+{
+"codigo": "ADD-4691",
+"id": "awin:adidas:IH1853",
+"titulo": "Tênis Taekwondo MEI Elite Mulher adidas",
+"loja": "Adidas",
+"preco": 449.99,
+"pagina": "https://kiachados.com.br/?q=ADD-4691"
 },
 {
 "codigo": "AMK-006",
@@ -1152,14 +1160,6 @@
 "loja": "Mercado Livre",
 "preco": 64.3,
 "pagina": "https://kiachados.com.br/?q=MLV-075"
-},
-{
-"codigo": "MLV-076",
-"id": "",
-"titulo": "Kaiak Sonar Deo Colônia Natura Feminino 100 ml",
-"loja": "Mercado Livre",
-"preco": 96.84,
-"pagina": "https://kiachados.com.br/?q=MLV-076"
 },
 {
 "codigo": "MLV-077",
