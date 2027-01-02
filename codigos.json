@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 20:49",
+"gerado_em": "01/01/2027 21:22",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -160,14 +160,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-033"
-},
-{
-"codigo": "AMZ-179",
-"id": "",
-"titulo": "Creme em Gel para Área dos Olhos Tocobo Collagen Brightening, 30ml",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-179"
 },
 {
 "codigo": "AMZ-180",
@@ -546,6 +538,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-727"
 },
 {
+"codigo": "CEA-774",
+"id": "awin:cea:bdf66daed26382",
+"titulo": "Vestido midi feminino com viscose e recortes alça fina franzido bege",
+"loja": "C&A",
+"preco": 99.99,
+"pagina": "https://kiachados.com.br/?q=CEA-774"
+},
+{
 "codigo": "CEA-15912",
 "id": "",
 "titulo": "Pijama Short Doll Feminino Listrado Verde C&A (PP ao GG)",
@@ -560,14 +560,6 @@
 "loja": "C&A",
 "preco": 59.99,
 "pagina": "https://kiachados.com.br/?q=CEA-15961"
-},
-{
-"codigo": "CEA-16118",
-"id": "",
-"titulo": "Vestido Midi Feminino de Cetim com Alças Finas Off White C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 119.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16118"
 },
 {
 "codigo": "CEA-16148",
@@ -720,6 +712,14 @@
 "loja": "FOM",
 "preco": 1299.9,
 "pagina": "https://kiachados.com.br/?q=FOM-147"
+},
+{
+"codigo": "FOM-149",
+"id": "catalogo:www.fom.com.br:3152",
+"titulo": "Almofada Decorativa Classic Bandage Azul Royal",
+"loja": "FOM",
+"preco": 143.0,
+"pagina": "https://kiachados.com.br/?q=FOM-149"
 },
 {
 "codigo": "FNK-314",
@@ -970,6 +970,14 @@
 "pagina": "https://kiachados.com.br/?q=MLW-260"
 },
 {
+"codigo": "MLW-264",
+"id": "lomadee:c364d4e3:70047",
+"titulo": "Body Bebê Unissex Estampa Corrida Em Algodão Malwee Kids",
+"loja": "Malwee",
+"preco": 27.9,
+"pagina": "https://kiachados.com.br/?q=MLW-264"
+},
+{
 "codigo": "MLW-272",
 "id": "lomadee:c364d4e3:69980",
 "titulo": "Pijama Infantil Menina Blusa E Shorts Estampado Malwee Kids",
@@ -984,14 +992,6 @@
 "loja": "Malwee",
 "preco": 42.0,
 "pagina": "https://kiachados.com.br/?q=MLW-289"
-},
-{
-"codigo": "MLV-049",
-"id": "",
-"titulo": "Bebedouro fonte elétrica para gatos e cães silencioso AGBE",
-"loja": "Mercado Livre",
-"preco": 42.5,
-"pagina": "https://kiachados.com.br/?q=MLV-049"
 },
 {
 "codigo": "MLV-050",
@@ -1258,6 +1258,14 @@
 "pagina": "https://kiachados.com.br/?q=MRN-662"
 },
 {
+"codigo": "MRN-876",
+"id": "catalogo:www.morenarosa.com.br:14776",
+"titulo": "Busto Morena Rosa Meia Taça Com Bojo Preto",
+"loja": "Morena Rosa",
+"preco": 149.95,
+"pagina": "https://kiachados.com.br/?q=MRN-876"
+},
+{
 "codigo": "NKE-011",
 "id": "awin:nike:IQ9757001",
 "titulo": "Tênis Nike Court Vision Low Suede Feminino - branco",
@@ -1296,6 +1304,14 @@
 "loja": "Nike",
 "preco": 1021.04,
 "pagina": "https://kiachados.com.br/?q=NKE-414"
+},
+{
+"codigo": "NKE-420",
+"id": "awin:nike:FN3664509",
+"titulo": "Camiseta Nike Sportswear Chill Knit Feminina - roxo",
+"loja": "Nike",
+"preco": 203.0,
+"pagina": "https://kiachados.com.br/?q=NKE-420"
 },
 {
 "codigo": "NKE-428",
@@ -1594,6 +1610,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-1801"
 },
 {
+"codigo": "SHP-1832",
+"id": "shopee:19298188285",
+"titulo": "Creme Dental Menta, Tutti Frutti, Morango Mypetone - 90g",
+"loja": "Shopee",
+"preco": 10.99,
+"pagina": "https://kiachados.com.br/?q=SHP-1832"
+},
+{
 "codigo": "SHP-1904",
 "id": "shopee:58269629179",
 "titulo": "Protetor Solar Facial Hidrabene FPS 60 Efeito Invisível Ácido Hialurônico Alistin Toque Seco 50g",
@@ -1640,14 +1664,6 @@
 "loja": "Shopee",
 "preco": 29.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2511"
-},
-{
-"codigo": "SHP-2529",
-"id": "shopee:8083342653",
-"titulo": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
-"loja": "Shopee",
-"preco": 38.61,
-"pagina": "https://kiachados.com.br/?q=SHP-2529"
 },
 {
 "codigo": "SHP-2620",
@@ -1936,6 +1952,14 @@
 "loja": "UVLine",
 "preco": 339.9,
 "pagina": "https://kiachados.com.br/?q=UVL-312"
+},
+{
+"codigo": "UVL-313",
+"id": "catalogo:www.uvline.com.br:8027853815883",
+"titulo": "Sunga UVLINE Infantil",
+"loja": "UVLine",
+"preco": 94.9,
+"pagina": "https://kiachados.com.br/?q=UVL-313"
 }
 ]
 }
