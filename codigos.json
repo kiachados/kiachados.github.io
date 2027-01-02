@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 09:34",
+"gerado_em": "02/01/2027 10:04",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -24,6 +24,14 @@
 "loja": "Adidas",
 "preco": 279.99,
 "pagina": "https://kiachados.com.br/?q=ADD-439"
+},
+{
+"codigo": "ADD-498",
+"id": "awin:adidas:JP9021",
+"titulo": "Tênis Forum LOW CL Mulher adidas",
+"loja": "Adidas",
+"preco": 449.99,
+"pagina": "https://kiachados.com.br/?q=ADD-498"
 },
 {
 "codigo": "ADD-631",
@@ -338,14 +346,6 @@
 "pagina": "https://kiachados.com.br/?q=BRA-003"
 },
 {
-"codigo": "BRA-005",
-"id": "rak:54095:233",
-"titulo": "Glow Shine - Fluído Ativador de Brilho 200ml",
-"loja": "Braé",
-"preco": 59.9,
-"pagina": "https://kiachados.com.br/?q=BRA-005"
-},
-{
 "codigo": "BRA-008",
 "id": "rak:54095:218",
 "titulo": "Defense - Shampoo Antiqueda 250ml",
@@ -568,14 +568,6 @@
 "loja": "C&A",
 "preco": 59.99,
 "pagina": "https://kiachados.com.br/?q=CEA-15961"
-},
-{
-"codigo": "CEA-16148",
-"id": "",
-"titulo": "Vestido Longo Feminino de Tule Franzido Floral Vermelho C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 99.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16148"
 },
 {
 "codigo": "CEA-16149",
@@ -930,6 +922,14 @@
 "pagina": "https://kiachados.com.br/?q=INS-383"
 },
 {
+"codigo": "INS-384",
+"id": "rak:50056:perfect-body-manga-longa-feminino",
+"titulo": "Perfect Body Manga Longa",
+"loja": "Insider",
+"preco": 119.0,
+"pagina": "https://kiachados.com.br/?q=INS-384"
+},
+{
 "codigo": "KBM-1458",
 "id": "awin:43578162829",
 "titulo": "Mousepad Gamer Rapoo com Superfície Têxtil de Alta Precisão, Base Antiderrapante e Bordas Reforçadas, 800x300mm, Preto - V1L",
@@ -1182,7 +1182,7 @@
 "id": "",
 "titulo": "Gel de Limpeza Facial Antibacteriano Vitamina C Uniform Mat Garnier 150ml",
 "loja": "Mercado Livre",
-"preco": 24.22,
+"preco": 24.24,
 "pagina": "https://kiachados.com.br/?q=MLV-081"
 },
 {
@@ -1474,6 +1474,14 @@
 "pagina": "https://kiachados.com.br/?q=OSK-105"
 },
 {
+"codigo": "OSK-108",
+"id": "rak:53785:103596",
+"titulo": "Camisa floral trama jacquard - bege",
+"loja": "Osklen",
+"preco": 397.0,
+"pagina": "https://kiachados.com.br/?q=OSK-108"
+},
+{
 "codigo": "OSK-1124",
 "id": "rak:53785:85644",
 "titulo": "Camisa cotton linen lace ml - natural",
@@ -1578,6 +1586,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-250"
 },
 {
+"codigo": "SHP-370",
+"id": "shopee:25811829229",
+"titulo": "Laneige neo essential blurring finish powder 7g, refill 7g",
+"loja": "Shopee",
+"preco": 106.0,
+"pagina": "https://kiachados.com.br/?q=SHP-370"
+},
+{
 "codigo": "SHP-427",
 "id": "shopee:57214519785",
 "titulo": "Medicube PDRN Collagen Gua Sha Neck Wrinkle Cream 90g",
@@ -1664,14 +1680,6 @@
 "loja": "Shopee",
 "preco": 32.88,
 "pagina": "https://kiachados.com.br/?q=SHP-2620"
-},
-{
-"codigo": "SHP-2798",
-"id": "shopee:11772353125",
-"titulo": "Banila co clean It zero cleansing balm original 25ml/50ml/100ml/180ml caseless",
-"loja": "Shopee",
-"preco": 43.0,
-"pagina": "https://kiachados.com.br/?q=SHP-2798"
 },
 {
 "codigo": "SHP-2804",
@@ -1920,6 +1928,14 @@
 "loja": "Toymania",
 "preco": 69.99,
 "pagina": "https://kiachados.com.br/?q=TYM-669"
+},
+{
+"codigo": "TYM-700",
+"id": "catalogo:www.toymania.com.br:114248",
+"titulo": "Disney Leroy & Stitch Pelúcia Angel Sorvete de Abacaxi 25cm - Fun Divirta-se",
+"loja": "Toymania",
+"preco": 69.99,
+"pagina": "https://kiachados.com.br/?q=TYM-700"
 },
 {
 "codigo": "UVL-311",
