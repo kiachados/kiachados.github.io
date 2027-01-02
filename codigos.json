@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 12:55",
+"gerado_em": "02/01/2027 14:18",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -122,14 +122,6 @@
 "pagina": "https://kiachados.com.br/?q=ADD-3870"
 },
 {
-"codigo": "ADD-3878",
-"id": "awin:adidas:JR2401",
-"titulo": "Tênis Lightblaze Mulher adidas",
-"loja": "Adidas",
-"preco": 329.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3878"
-},
-{
 "codigo": "ADD-4114",
 "id": "awin:adidas:IH1849",
 "titulo": "Tênis Campus Bold Mulher adidas",
@@ -176,6 +168,14 @@
 "loja": "Amakha Paris",
 "preco": 64.94,
 "pagina": "https://kiachados.com.br/?q=AMK-024"
+},
+{
+"codigo": "AMK-184",
+"id": "lomadee:2e12febc:103",
+"titulo": "Strong 15ml - Insp. Azzaro",
+"loja": "Amakha Paris",
+"preco": 29.85,
+"pagina": "https://kiachados.com.br/?q=AMK-184"
 },
 {
 "codigo": "AMZ-184",
@@ -312,6 +312,14 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-200"
+},
+{
+"codigo": "AMZ-201",
+"id": "",
+"titulo": "Creme Preventivo de Assaduras para Bebês Hipoglós, Transparente, 30g",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-201"
 },
 {
 "codigo": "ARN-013",
@@ -592,14 +600,6 @@
 "loja": "C&A",
 "preco": 49.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16246"
-},
-{
-"codigo": "CEA-16247",
-"id": "",
-"titulo": "Vestido Curto Feminino em Laise de Algodão com Alças Finas Azul C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 119.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16247"
 },
 {
 "codigo": "CEA-16258",
@@ -930,6 +930,14 @@
 "pagina": "https://kiachados.com.br/?q=INS-384"
 },
 {
+"codigo": "INS-392",
+"id": "rak:50056:regata-intech-masculina-pp-xgg",
+"titulo": "Regata Intech Masculina - PP, XXGG",
+"loja": "Insider",
+"preco": 76.0,
+"pagina": "https://kiachados.com.br/?q=INS-392"
+},
+{
 "codigo": "KBM-1458",
 "id": "awin:43578162829",
 "titulo": "Mousepad Gamer Rapoo com Superfície Têxtil de Alta Precisão, Base Antiderrapante e Bordas Reforçadas, 800x300mm, Preto - V1L",
@@ -1040,14 +1048,6 @@
 "loja": "Malwee",
 "preco": 47.9,
 "pagina": "https://kiachados.com.br/?q=MLW-407"
-},
-{
-"codigo": "MLV-058",
-"id": "",
-"titulo": "Kit 10 cuecas boxer Lupo algodão",
-"loja": "Mercado Livre",
-"preco": 179.99,
-"pagina": "https://kiachados.com.br/?q=MLV-058"
 },
 {
 "codigo": "MLV-059",
@@ -1234,14 +1234,6 @@
 "pagina": "https://kiachados.com.br/?q=MLV-089"
 },
 {
-"codigo": "MRN-623",
-"id": "catalogo:www.morenarosa.com.br:10492",
-"titulo": "Camisa Morena Rosa Manga Longa Composê De Tecidos Preto",
-"loja": "Morena Rosa",
-"preco": 529.95,
-"pagina": "https://kiachados.com.br/?q=MRN-623"
-},
-{
 "codigo": "MRN-649",
 "id": "catalogo:www.morenarosa.com.br:9981",
 "titulo": "Jaqueta Morena Rosa Bomber Composê De Tecidos Off White",
@@ -1288,6 +1280,14 @@
 "loja": "Nike",
 "preco": 452.62,
 "pagina": "https://kiachados.com.br/?q=NKE-011"
+},
+{
+"codigo": "NKE-051",
+"id": "awin:nike:DM0113201",
+"titulo": "Tênis Nike Court Vision Alta Feminino - marrom",
+"loja": "Nike",
+"preco": 452.62,
+"pagina": "https://kiachados.com.br/?q=NKE-051"
 },
 {
 "codigo": "NKE-089",
@@ -1384,14 +1384,6 @@
 "loja": "Nike",
 "preco": 452.62,
 "pagina": "https://kiachados.com.br/?q=NKE-4712"
-},
-{
-"codigo": "OCN-369",
-"id": "catalogo:www.oceane.com.br:142180",
-"titulo": "Hidratante labial cereja 4YOU | Lip balm pen berry",
-"loja": "Océane",
-"preco": 39.9,
-"pagina": "https://kiachados.com.br/?q=OCN-369"
 },
 {
 "codigo": "OCN-395",
@@ -1536,6 +1528,22 @@
 "loja": "Puma",
 "preco": 169.99,
 "pagina": "https://kiachados.com.br/?q=PUM-047"
+},
+{
+"codigo": "PUM-048",
+"id": "",
+"titulo": "Moletom T7 Gola V Knitted Feminino",
+"loja": "Puma",
+"preco": 339.99,
+"pagina": "https://kiachados.com.br/?q=PUM-048"
+},
+{
+"codigo": "PUM-049",
+"id": "",
+"titulo": "Jaqueta de Corrida em Tecido Plano VELOCITY Feminina",
+"loja": "Puma",
+"preco": 269.99,
+"pagina": "https://kiachados.com.br/?q=PUM-049"
 },
 {
 "codigo": "SHP-015",
@@ -1856,6 +1864,14 @@
 "loja": "Shopee",
 "preco": 27.99,
 "pagina": "https://kiachados.com.br/?q=SHP-2927"
+},
+{
+"codigo": "SHP-2950",
+"id": "shopee:23197998299",
+"titulo": "6 Cores Marca-texto Caneta Conectável Seções Carimbo Roller Colorido Papelaria/Papelaria Fofa",
+"loja": "Shopee",
+"preco": 14.99,
+"pagina": "https://kiachados.com.br/?q=SHP-2950"
 },
 {
 "codigo": "SMP-117",
