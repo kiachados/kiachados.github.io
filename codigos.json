@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 11:39",
+"gerado_em": "02/01/2027 12:15",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -122,14 +122,6 @@
 "pagina": "https://kiachados.com.br/?q=ADD-3870"
 },
 {
-"codigo": "ADD-3877",
-"id": "awin:adidas:KI6687",
-"titulo": "Tênis Japan Mulher adidas",
-"loja": "Adidas",
-"preco": 449.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3877"
-},
-{
 "codigo": "ADD-3878",
 "id": "awin:adidas:JR2401",
 "titulo": "Tênis Lightblaze Mulher adidas",
@@ -192,14 +184,6 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-028"
-},
-{
-"codigo": "AMZ-033",
-"id": "manual:98560f478e88715b",
-"titulo": "Sérum Facial Medicube PDRN Pink Peptide 30ml (skincare coreano)",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-033"
 },
 {
 "codigo": "AMZ-183",
@@ -594,14 +578,6 @@
 "pagina": "https://kiachados.com.br/?q=CEA-15961"
 },
 {
-"codigo": "CEA-16149",
-"id": "",
-"titulo": "Vestido Curto Feminino de Laise com Recorte Vermelho C&A (PP ao GG)",
-"loja": "C&A",
-"preco": 119.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16149"
-},
-{
 "codigo": "CEA-16202",
 "id": "",
 "titulo": "Vestido Midi Feminino de Cetim com Alças Finas Vinho C&A (PP ao GG)",
@@ -720,6 +696,14 @@
 "loja": "Cotton On",
 "preco": 15.0,
 "pagina": "https://kiachados.com.br/?q=CTT-153"
+},
+{
+"codigo": "CTT-159",
+"id": "rak:47675:2061231-01",
+"titulo": "Calça - Honey Tie Pant",
+"loja": "Cotton On",
+"preco": 100.0,
+"pagina": "https://kiachados.com.br/?q=CTT-159"
 },
 {
 "codigo": "FOM-146",
@@ -1066,14 +1050,6 @@
 "pagina": "https://kiachados.com.br/?q=MLW-407"
 },
 {
-"codigo": "MLV-055",
-"id": "",
-"titulo": "Carteira mini BellVOLPE couro legítimo marrom",
-"loja": "Mercado Livre",
-"preco": 58.0,
-"pagina": "https://kiachados.com.br/?q=MLV-055"
-},
-{
 "codigo": "MLV-058",
 "id": "",
 "titulo": "Kit 10 cuecas boxer Lupo algodão",
@@ -1242,6 +1218,22 @@
 "pagina": "https://kiachados.com.br/?q=MLV-086"
 },
 {
+"codigo": "MLV-087",
+"id": "",
+"titulo": "Base Sérum Nude Me Natura Una 30ml",
+"loja": "Mercado Livre",
+"preco": 115.14,
+"pagina": "https://kiachados.com.br/?q=MLV-087"
+},
+{
+"codigo": "MLV-088",
+"id": "manual:b6a4dc2e5a5e9acc",
+"titulo": "Creme Facial Anti-idade L'oréal Paris Revitalift Hialurônico",
+"loja": "Mercado Livre",
+"preco": 19.99,
+"pagina": "https://kiachados.com.br/?q=MLV-088"
+},
+{
 "codigo": "MRN-623",
 "id": "catalogo:www.morenarosa.com.br:10492",
 "titulo": "Camisa Morena Rosa Manga Longa Composê De Tecidos Preto",
@@ -1370,6 +1362,14 @@
 "pagina": "https://kiachados.com.br/?q=NKE-483"
 },
 {
+"codigo": "NKE-487",
+"id": "awin:nike:FZ5204474",
+"titulo": "Camiseta Nike Sportswear Cropped Slim Feminina - azul",
+"loja": "Nike",
+"preco": 175.92,
+"pagina": "https://kiachados.com.br/?q=NKE-487"
+},
+{
 "codigo": "NKE-4711",
 "id": "awin:nike:DQ6013010",
 "titulo": "Legging Nike Zenvy Feminina - preto",
@@ -1384,22 +1384,6 @@
 "loja": "Nike",
 "preco": 452.62,
 "pagina": "https://kiachados.com.br/?q=NKE-4712"
-},
-{
-"codigo": "OCN-365",
-"id": "catalogo:www.oceane.com.br:202908",
-"titulo": "Kit Spray Bucal de Menta com Refil Travel (2 Produtos)",
-"loja": "Océane",
-"preco": 56.9,
-"pagina": "https://kiachados.com.br/?q=OCN-365"
-},
-{
-"codigo": "OCN-366",
-"id": "catalogo:www.oceane.com.br:20744",
-"titulo": "Hidratante labial morango | Lip balm",
-"loja": "Océane",
-"preco": 29.9,
-"pagina": "https://kiachados.com.br/?q=OCN-366"
 },
 {
 "codigo": "OCN-367",
@@ -1528,6 +1512,22 @@
 "loja": "Polishop",
 "preco": 1199.0,
 "pagina": "https://kiachados.com.br/?q=PLS-093"
+},
+{
+"codigo": "PUM-043",
+"id": "",
+"titulo": "Moletom PUMA x ROSÉ Oversized Crew Feminino",
+"loja": "Puma",
+"preco": 299.99,
+"pagina": "https://kiachados.com.br/?q=PUM-043"
+},
+{
+"codigo": "PUM-044",
+"id": "",
+"titulo": "Crop Top T7 Feminino",
+"loja": "Puma",
+"preco": 109.99,
+"pagina": "https://kiachados.com.br/?q=PUM-044"
 },
 {
 "codigo": "SHP-015",
@@ -1690,6 +1690,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2511"
 },
 {
+"codigo": "SHP-2526",
+"id": "shopee:58211443395",
+"titulo": "Blush Líquido Radiance Una",
+"loja": "Shopee",
+"preco": 41.55,
+"pagina": "https://kiachados.com.br/?q=SHP-2526"
+},
+{
 "codigo": "SHP-2530",
 "id": "shopee:19564882567",
 "titulo": "Missha m magic cushion spf50 pa+++ 2 types(moist up/cover lasting)",
@@ -1704,14 +1712,6 @@
 "loja": "Shopee",
 "preco": 32.88,
 "pagina": "https://kiachados.com.br/?q=SHP-2620"
-},
-{
-"codigo": "SHP-2804",
-"id": "shopee:54267636101",
-"titulo": "Bermuda Trifil Feminina Fitness Sem Costura Secagem Rápida Sem Transparência",
-"loja": "Shopee",
-"preco": 46.99,
-"pagina": "https://kiachados.com.br/?q=SHP-2804"
 },
 {
 "codigo": "SHP-2824",
@@ -1952,6 +1952,14 @@
 "loja": "Toymania",
 "preco": 16.99,
 "pagina": "https://kiachados.com.br/?q=TYM-668"
+},
+{
+"codigo": "TYM-669",
+"id": "catalogo:www.toymania.com.br:75582",
+"titulo": "Disney Lilo & Stitch Pelúcia Stitch Baby 25 cm - Fun Divirta-se",
+"loja": "Toymania",
+"preco": 69.99,
+"pagina": "https://kiachados.com.br/?q=TYM-669"
 },
 {
 "codigo": "TYM-700",
