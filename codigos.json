@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 10:04",
+"gerado_em": "02/01/2027 10:34",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -1338,6 +1338,14 @@
 "pagina": "https://kiachados.com.br/?q=NKE-449"
 },
 {
+"codigo": "NKE-478",
+"id": "awin:nike:DX1029309",
+"titulo": "Shorts Nike Dri-FIT Swift Feminino - verde",
+"loja": "Nike",
+"preco": 347.36,
+"pagina": "https://kiachados.com.br/?q=NKE-478"
+},
+{
 "codigo": "NKE-483",
 "id": "awin:nike:FN3074010",
 "titulo": "Regata Nike One Feminina - preto",
@@ -1674,6 +1682,14 @@
 "pagina": "https://kiachados.com.br/?q=SHP-2511"
 },
 {
+"codigo": "SHP-2530",
+"id": "shopee:19564882567",
+"titulo": "Missha m magic cushion spf50 pa+++ 2 types(moist up/cover lasting)",
+"loja": "Shopee",
+"preco": 52.28,
+"pagina": "https://kiachados.com.br/?q=SHP-2530"
+},
+{
 "codigo": "SHP-2620",
 "id": "shopee:22498771408",
 "titulo": "Pijama Infantil Bebe Menina Manga Longa Escolha Seu Modelo, Estampas Fofas e Conforto Infantil Feminino Frio Inverno l15",
@@ -1872,6 +1888,14 @@
 "loja": "Simple Organic",
 "preco": 340.9,
 "pagina": "https://kiachados.com.br/?q=SMP-121"
+},
+{
+"codigo": "SMP-122",
+"id": "catalogo:simpleorganic.com.br:10434501509282",
+"titulo": "Rotina Regeneradora PDRN + Peptídeos",
+"loja": "Simple Organic",
+"preco": 354.2,
+"pagina": "https://kiachados.com.br/?q=SMP-122"
 },
 {
 "codigo": "SFN-235",
