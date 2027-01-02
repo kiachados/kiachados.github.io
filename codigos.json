@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 12:15",
+"gerado_em": "02/01/2027 12:55",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -24,6 +24,14 @@
 "loja": "Adidas",
 "preco": 279.99,
 "pagina": "https://kiachados.com.br/?q=ADD-439"
+},
+{
+"codigo": "ADD-491",
+"id": "awin:adidas:KC6494",
+"titulo": "Calça Esportiva Crochê Firebird Mulher adidas",
+"loja": "Adidas",
+"preco": 449.99,
+"pagina": "https://kiachados.com.br/?q=ADD-491"
 },
 {
 "codigo": "ADD-498",
@@ -88,14 +96,6 @@
 "loja": "Adidas",
 "preco": 499.99,
 "pagina": "https://kiachados.com.br/?q=ADD-843"
-},
-{
-"codigo": "ADD-3610",
-"id": "awin:adidas:KH9247",
-"titulo": "Tênis Adistar Control 5 Mulher adidas",
-"loja": "Adidas",
-"preco": 549.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3610"
 },
 {
 "codigo": "ADD-3633",
@@ -178,24 +178,8 @@
 "pagina": "https://kiachados.com.br/?q=AMK-024"
 },
 {
-"codigo": "AMZ-028",
-"id": "manual:f1aef4b79c1f6296",
-"titulo": "Protetor Solar Beauty of Joseon Matte Sun Stick FPS50+ 18g",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-028"
-},
-{
-"codigo": "AMZ-183",
-"id": "",
-"titulo": "World Veterinária Sabonete Clorexidina Para Cães Branco 80 G",
-"loja": "Amazon",
-"preco": null,
-"pagina": "https://kiachados.com.br/?q=AMZ-183"
-},
-{
 "codigo": "AMZ-184",
-"id": "",
+"id": "manual:b69208d29ac90722",
 "titulo": "Colgate Sensitive Pro Alívio Imediato Xtreme Creme Dental, 3 x 90 g",
 "loja": "Amazon",
 "preco": null,
@@ -320,6 +304,14 @@
 "loja": "Amazon",
 "preco": null,
 "pagina": "https://kiachados.com.br/?q=AMZ-199"
+},
+{
+"codigo": "AMZ-200",
+"id": "",
+"titulo": "Meu caderno de atividades de matemática: 96 jogos e passatempos para desenvolver as habilidades da criança",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-200"
 },
 {
 "codigo": "ARN-013",
@@ -1234,6 +1226,14 @@
 "pagina": "https://kiachados.com.br/?q=MLV-088"
 },
 {
+"codigo": "MLV-089",
+"id": "",
+"titulo": "Protetor Solar Em Bastão L'oréal Paris Solar Expertise Cloud",
+"loja": "Mercado Livre",
+"preco": 76.35,
+"pagina": "https://kiachados.com.br/?q=MLV-089"
+},
+{
 "codigo": "MRN-623",
 "id": "catalogo:www.morenarosa.com.br:10492",
 "titulo": "Camisa Morena Rosa Manga Longa Composê De Tecidos Preto",
@@ -1386,22 +1386,6 @@
 "pagina": "https://kiachados.com.br/?q=NKE-4712"
 },
 {
-"codigo": "OCN-367",
-"id": "catalogo:www.oceane.com.br:142320",
-"titulo": "Iluminador Facial Rosado - Shimmer Highlighter Rose 4you 6g",
-"loja": "Océane",
-"preco": 49.9,
-"pagina": "https://kiachados.com.br/?q=OCN-367"
-},
-{
-"codigo": "OCN-368",
-"id": "catalogo:www.oceane.com.br:142321",
-"titulo": "Hidratante labial coral 4YOU | Lip balm pen coral",
-"loja": "Océane",
-"preco": 39.9,
-"pagina": "https://kiachados.com.br/?q=OCN-368"
-},
-{
 "codigo": "OCN-369",
 "id": "catalogo:www.oceane.com.br:142180",
 "titulo": "Hidratante labial cereja 4YOU | Lip balm pen berry",
@@ -1530,6 +1514,30 @@
 "pagina": "https://kiachados.com.br/?q=PUM-044"
 },
 {
+"codigo": "PUM-045",
+"id": "",
+"titulo": "Shorts de Corrida Run Velocity ULTRAWEAVE 4\" Feminino",
+"loja": "Puma",
+"preco": 229.99,
+"pagina": "https://kiachados.com.br/?q=PUM-045"
+},
+{
+"codigo": "PUM-046",
+"id": "",
+"titulo": "Camisa Red Bull Bragantino HOME 2025 Feminina",
+"loja": "Puma",
+"preco": 169.99,
+"pagina": "https://kiachados.com.br/?q=PUM-046"
+},
+{
+"codigo": "PUM-047",
+"id": "",
+"titulo": "Camiseta Top Crop RACEDAY Ultraform Running Feminina",
+"loja": "Puma",
+"preco": 169.99,
+"pagina": "https://kiachados.com.br/?q=PUM-047"
+},
+{
 "codigo": "SHP-015",
 "id": "shopee:23098766321",
 "titulo": "Conjunto Moletom Bebe Menina Escolha Seu Modelo, com Estampas Fofas e Conforto Infantil Bebê Feminino Frio Inverno. l16",
@@ -1624,14 +1632,6 @@
 "loja": "Shopee",
 "preco": 17.98,
 "pagina": "https://kiachados.com.br/?q=SHP-1660"
-},
-{
-"codigo": "SHP-1801",
-"id": "shopee:18697682647",
-"titulo": "Creatina Monohidratada Pura 150g - Dark Lab",
-"loja": "Shopee",
-"preco": 29.9,
-"pagina": "https://kiachados.com.br/?q=SHP-1801"
 },
 {
 "codigo": "SHP-1832",
@@ -1968,6 +1968,14 @@
 "loja": "Toymania",
 "preco": 69.99,
 "pagina": "https://kiachados.com.br/?q=TYM-700"
+},
+{
+"codigo": "TYM-701",
+"id": "catalogo:www.toymania.com.br:117798",
+"titulo": "Carrinho Controle Remoto Vermelho - Brinkzania",
+"loja": "Toymania",
+"preco": 59.99,
+"pagina": "https://kiachados.com.br/?q=TYM-701"
 },
 {
 "codigo": "UVL-311",
