@@ -1,5 +1,5 @@
 {
-"gerado_em": "02/01/2027 15:29",
+"gerado_em": "02/01/2027 16:05",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -112,14 +112,6 @@
 "loja": "Adidas",
 "preco": 99.99,
 "pagina": "https://kiachados.com.br/?q=ADD-3639"
-},
-{
-"codigo": "ADD-3870",
-"id": "awin:adidas:JQ4775",
-"titulo": "Tênis Taekwondo Mulher adidas",
-"loja": "Adidas",
-"preco": 299.99,
-"pagina": "https://kiachados.com.br/?q=ADD-3870"
 },
 {
 "codigo": "ADD-4114",
@@ -322,6 +314,14 @@
 "pagina": "https://kiachados.com.br/?q=AMZ-201"
 },
 {
+"codigo": "AMZ-202",
+"id": "",
+"titulo": "Piracanjuba Leite Em Pó Integral Instantâneo 1Kg",
+"loja": "Amazon",
+"preco": null,
+"pagina": "https://kiachados.com.br/?q=AMZ-202"
+},
+{
 "codigo": "ARN-013",
 "id": "awin:40352632385",
 "titulo": "Liquidificador Arno Power Max Autolock 1400 Chumbo LN82",
@@ -416,14 +416,6 @@
 "loja": "Braé",
 "preco": 199.9,
 "pagina": "https://kiachados.com.br/?q=BRA-261"
-},
-{
-"codigo": "BRA-262",
-"id": "rak:54095:488",
-"titulo": "KIT Shampoo + Condicionador 250ml + Máscara Intense Repair 200g Braé by Ana Paula Siebert",
-"loja": "Braé",
-"preco": 199.9,
-"pagina": "https://kiachados.com.br/?q=BRA-262"
 },
 {
 "codigo": "BRN-420",
@@ -626,14 +618,6 @@
 "pagina": "https://kiachados.com.br/?q=CND-501"
 },
 {
-"codigo": "CNT-034",
-"id": "catalogo:www.continentalbrasil.com.br:2003451",
-"titulo": "Forno de Embutir Elétrico Continental 80L com TOPLimpaFácil (OC8EM)",
-"loja": "Continental",
-"preco": 1399.0,
-"pagina": "https://kiachados.com.br/?q=CNT-034"
-},
-{
 "codigo": "CNT-035",
 "id": "catalogo:www.continentalbrasil.com.br:2010314",
 "titulo": "Torre de Cocção com Micro-ondas de Embutir 27L Preto (MC2EP) + Forno de Embutir Elétrico 50L (OC4EM) Continental",
@@ -720,6 +704,14 @@
 "loja": "FOM",
 "preco": 268.0,
 "pagina": "https://kiachados.com.br/?q=FOM-150"
+},
+{
+"codigo": "FOM-151",
+"id": "catalogo:www.fom.com.br:3143",
+"titulo": "Capa Encosto Conforto Havana Colorido",
+"loja": "FOM",
+"preco": 268.0,
+"pagina": "https://kiachados.com.br/?q=FOM-151"
 },
 {
 "codigo": "FNK-314",
@@ -1214,7 +1206,7 @@
 "id": "",
 "titulo": "Protetor Solar Em Bastão L'oréal Paris Solar Expertise Cloud",
 "loja": "Mercado Livre",
-"preco": 76.35,
+"preco": 75.78,
 "pagina": "https://kiachados.com.br/?q=MLV-089"
 },
 {
@@ -1266,6 +1258,22 @@
 "pagina": "https://kiachados.com.br/?q=MRN-887"
 },
 {
+"codigo": "MRN-888",
+"id": "catalogo:www.morenarosa.com.br:11314",
+"titulo": "Calça Morena Rosa Reta Renata Cós Alto Composê De Tecidos Azul Marinho",
+"loja": "Morena Rosa",
+"preco": 639.95,
+"pagina": "https://kiachados.com.br/?q=MRN-888"
+},
+{
+"codigo": "MRN-889",
+"id": "catalogo:www.morenarosa.com.br:11938",
+"titulo": "Vestido Morena Rosa Curto Decote U Com Transparência Preto",
+"loja": "Morena Rosa",
+"preco": 559.95,
+"pagina": "https://kiachados.com.br/?q=MRN-889"
+},
+{
 "codigo": "NKE-011",
 "id": "awin:nike:IQ9757001",
 "titulo": "Tênis Nike Court Vision Low Suede Feminino - branco",
@@ -1280,6 +1288,14 @@
 "loja": "Nike",
 "preco": 452.62,
 "pagina": "https://kiachados.com.br/?q=NKE-051"
+},
+{
+"codigo": "NKE-063",
+"id": "awin:nike:FV9952200",
+"titulo": "Tênis Nike Court Vision Next Nature Feminino - bege",
+"loja": "Nike",
+"preco": 452.62,
+"pagina": "https://kiachados.com.br/?q=NKE-063"
 },
 {
 "codigo": "NKE-089",
@@ -1578,14 +1594,6 @@
 "pagina": "https://kiachados.com.br/?q=SHP-023"
 },
 {
-"codigo": "SHP-067",
-"id": "shopee:25659127695",
-"titulo": "[OFFICIAL] COSRX The 6 Peptide Skin Booster Serum 30ml, 50ml, 150ml",
-"loja": "Shopee",
-"preco": 37.38,
-"pagina": "https://kiachados.com.br/?q=SHP-067"
-},
-{
 "codigo": "SHP-094",
 "id": "shopee:19897425032",
 "titulo": "Sutia Nayane Rodrigues Tomara que Caia com Bojo e Aro Liso de Alta Sustentacao Push Up Confortavel",
@@ -1608,6 +1616,14 @@
 "loja": "Shopee",
 "preco": 11.67,
 "pagina": "https://kiachados.com.br/?q=SHP-180"
+},
+{
+"codigo": "SHP-223",
+"id": "shopee:58212720757",
+"titulo": "Condicionador Gloss, Contra Porosidade e Sela Cutículas, com Ácido Glicólico, Glycolic Gloss L'Oréal Paris Elseve, 400ml",
+"loja": "Shopee",
+"preco": 30.9,
+"pagina": "https://kiachados.com.br/?q=SHP-223"
 },
 {
 "codigo": "SHP-250",
@@ -1938,6 +1954,14 @@
 "pagina": "https://kiachados.com.br/?q=SMP-123"
 },
 {
+"codigo": "SMP-124",
+"id": "catalogo:simpleorganic.com.br:10434502721698",
+"titulo": "Kit Clareador Para Peles com Manchas",
+"loja": "Simple Organic",
+"preco": 138.0,
+"pagina": "https://kiachados.com.br/?q=SMP-124"
+},
+{
 "codigo": "SFN-236",
 "id": "catalogo:sofanacaixa.com.br:9596041920829",
 "titulo": "Sofá Cama Bloom Tecido Boucle Marrom - Sofá na Caixa",
@@ -1960,14 +1984,6 @@
 "loja": "Sofá na Caixa",
 "preco": 2900.13,
 "pagina": "https://kiachados.com.br/?q=SFN-238"
-},
-{
-"codigo": "TYM-645",
-"id": "catalogo:www.toymania.com.br:74856",
-"titulo": "Super Wings Change em Up Dizzy - Fun Divirta-se",
-"loja": "Toymania",
-"preco": 39.99,
-"pagina": "https://kiachados.com.br/?q=TYM-645"
 },
 {
 "codigo": "TYM-668",
@@ -2010,6 +2026,14 @@
 "pagina": "https://kiachados.com.br/?q=TYM-702"
 },
 {
+"codigo": "TYM-703",
+"id": "catalogo:www.toymania.com.br:76133",
+"titulo": "Super Wings Mini Change'Em Up Rescue Zoey - Fun Divirta-se",
+"loja": "Toymania",
+"preco": 19.99,
+"pagina": "https://kiachados.com.br/?q=TYM-703"
+},
+{
 "codigo": "UVL-311",
 "id": "catalogo:www.uvline.com.br:8064326795339",
 "titulo": "Casaco UVLINE New Fit Color ML Masculino",
@@ -2040,6 +2064,14 @@
 "loja": "UVLine",
 "preco": 324.9,
 "pagina": "https://kiachados.com.br/?q=UVL-314"
+},
+{
+"codigo": "UVL-315",
+"id": "catalogo:www.uvline.com.br:8070902612043",
+"titulo": "Camiseta UVLINE Uvlight ML Infantil",
+"loja": "UVLine",
+"preco": 109.9,
+"pagina": "https://kiachados.com.br/?q=UVL-315"
 }
 ]
 }
