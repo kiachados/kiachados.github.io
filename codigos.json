@@ -1,5 +1,5 @@
 {
-"gerado_em": "01/01/2027 21:22",
+"gerado_em": "01/01/2027 22:00",
 "produtos": [
 {
 "codigo": "ADD-349",
@@ -346,14 +346,6 @@
 "pagina": "https://kiachados.com.br/?q=BRA-005"
 },
 {
-"codigo": "BRA-007",
-"id": "rak:54095:254",
-"titulo": "High Protect - Spray Protetor Térmico 200ml",
-"loja": "Braé",
-"preco": 49.9,
-"pagina": "https://kiachados.com.br/?q=BRA-007"
-},
-{
 "codigo": "BRA-008",
 "id": "rak:54095:218",
 "titulo": "Defense - Shampoo Antiqueda 250ml",
@@ -546,6 +538,14 @@
 "pagina": "https://kiachados.com.br/?q=CEA-774"
 },
 {
+"codigo": "CEA-4227",
+"id": "awin:cea:b54963d9fe9d04",
+"titulo": "Camisa feminina com linho manga longa vermelha",
+"loja": "C&A",
+"preco": 79.99,
+"pagina": "https://kiachados.com.br/?q=CEA-4227"
+},
+{
 "codigo": "CEA-15912",
 "id": "",
 "titulo": "Pijama Short Doll Feminino Listrado Verde C&A (PP ao GG)",
@@ -584,14 +584,6 @@
 "loja": "C&A",
 "preco": 119.99,
 "pagina": "https://kiachados.com.br/?q=CEA-16202"
-},
-{
-"codigo": "CEA-16218",
-"id": "",
-"titulo": "Vestido Midi Corset Vermelho C&A",
-"loja": "C&A",
-"preco": 79.99,
-"pagina": "https://kiachados.com.br/?q=CEA-16218"
 },
 {
 "codigo": "CEA-16219",
@@ -906,6 +898,14 @@
 "pagina": "https://kiachados.com.br/?q=INS-383"
 },
 {
+"codigo": "KBM-1458",
+"id": "awin:43578162829",
+"titulo": "Mousepad Gamer Rapoo com Superfície Têxtil de Alta Precisão, Base Antiderrapante e Bordas Reforçadas, 800x300mm, Preto - V1L",
+"loja": "Kabum",
+"preco": 29.99,
+"pagina": "https://kiachados.com.br/?q=KBM-1458"
+},
+{
 "codigo": "KDY-655",
 "id": "catalogo:www.kidy.com.br:9310876795109",
 "titulo": "Kit Sandália Infantil Menina Kidy Fly Nude + Livro Bob Goods",
@@ -992,14 +992,6 @@
 "loja": "Malwee",
 "preco": 42.0,
 "pagina": "https://kiachados.com.br/?q=MLW-289"
-},
-{
-"codigo": "MLV-050",
-"id": "",
-"titulo": "Patinete infantil Atentu 3 rodas dobrável com LED",
-"loja": "Mercado Livre",
-"preco": 52.9,
-"pagina": "https://kiachados.com.br/?q=MLV-050"
 },
 {
 "codigo": "MLV-052",
@@ -1442,14 +1434,6 @@
 "pagina": "https://kiachados.com.br/?q=OSK-088"
 },
 {
-"codigo": "OSK-103",
-"id": "rak:53785:90066",
-"titulo": "Camisa daisy light mc - off white",
-"loja": "Osklen",
-"preco": 347.0,
-"pagina": "https://kiachados.com.br/?q=OSK-103"
-},
-{
 "codigo": "OSK-105",
 "id": "rak:53785:85967",
 "titulo": "Camisa garden dark mc - preto",
@@ -1616,6 +1600,14 @@
 "loja": "Shopee",
 "preco": 10.99,
 "pagina": "https://kiachados.com.br/?q=SHP-1832"
+},
+{
+"codigo": "SHP-1852",
+"id": "shopee:23198637714",
+"titulo": "Tênis Feminino Actvitta Gaspea Loc Esportivo Confortável Tenis para Academia Caminhada Original",
+"loja": "Shopee",
+"preco": 93.08,
+"pagina": "https://kiachados.com.br/?q=SHP-1852"
 },
 {
 "codigo": "SHP-1904",
